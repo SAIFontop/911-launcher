@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-conflicts"
+description = "Enables the conflicts command without any pre-configured scope."
+commands.allow = ["conflicts"]
+
+[[permission]]
+identifier = "deny-conflicts"
+description = "Denies the conflicts command without any pre-configured scope."
+commands.deny = ["conflicts"]

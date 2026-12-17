@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-visual-schema"
+description = "Enables the visual_schema command without any pre-configured scope."
+commands.allow = ["visual_schema"]
+
+[[permission]]
+identifier = "deny-visual-schema"
+description = "Denies the visual_schema command without any pre-configured scope."
+commands.deny = ["visual_schema"]

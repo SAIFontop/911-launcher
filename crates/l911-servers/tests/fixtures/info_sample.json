@@ -1,0 +1,42 @@
+{
+ "enforceSteamAuth": false,
+ "enhancedHostSupport": true,
+ "icon": "iVBORw0KGgo=",
+ "resources": [
+  "hardcap",
+  "oxmysql",
+  "assets",
+  "clothes",
+  "coords",
+  "core",
+  "pma-voice",
+  "redis",
+  "monitor"
+ ],
+ "server": "FXServer-master SERVER v1.0.0.38781 win32",
+ "vars": {
+  "Discord": "https://discord.gg/example",
+  "banner_connecting": "https://example.net/connecting.png",
+  "banner_detail": "https://example.net/banner.png",
+  "gamename": "gta5",
+  "locale": "pt-BR",
+  "onesync_enabled": "true",
+  "sv_appearAllowlisted": "false",
+  "sv_defaultGameBuild": "3889",
+  "sv_disableClientReplays": "false",
+  "sv_enforceGameBuild": "2944",
+  "sv_enforceSteamAuth": "false",
+  "sv_enhancedHostSupport": "true",
+  "sv_lan": "false",
+  "sv_maxClients": "2048",
+  "sv_poolSizesIncrease": "",
+  "sv_projectDesc": "Sample description",
+  "sv_projectName": "Sample PVP",
+  "sv_pureLevel": "0",
+  "sv_replaceExeToSwitchBuilds": "false",
+  "sv_scriptHookAllowed": "false",
+  "tags": "pvp",
+  "txAdmin-version": "8.1.2"
+ },
+ "version": 2133023225
+}

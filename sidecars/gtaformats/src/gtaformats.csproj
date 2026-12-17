@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk" InitialTargets="GtaformatsCheckCodeWalker">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AssemblyName>gtaformats</AssemblyName>
+    <RootNamespace>GtaFormats</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Version>0.1.0</Version>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <!-- CodeWalker targets netstandard2.0 and uses SharpDX math types only (no D3D at runtime). -->
+    <NoWarn>$(NoWarn);NU1701</NoWarn>
+    <!-- single-file publish: CodeWalker's few data files (strings.txt, ShadersGen9Conversion.xml) are
+         looked up next to the assembly; keep them as loose files beside the exe. -->
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  </PropertyGroup>
+
+  <!-- Release packaging (build.ps1 -SelfContained -Trim partial -Compress). Set here, not as global
+       -p:PublishTrimmed, because global properties also reach CodeWalker.Core (netstandard2.0), where
+       trimming is an error (NETSDK1124). partial = only framework assemblies are trimmed. -->
+  <PropertyGroup Condition="'$(GtaformatsTrim)' == 'partial' Or '$(GtaformatsTrim)' == 'full'">
+    <PublishTrimmed>true</PublishTrimmed>
+    <TrimMode>$(GtaformatsTrim)</TrimMode>
+    <SuppressTrimAnalysisWarnings>true</SuppressTrimAnalysisWarnings>
+    <!-- Trimming turns reflection-based System.Text.Json off; the glTF writer (ydr.to_gltf) needs it. -->
+    <JsonSerializerIsReflectionEnabledByDefault>true</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(GtaformatsCompress)' == 'true'">
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <CodeWalkerDir>$(MSBuildThisFileDirectory)..\vendor\CodeWalker\</CodeWalkerDir>
+    <CodeWalkerCoreProject>$(CodeWalkerDir)CodeWalker.Core\CodeWalker.Core.csproj</CodeWalkerCoreProject>
+  </PropertyGroup>
+
+  <Target Name="GtaformatsCheckCodeWalker">
+    <Error Condition="!Exists('$(CodeWalkerCoreProject)')"
+           Text="CodeWalker sources not found at $(CodeWalkerDir). Run: powershell -ExecutionPolicy Bypass -File sidecars\gtaformats\fetch-codewalker.ps1" />
+  </Target>
+
+  <ItemGroup>
+    <ProjectReference Include="$(CodeWalkerCoreProject)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="gtaformats.Tests" />
+  </ItemGroup>
+
+</Project>

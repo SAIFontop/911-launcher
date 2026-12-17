@@ -1,0 +1,151 @@
+{
+  "title": "الأداء",
+  "description": "زمن الإطار مباشرة، ومقارنة عادلة قبل وبعد، وتعديلات ترجع بضغطة.",
+  "tabs": { "live": "مباشر", "compare": "مقارنة", "tweaks": "التعديلات" },
+  "actions": {
+    "benchmark": "قياس 60 ث",
+    "overlay": "الطبقة",
+    "overlayHide": "إخفاء الطبقة",
+    "liveStart": "تشغيل المراقبة",
+    "liveStop": "إيقاف المراقبة",
+    "revertAll": "إرجاع الكل",
+    "autotune": "ضبط تلقائي",
+    "start": "ابدأ",
+    "next": "اكتب الخطوة التالية",
+    "cancel": "إلغاء وإرجاع",
+    "close": "إغلاق"
+  },
+  "metric": {
+    "fps": "FPS",
+    "low1": "أدنى 1%",
+    "low01": "أدنى 0.1%",
+    "frametime": "زمن الإطار",
+    "p99": "المئين 99",
+    "gpu": "كرت الشاشة",
+    "gpuTemp": "حرارة الكرت",
+    "cpuTemp": "حرارة المعالج",
+    "vram": "VRAM",
+    "ram": "الرام",
+    "power": "الطاقة",
+    "clock": "التردد",
+    "cpu": "المعالج",
+    "ping": "البنق",
+    "avgFps": "متوسط FPS"
+  },
+  "unit": { "ms": "ms", "mb": "MB", "gb": "GB", "c": "°C", "w": "W", "mhz": "MHz", "pct": "%", "s": "ث", "fps": "FPS" },
+  "live": {
+    "chartTitle": "زمن الإطار",
+    "chartLine": "كل إطار في آخر {{seconds}} ثانية. الخط المستوي سلس، والقمم تقطيع.",
+    "capturing": "يلتقط {{process}}",
+    "waitingGame": "بانتظار اللعبة — الحساسات فقط",
+    "stopped": "المراقبة متوقفة",
+    "noFrames": "ما فيه إطارات بعد",
+    "sensors": "الحساسات",
+    "overlayLimit": "الطبقة تظهر فوق وضع Borderless أو Windowed فقط، مو ملء الشاشة الحصري.",
+    "hotkeys": "الاختصارات",
+    "hotkeyOverlay": "الطبقة",
+    "hotkeyBenchmark": "القياس",
+    "cpuTempNone": "حرارة المعالج تحتاج تعريف حساس من الشركة؛ ما تنعرض."
+  },
+  "bench": {
+    "running": "يقيس «{{label}}»",
+    "progress": "{{elapsed}} / {{total}} ث",
+    "before": "قبل",
+    "after": "بعد",
+    "noBaseline": "ما فيه قياس سابق عادل",
+    "noBaselineLine": "قِس في نفس المكان ونفس السيرفر، بعدين غيّر شي واحد وقِس مرة ثانية.",
+    "emptyTitle": "ما فيه قياسات",
+    "emptyLine": "شغّل اللعبة، وقف عند {{scene}} واضغط قياس (أو الاختصار).",
+    "recent": "آخر القياسات",
+    "scene": "المكان",
+    "frames": "{{count}} إطار",
+    "perSecond": "FPS لكل ثانية",
+    "verdict": {
+      "better": "أحسن",
+      "worse": "أسوأ",
+      "no_difference": "ما فيه فرق حقيقي"
+    },
+    "noDiffLine": "أقل من 3% — ضمن التذبذب الطبيعي بين القياسات.",
+    "unfair": "مقارنة غير عادلة",
+    "reason": {
+      "different_scene": "مكان مختلف",
+      "different_server": "سيرفر مختلف",
+      "too_far_apart": "بينهم وقت طويل",
+      "too_few_frames": "إطارات قليلة"
+    },
+    "failed": "توقف القياس: {{message}}"
+  },
+  "tweaks": {
+    "vramTitle": "تقدير VRAM",
+    "vramLine": "{{used}} من {{total}} GB · {{pct}}%",
+    "vramLearnt": "مصحح ×{{factor}} من قراءات حقيقية",
+    "measured": "{{before}} ← {{after}} FPS",
+    "kind": { "persistent": "دائم", "session": "وقت اللعب", "notice": "للعلم فقط" },
+    "admin": "مسؤول",
+    "unavailable": "غير متاح",
+    "on": "شغال",
+    "off": "طافي",
+    "level": {
+      "game_settings": "إعدادات اللعبة",
+      "game_data": "بيانات اللعبة",
+      "windows": "ويندوز",
+      "process": "العملية",
+      "driver": "التعريف"
+    },
+    "revertedAll": "رجع كل شي",
+    "revertFailed": "{{count}} ما قدرنا نرجعها",
+    "applied": "تم التطبيق",
+    "reverted": "تم الإرجاع",
+    "item": {
+      "game_preset_low": { "name": "إعداد: منخفض", "line": "أقل إعدادات لأعلى FPS." },
+      "game_preset_medium": { "name": "إعداد: متوسط", "line": "إعدادات متوازنة للكروت المتوسطة." },
+      "game_preset_high": { "name": "إعداد: عالي", "line": "إعدادات عالية ضمن ذاكرة كرتك." },
+      "game_preset_ultra": { "name": "إعداد: أقصى", "line": "كل شي عالي، ضمن ذاكرة كرتك." },
+      "game_vram_guard": { "name": "حارس VRAM", "line": "ينزل أثقل الإعدادات لين تدخل في 90% من الذاكرة." },
+      "data_light_effects": { "name": "إضاءة أخف", "line": "أضواء سيارات وهالات أخف في visualsettings.dat." },
+      "win_power_plan": { "name": "طاقة الأداء العالي", "line": "يبدل خطة الطاقة وقت اللعب." },
+      "win_game_mode": { "name": "وضع الألعاب في ويندوز", "line": "يخلي ويندوز يعطي اللعبة الأولوية." },
+      "win_hags": { "name": "جدولة GPU بالعتاد", "line": "للعرض فقط — تغييره يحتاج إعادة تشغيل." },
+      "win_standby_purge": { "name": "تفريغ الذاكرة الاحتياطية", "line": "ينظف قائمة الاحتياط كل 5 دقائق وقت اللعب." },
+      "proc_priority": { "name": "أولوية عالية للعبة", "line": "يرفع أولوية اللعبة لما تشتغل." },
+      "proc_close_apps": { "name": "إغلاق برامج الخلفية", "line": "يقفل البرامج اللي تختارها ويرجعها بعدين." },
+      "nv_profile": { "name": "بروفايل NVIDIA للعبة", "line": "بروفايل التعريف لملفات FiveM التنفيذية." }
+    }
+  },
+  "autotune": {
+    "title": "ضبط تلقائي",
+    "line": "إعداد واحد كل مرة لين يوصل أدنى 1% للهدف.",
+    "target": "هدف أدنى 1%",
+    "step": "الخطوة {{n}}",
+    "start": "نقطة البداية",
+    "lowered": "{{key}}: {{from}} ← {{to}}",
+    "best": "المختار",
+    "instruction": {
+      "close_game": "سكّر اللعبة — الإعدادات الجاية تنكتب لما تطلع.",
+      "measure": "شغّل اللعبة، وقف عند {{scene}} وسوّ قياس.",
+      "done": "خلصنا. الإعدادات المختارة محفوظة كبروفايل Auto.",
+      "cancelled": "انلغى. إعداداتك السابقة رجعت."
+    },
+    "reached": "وصلنا للهدف",
+    "notReached": "الهدف ما ينوصل — خلينا أسرع إعداد"
+  },
+  "capture": {
+    "error": "التقاط الإطارات غير متاح: {{message}}",
+    "uac": "التقاط الإطارات يحتاج صلاحية مسؤول (طلب واحد لكل جلسة)."
+  },
+  "errors": {
+    "perf_unknown_tweak": "تعديل غير معروف.",
+    "perf_unavailable": "غير متاح على هذا الجهاز.",
+    "perf_game_not_running": "شغّل اللعبة أول.",
+    "perf_no_frames": "ما التقطنا إطارات — اللعبة قدّام؟",
+    "perf_benchmark_running": "فيه قياس شغال.",
+    "perf_benchmark_not_found": "هذا القياس ما عاد موجود.",
+    "perf_autotune": "الضبط التلقائي ما قدر يكمل.",
+    "perf_settings_file": "ما قدرنا نعدل ملف إعدادات اللعبة.",
+    "perf_db": "ما قدرنا نقرأ قاعدة بيانات الأداء.",
+    "perf_system": "ويندوز رفض التغيير.",
+    "core_game_running": "سكّر اللعبة أول — الملفات ما تتغير وهي شغالة.",
+    "core_not_implemented": "معطل في هذي النسخة.",
+    "unknown": "صار خطأ."
+  }
+}

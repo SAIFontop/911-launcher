@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-cache-clean"
+description = "Enables the cache_clean command without any pre-configured scope."
+commands.allow = ["cache_clean"]
+
+[[permission]]
+identifier = "deny-cache-clean"
+description = "Denies the cache_clean command without any pre-configured scope."
+commands.deny = ["cache_clean"]

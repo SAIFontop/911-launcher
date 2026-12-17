@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "_doc": "CitizenFX client log (FiveM.app\\logs\\CitizenFX_log_*.log). Derived from this machine's logs on 2026-12-17, read-only (docs/findings/servers.md §4). `line` splits a log line; each pattern is matched against the message part. `verified: false` = common upstream line not present in the local logs yet; used as an extra signal only.",
+  "line": "^\\[\\s*(?P<ms>\\d+)\\]\\s+\\[\\s*(?P<proc>[^\\]]*)\\]\\s*(?P<thread>.*?)/ (?P<msg>.*)$",
+  "patterns": [
+    { "id": "launch_target", "kind": "target", "regex": "^hello from .*\"fivem://connect/(?P<target>[A-Za-z0-9.:/_\\-\\[\\]]+)\"", "verified": true },
+    { "id": "launch_build", "kind": "build", "regex": "^hello from .*\\s-b(?P<build>\\d{3,5})\\b", "verified": true },
+    { "id": "switch_build", "kind": "build", "regex": "^Switching from build \\d+ to build (?P<build>\\d{3,5})", "verified": true },
+    { "id": "connecting", "kind": "connecting", "regex": "^OnConnectionProgress: Requesting server variables", "verified": true },
+    { "id": "feature_policy", "kind": "connected", "regex": "^Server feature policy is (?P<policy>.*)$", "verified": true },
+    { "id": "connect_ok", "kind": "connected", "regex": "Received connectOK", "verified": false },
+    { "id": "connection_error", "kind": "error", "regex": "^OnConnectionError: (?P<reason>.*)$", "verified": true },
+    { "id": "disconnect", "kind": "disconnected", "regex": "^(?:NetLibrary: )?[Dd]isconnect(?:ing|ed)(?: from server)?\\b[:,]?\\s*(?P<reason>.*)$", "verified": false }
+  ]
+}

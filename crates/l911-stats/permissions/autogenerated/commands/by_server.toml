@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-by-server"
+description = "Enables the by_server command without any pre-configured scope."
+commands.allow = ["by_server"]
+
+[[permission]]
+identifier = "deny-by-server"
+description = "Denies the by_server command without any pre-configured scope."
+commands.deny = ["by_server"]

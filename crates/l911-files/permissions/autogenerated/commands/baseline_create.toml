@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-baseline-create"
+description = "Enables the baseline_create command without any pre-configured scope."
+commands.allow = ["baseline_create"]
+
+[[permission]]
+identifier = "deny-baseline-create"
+description = "Denies the baseline_create command without any pre-configured scope."
+commands.deny = ["baseline_create"]

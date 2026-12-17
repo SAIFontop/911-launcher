@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-weapon-preview"
+description = "Enables the weapon_preview command without any pre-configured scope."
+commands.allow = ["weapon_preview"]
+
+[[permission]]
+identifier = "deny-weapon-preview"
+description = "Denies the weapon_preview command without any pre-configured scope."
+commands.deny = ["weapon_preview"]

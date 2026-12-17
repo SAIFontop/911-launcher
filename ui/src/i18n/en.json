@@ -1,0 +1,791 @@
+{
+  "app": {
+    "suffix": "Launcher"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "dismiss": "Dismiss",
+    "on": "On",
+    "off": "Off",
+    "reset": "Reset",
+    "soon": "Soon"
+  },
+  "languages": {
+    "en": {
+      "native": "English",
+      "dir": "LTR"
+    },
+    "ar": {
+      "native": "العربية",
+      "dir": "RTL"
+    }
+  },
+  "titlebar": {
+    "search": "Search servers, mods, actions…",
+    "notifications": "Notifications",
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "close": "Close",
+    "discord": "911 Family Discord"
+  },
+  "nav": {
+    "label": "Sections",
+    "play": "Play",
+    "servers": "Servers",
+    "mods": "Mods",
+    "files": "Files",
+    "repair": "Repair",
+    "crashes": "Crashes",
+    "performance": "Performance",
+    "stats": "Stats",
+    "settings": "Settings",
+    "about": "About"
+  },
+  "palette": {
+    "placeholder": "Type a command or search…",
+    "empty": "No results",
+    "goTo": "Go to",
+    "groups": {
+      "actions": "Actions",
+      "navigate": "Navigate",
+      "servers": "Servers"
+    },
+    "actions": {
+      "play": "Play {{server}}",
+      "toArabic": "Switch to Arabic",
+      "toEnglish": "Switch to English",
+      "accent": "Next accent colour",
+      "gallery": "Open design gallery"
+    },
+    "hint": {
+      "navigate": "Navigate",
+      "select": "Select",
+      "close": "Close"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all read",
+    "empty": "You're all caught up"
+  },
+  "notify": {
+    "pureLevelChanged": "{{server}} raised pureLevel to {{level}}",
+    "slotFree_one": "{{server}} has {{count}} free slot",
+    "slotFree_other": "{{server}} has {{count}} free slots",
+    "fivemUpdated": "FiveM updated to build {{build}}",
+    "crashDetected": "Crash on {{server}} — report ready",
+    "crashDetectedPlain": "FiveM crashed — report ready",
+    "change": {
+      "multiple": "{{server}} changed several settings",
+      "enforce_build": "{{server}} now requires build {{value}}",
+      "endpoint": "{{server}} moved to a new address",
+      "server_version": "{{server}} updated its server ({{value}})",
+      "resources": "{{server}} changed its resources"
+    },
+    "queue": {
+      "joined": "A slot opened on {{server}} — joining",
+      "failed": "A slot opened on {{server}}, but joining failed"
+    },
+    "core": {
+      "journal_recovered": "Temporary changes from the last session were undone",
+      "journal_recovery_incomplete": "Some temporary changes could not be undone yet",
+      "session_revert_incomplete": "Some session changes could not be undone",
+      "generic": "{{message}}"
+    }
+  },
+  "toast": {
+    "launched": "Joined {{server}}",
+    "launchedLine": "Temporary changes restore when you exit.",
+    "exited": "Session ended",
+    "exitedLine": "Mods and tweaks restored.",
+    "failed": "Launch stopped",
+    "copied": "Connect address copied",
+    "launchOnly": "Starting FiveM without joining",
+    "cancelTooLate": "Too late to cancel — FiveM is already starting"
+  },
+  "play": {
+    "live": "Live",
+    "full": "Full",
+    "ping": "{{ms}} ms",
+    "profile": "Profile",
+    "profiles": "Profiles",
+    "modsCount_one": "{{count}} mod",
+    "modsCount_other": "{{count}} mods",
+    "more": "More",
+    "favorites": "Favorites",
+    "add": "Add server",
+    "scrollBack": "Previous",
+    "scrollForward": "Next",
+    "button": {
+      "play": "Play",
+      "checking": "Checking…",
+      "applying": "Applying profile…",
+      "launching": "Launching…",
+      "running": "In game"
+    },
+    "phase": {
+      "checking": "Checking",
+      "applying": "Applying",
+      "launching": "Launching"
+    },
+    "menu": {
+      "details": "Server details",
+      "copyAddress": "Copy connect address",
+      "launchOnly": "Launch without joining",
+      "cancel": "Cancel launch",
+      "simulateExit": "Simulate game exit"
+    },
+    "confirmRunning": {
+      "title": "FiveM is already running",
+      "body": "Join this server from the running game? Changes to game files are skipped for this session.",
+      "join": "Join from the game",
+      "cancel": "Cancel"
+    }
+  },
+  "profiles": {
+    "builtin": {
+      "performance": "Performance",
+      "balanced": "Balanced",
+      "cinematic": "Cinematic"
+    }
+  },
+  "ready": {
+    "title": "Ready",
+    "titleWarn_one": "Ready · {{count}} note",
+    "titleWarn_other": "Ready · {{count}} notes",
+    "open": "Open {{section}}",
+    "build": {
+      "label": "Build",
+      "ok": "Build {{build}} is installed.",
+      "warn": "Build {{build}} will download first.",
+      "danger": "Build {{build}} is missing.",
+      "why": "The server enforces a game build. FiveM must have it before you can join.",
+      "notEnforced": "The server does not enforce a build; FiveM uses b{{build}}."
+    },
+    "mods": {
+      "label": "Mods",
+      "allowed": "Allowed",
+      "paused_one": "{{count}} paused",
+      "paused_other": "{{count}} paused",
+      "ok": "All mods are allowed at pureLevel {{level}}.",
+      "warn_one": "{{count}} mod pauses for this session (pureLevel {{level}}).",
+      "warn_other": "{{count}} mods pause for this session (pureLevel {{level}}).",
+      "danger": "Mods conflict with pureLevel {{level}}.",
+      "why": "Blocked mods move aside with a backup and come back when the game closes."
+    },
+    "cache": {
+      "label": "Cache",
+      "ok": "Cache is {{size}}, under your limit.",
+      "warn": "Cache is {{size}}. A light clean runs first.",
+      "danger": "Cache is {{size}} and needs cleaning.",
+      "why": "A large cache slows joining. Only safe cache folders are cleaned."
+    },
+    "vram": {
+      "label": "VRAM",
+      "ok": "{{used}} of {{total}} GB expected.",
+      "warn": "{{used}} of {{total}} GB expected — close to the limit.",
+      "danger": "{{used}} of {{total}} GB expected — over the limit.",
+      "why": "Heavy servers and visual profiles use more video memory. Near the limit, textures may pop in."
+    },
+    "crashes": {
+      "label": "Crashes",
+      "ok": "No crashes on this server.",
+      "warn_one": "{{count}} recent crash here.",
+      "warn_other": "{{count}} recent crashes here.",
+      "danger_one": "{{count}} crash with the same cause here.",
+      "danger_other": "{{count}} crashes with the same cause here.",
+      "why": "Repeated crashes with one cause usually have a known fix in the crash report."
+    },
+    "unavailable": {
+      "noSource": "Not checked yet: this section does not report it.",
+      "noFiveM": "FiveM was not found, so this cannot be checked.",
+      "error": "Could not be checked right now.",
+      "notEnforced": "The server does not enforce a build."
+    }
+  },
+  "preflight": {
+    "title": "Launch pipeline",
+    "step": {
+      "game": "Game check",
+      "server": "Server status",
+      "build": "Build",
+      "mods": "Mod compatibility",
+      "profile": "Profile",
+      "cache": "Cache",
+      "performance": "Performance",
+      "launch": "Launch",
+      "monitor": "Waiting for game"
+    },
+    "status": {
+      "pending": "Waiting",
+      "running": "Running",
+      "ok": "Done",
+      "warn": "Done · note",
+      "skipped": "Skipped",
+      "failed": "Failed"
+    }
+  },
+  "server": {
+    "overview": "Overview",
+    "connection": "Connection",
+    "players": "Players",
+    "ping": "Ping",
+    "framework": "Framework",
+    "build": "Game build",
+    "pureLevel": "pureLevel",
+    "onesync": "OneSync",
+    "address": "Address",
+    "endpointKind": "Route",
+    "country": "Country",
+    "resources": "Resources",
+    "kind": {
+      "direct": "Direct",
+      "relay": "Cfx relay",
+      "cdn_proxy": "Protected proxy",
+      "private": "Local network"
+    }
+  },
+  "pages": {
+    "backToPlay": "Back to Play",
+    "servers": {
+      "description": "Browse, filter and favorite servers.",
+      "emptyTitle": "Server browser is on the way",
+      "emptyLine": "Live list, filters and details arrive with the servers module."
+    },
+    "mods": {
+      "description": "Install, toggle and profile your mods.",
+      "emptyTitle": "Mod manager is on the way",
+      "emptyLine": "Drag-and-drop installs and profiles arrive with the mods module."
+    },
+    "files": {
+      "description": "Game files, editors and backups.",
+      "emptyTitle": "File workspace is on the way",
+      "emptyLine": "Tree, editor and backups arrive with the files module."
+    },
+    "repair": {
+      "description": "Scan and fix your FiveM install.",
+      "emptyTitle": "Repair scan is on the way",
+      "emptyLine": "Health checks and one-click fixes arrive with the repair module."
+    },
+    "crashes": {
+      "description": "What crashed, why, and how to fix it.",
+      "emptyTitle": "No crash reports yet",
+      "emptyLine": "Crash timeline and reports arrive with the crash module."
+    },
+    "performance": {
+      "description": "Frame times, benchmarks and tweaks.",
+      "emptyTitle": "Performance lab is on the way",
+      "emptyLine": "Live frame time and tweaks arrive with the performance module."
+    },
+    "stats": {
+      "description": "Your play time, sessions and history.",
+      "emptyTitle": "No stats yet",
+      "emptyLine": "Play a few sessions and your numbers show up here."
+    },
+    "settings": {
+      "description": "Language, look and launcher behaviour."
+    }
+  },
+  "settings": {
+    "sections": "Sections",
+    "section": {
+      "general": "General",
+      "appearance": "Appearance",
+      "paths": "Game paths",
+      "cache": "Cache",
+      "sounds": "Sounds",
+      "updates": "Updates"
+    },
+    "language": {
+      "title": "Language",
+      "line": "Arabic switches the whole launcher to right-to-left."
+    },
+    "accent": {
+      "title": "Accent colour",
+      "line": "Used by PLAY, the active section and selections.",
+      "preview": "Preview",
+      "siren": "Siren red",
+      "blue": "Code blue",
+      "amber": "Amber",
+      "mint": "Signal green",
+      "family": "911 Family teal"
+    },
+    "motion": {
+      "title": "Motion",
+      "line": "Follows the Windows “Show animations” setting.",
+      "system": "Reduced motion is applied automatically when Windows asks for it."
+    },
+    "saveFailed": "Could not save the setting",
+    "tray": {
+      "title": "Keep running in the tray",
+      "line": "Closing the window hides 911 Launcher next to the clock, so queues and crash watching keep going."
+    },
+    "paths": {
+      "key": {
+        "fivem_app": "FiveM.app folder",
+        "citizenfx_dir": "CitizenFX data folder",
+        "gta_path": "GTA V folder",
+        "gta_path_cl2": "GTA V Enhanced folder"
+      },
+      "line": {
+        "fivem_app": "Where FiveM keeps its client, mods, plugins and caches.",
+        "citizenfx_dir": "Settings, saved servers and the files FiveM writes per user.",
+        "gta_path": "Must contain GTA5.exe and x64a.rpf. Read from CitizenFX.ini unless you set it.",
+        "gta_path_cl2": "Only needed if you play the Enhanced edition."
+      },
+      "auto": "Auto",
+      "custom": "Custom",
+      "valid": "Found",
+      "broken": "Not valid",
+      "none": "Not set",
+      "browse": "Change…",
+      "reset": "Use auto",
+      "checking": "Checking…",
+      "saved": "Path saved and FiveM found again",
+      "invalid": "That folder does not work",
+      "notFound": "FiveM was not found automatically.",
+      "install": "Install",
+      "build": "Build b{{build}}",
+      "builds": "Builds {{builds}}",
+      "pure": "Pure level {{level}}"
+    },
+    "cache": {
+      "now": "Cache right now",
+      "nowLine": "Cleaning goes through Repair, which shows exactly what is deleted first.",
+      "light": "Light cache",
+      "full": "Everything a full clean removes",
+      "clean": "Clean…",
+      "protected": "Your game files. Never touched.",
+      "limit": "Light cache limit",
+      "limitLine": "Above this the READY panel warns and Repair suggests a clean.",
+      "fullLimit": "Full cache limit",
+      "fullLimitLine": "Above this the full scan suggests the deep clean.",
+      "auto": "Clean before PLAY when over the limit",
+      "autoLine": "The light cache is not backed up, so this is off until you turn it on.",
+      "scan": "Quick scan when the launcher starts",
+      "scanLine": "Its result shows on the READY panel."
+    },
+    "sounds": {
+      "enabled": "Launcher sounds",
+      "enabledLine": "Short cues made by the launcher itself. Nothing plays inside the game.",
+      "volume": "Volume",
+      "test": "Play",
+      "event": {
+        "launch": {
+          "title": "PLAY pressed",
+          "line": "Two-tone chirp when the launch starts."
+        },
+        "started": {
+          "title": "Game started",
+          "line": "Rising chord when FiveM is up."
+        },
+        "failed": {
+          "title": "Launch failed",
+          "line": "Low tone when a launch stops on an error."
+        },
+        "notify": {
+          "title": "Notifications",
+          "line": "Soft ping for queue slots, crashes and server changes."
+        }
+      }
+    },
+    "updates": {
+      "title": "Update channel",
+      "line": "Updates are signed. 911 Launcher refuses any file the signature does not match.",
+      "auto": "Tell me when an update is out",
+      "autoLine": "The launcher checks 30 seconds after start and every 6 hours. You choose when to install.",
+      "installed": "Installed",
+      "installedLine": "The version running now.",
+      "foundTitle": "Update {{version}} is ready",
+      "foundLine": "Install it from Settings › Updates."
+    }
+  },
+  "gallery": {
+    "title": "Design system",
+    "description": "Every component and state, from tokens only.",
+    "colors": "Colours",
+    "type": "Type",
+    "buttons": "Buttons",
+    "playButton": "Play button",
+    "tags": "Tags and status",
+    "rail": "Rail",
+    "hero": "Server hero",
+    "preflight": "Ready panel",
+    "cards": "Server cards",
+    "controls": "Controls",
+    "overlays": "Overlays and toasts",
+    "loading": "Loading",
+    "empty": "Empty state",
+    "chart": "Chart",
+    "disabled": "Disabled",
+    "toggle": "Toggle",
+    "invalid": "Invalid input",
+    "outside": "Outside safe range",
+    "fov": "Field of view",
+    "lod": "LOD distance",
+    "frametime": "Frame time",
+    "baseline": "Baseline",
+    "openDrawer": "Open drawer",
+    "openServerDrawer": "Open server drawer",
+    "openDialog": "Open dialog",
+    "openPalette": "Open palette",
+    "size": {
+      "sm": "Small",
+      "md": "Medium",
+      "lg": "Large"
+    },
+    "status": {
+      "online": "Online",
+      "outdated": "Outdated",
+      "blocked": "Blocked"
+    },
+    "toast": {
+      "ok": "Success toast",
+      "warn": "Warning toast",
+      "danger": "Error toast",
+      "info": "Info toast"
+    },
+    "table": {
+      "title": "Data table",
+      "name": "Name"
+    },
+    "dialog": {
+      "title": "Delete backup?",
+      "line": "This backup can't be restored after deleting."
+    },
+    "sample": {
+      "h2": "Section title",
+      "body": "Body text for regular interface copy.",
+      "small": "Hints and tags",
+      "arabic": "خط عربي واضح للواجهة",
+      "repair": "Repair all",
+      "delete": "Delete"
+    }
+  },
+  "srv": {
+    "summary": "{{servers}} servers · {{players}} players online",
+    "loadingList": "Loading server list…",
+    "search": "Search name, tag, code or address",
+    "view": {
+      "grid": "Grid",
+      "list": "List"
+    },
+    "refresh": "Refresh list",
+    "refreshing": "Refreshing…",
+    "updatedAt": "Updated {{time}}",
+    "sort": {
+      "label": "Sort",
+      "relevance": "Best match",
+      "players": "Most players",
+      "name": "Name",
+      "upvotes": "Upvotes",
+      "ping": "Lowest ping"
+    },
+    "filter": {
+      "country": "Country",
+      "allCountries": "All countries",
+      "language": "Language",
+      "allLanguages": "All languages",
+      "framework": "Framework",
+      "allFrameworks": "All frameworks",
+      "route": "Route",
+      "allRoutes": "All routes",
+      "more": "Filters",
+      "reset": "Reset",
+      "hideFull": "Hide full",
+      "hideEmpty": "Hide empty",
+      "hideAllowlisted": "Hide allowlisted",
+      "favoritesOnly": "Favorites only",
+      "minPlayers": "Min. players",
+      "tags": "Tags"
+    },
+    "results": "{{total}} servers · {{ms}} ms",
+    "empty": {
+      "title": "No servers match",
+      "line": "Try fewer filters or another search."
+    },
+    "offline": {
+      "title": "Live list needs the desktop app",
+      "line": "Open 911 Launcher to browse servers."
+    },
+    "noList": {
+      "title": "No server list yet",
+      "line": "The list retries every minute."
+    },
+    "col": {
+      "name": "Server",
+      "players": "Players",
+      "ping": "Ping",
+      "country": "Country",
+      "framework": "Framework",
+      "route": "Route",
+      "build": "Build"
+    },
+    "tab": {
+      "overview": "Overview",
+      "players": "Players",
+      "resources": "Resources",
+      "history": "History",
+      "changes": "Changes"
+    },
+    "favorite": {
+      "add": "Add to favorites",
+      "remove": "Remove from favorites"
+    },
+    "queue": {
+      "start": "Wait for a slot",
+      "cancel": "Stop waiting",
+      "progress": "Waiting · {{clients}}/{{max}}",
+      "state": {
+        "waiting": "Waiting for a slot",
+        "joining": "Slot free — joining",
+        "joined": "Joined",
+        "timed_out": "Stopped after 30 minutes",
+        "cancelled": "Stopped",
+        "failed": "Join failed"
+      }
+    },
+    "copyConnect": "Copy connect command",
+    "more": "More",
+    "fw": {
+      "Unknown": "Unknown"
+    },
+    "fwSource": {
+      "tags": "from tags",
+      "resources": "from resources",
+      "none": "not detected"
+    },
+    "allowlisted": "Allowlisted",
+    "anticheat": "Anticheat",
+    "none": "None",
+    "version": "Server version",
+    "owner": "Owner",
+    "locale": "Language",
+    "upvotes": "Upvotes",
+    "provider": "Provider",
+    "network": "Network",
+    "source": {
+      "label": "Address from",
+      "api": "Server list",
+      "log": "Your connection",
+      "saved": "Last connection"
+    },
+    "hidden": "Behind a relay or proxy. 911 shows only the announced address.",
+    "knownEndpoints": "Addresses you connected to",
+    "players": {
+      "empty": "Player list unavailable",
+      "emptyLine": "This server does not share it.",
+      "id": "ID",
+      "name": "Name",
+      "ping": "Ping"
+    },
+    "resources": {
+      "total": "{{total}} resources",
+      "emptyLine": "This server does not share its resources."
+    },
+    "group": {
+      "framework": "Framework",
+      "anticheat": "Anticheat",
+      "voice": "Voice",
+      "database": "Database",
+      "admin": "Admin",
+      "other": "Other"
+    },
+    "history": {
+      "empty": "No history yet",
+      "emptyLine": "Player counts are recorded for favorites every 5 minutes.",
+      "range": {
+        "day": "24 h",
+        "week": "7 days",
+        "month": "30 days"
+      },
+      "players": "Players",
+      "peak": "Busiest hours",
+      "peakAt": "Busiest around {{day}} {{hour}}:00"
+    },
+    "day": {
+      "0": "Mon",
+      "1": "Tue",
+      "2": "Wed",
+      "3": "Thu",
+      "4": "Fri",
+      "5": "Sat",
+      "6": "Sun"
+    },
+    "changes": {
+      "empty": "No changes seen",
+      "emptyLine": "Build, pureLevel and resource changes show up here."
+    },
+    "field": {
+      "enforce_build": "Game build",
+      "pure_level": "pureLevel",
+      "server_version": "Server version",
+      "resources": "Resources",
+      "endpoint": "Address"
+    },
+    "error": {
+      "network": "No connection to the server list.",
+      "timeout": "The server did not answer in time.",
+      "http": "The server list returned an error.",
+      "not_found": "This server is offline or gone.",
+      "api_paused": "Server list is busy — retrying shortly.",
+      "invalid_response": "Unexpected answer from the server list.",
+      "unknown_server": "This server is not in the list.",
+      "busy": "A refresh is already running.",
+      "db": "Local server data could not be saved.",
+      "players_hidden": "This server hides its player list.",
+      "generic": "Something went wrong."
+    }
+  },
+  "about": {
+    "name": "911 Launcher",
+    "description": "Version, bundled components and credits.",
+    "tagline": "FiveM launcher",
+    "linkFailed": "Couldn't open the link",
+    "build": {
+      "commit": "Build commit",
+      "date": "Build date (UTC)",
+      "runtime": "Target and Tauri version",
+      "debug": "Debug build",
+      "variant": {
+        "full": "Full build",
+        "distributable": "Distributable build"
+      }
+    },
+    "update": {
+      "title": "Updates",
+      "check": "Check for updates",
+      "checking": "Checking…",
+      "install": "Install {{version}}",
+      "installing": "Installing…",
+      "installFailed": "Update not installed",
+      "checkedAt": "Checked at {{time}}",
+      "state": {
+        "idle": "Not checked",
+        "up_to_date": "Up to date",
+        "available": "{{version}} available",
+        "unreachable": "Server unreachable",
+        "error": "Check failed",
+        "disabled": "Off in this build"
+      },
+      "line": {
+        "idle": "The launcher checks on start and every 6 hours.",
+        "checking": "Asking the update server…",
+        "up_to_date": "You have the latest version.",
+        "available": "Version {{version}} is signed and ready. The launcher restarts to install it.",
+        "unreachable": "No answer from the update server. Everything else keeps working; it tries again later.",
+        "error": "The server answered, but the update could not be verified.",
+        "disabled": "This build has no update channel."
+      }
+    },
+    "components": {
+      "title": "Components",
+      "helper": {
+        "name": "Elevated helper",
+        "line": "Admin rights only when a tweak needs them"
+      },
+      "presentmon": {
+        "name": "PresentMon 2.6.1",
+        "line": "Frame timing, hash-pinned"
+      },
+      "gtaformats": {
+        "name": "gtaformats",
+        "line": "Opens GTA archives and formats"
+      },
+      "state": {
+        "present": "Ready",
+        "missing": "Missing",
+        "excluded": "Not in this build",
+        "user_supplied": "Added by you",
+        "hash_mismatch": "Wrong file"
+      },
+      "noPath": {
+        "missing": "Not found next to the launcher",
+        "excluded": "Left out on purpose"
+      },
+      "test": "Test",
+      "testOk": "gtaformats answered",
+      "testDetail": "Protocol {{protocol}} · v{{version}}",
+      "testFailed": "gtaformats didn't answer"
+    },
+    "credits": {
+      "title": "Credits",
+      "source": "Source",
+      "site": "Website",
+      "licenseLink": "Licence",
+      "dbip": {
+        "name": "DB-IP Lite",
+        "by": "DB-IP",
+        "license": "CC BY 4.0",
+        "attribution": "IP Geolocation by DB-IP",
+        "line": "Country and network of each server, looked up offline."
+      },
+      "presentmon": {
+        "name": "PresentMon",
+        "by": "Intel Corporation",
+        "license": "MIT",
+        "line": "Frame timing for the performance section."
+      },
+      "codewalker": {
+        "name": "CodeWalker",
+        "by": "dexyfex",
+        "license": "No open licence",
+        "line": "Reads GTA V archives and formats in the files section.",
+        "notIncluded": "Not included in this build.",
+        "terms": "© 2017–2019 dexyfex. Source published for educational purposes only; no licence to redistribute is granted. Bundled only in local builds."
+      }
+    },
+    "oss": {
+      "title": "Open source",
+      "line": "packages ship inside 911 Launcher",
+      "generated": "Generated {{date}}",
+      "byLicense": "Packages by licence",
+      "others": "Other licences",
+      "all": "All licences",
+      "notices": "Full licence texts",
+      "drawerLine": "{{count}} packages, each under its own licence.",
+      "search": "Search packages",
+      "empty": "No package matches",
+      "eco": {
+        "all": "All",
+        "rust": "Rust",
+        "npm": "Interface",
+        "dotnet": ".NET"
+      }
+    },
+    "community": {
+      "join": "Join 911 Family on Discord"
+    }
+  },
+  "errors": {
+    "unknown": "Something went wrong.",
+    "core": {
+      "game_running": "FiveM is already running.",
+      "fivem_not_found": "FiveM was not found. Set its folder in Settings.",
+      "invalid_target": "This server address is not valid.",
+      "preflight_busy": "Another launch is still running.",
+      "preflight_cancelled": "Launch cancelled.",
+      "launch_failed": "FiveM could not be started.",
+      "game_not_started": "FiveM did not start.",
+      "helper_denied": "Administrator permission was refused.",
+      "other": "Something went wrong."
+    },
+    "servers": {
+      "unknown_server": "This server is not in the list any more.",
+      "timeout": "The server did not answer in time.",
+      "network": "No connection to the server list.",
+      "not_found": "Server not found.",
+      "api_paused": "The server list is paused."
+    },
+    "app": {
+      "licenses_missing": "The licence list is missing from this build.",
+      "licenses_invalid": "The licence list can't be read.",
+      "open_failed": "Couldn't open it.",
+      "update_failed": "The update failed.",
+      "update_none": "There is no update to install.",
+      "internal": "Something went wrong."
+    }
+  }
+}

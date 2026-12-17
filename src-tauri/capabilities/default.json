@@ -1,0 +1,23 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-minimize",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-close",
+    "core:window:allow-start-dragging",
+    "core:window:allow-is-maximized",
+    "window-state:default",
+    "dialog:allow-open",
+    "l911-servers:default",
+    "l911-files:default",
+    "l911-mods:default",
+    "l911-repair:default",
+    "l911-crash:default",
+    "l911-perf:default",
+    "l911-stats:default"
+  ]
+}

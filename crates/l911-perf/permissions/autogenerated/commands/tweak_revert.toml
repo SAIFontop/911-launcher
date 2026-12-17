@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-tweak-revert"
+description = "Enables the tweak_revert command without any pre-configured scope."
+commands.allow = ["tweak_revert"]
+
+[[permission]]
+identifier = "deny-tweak-revert"
+description = "Denies the tweak_revert command without any pre-configured scope."
+commands.deny = ["tweak_revert"]

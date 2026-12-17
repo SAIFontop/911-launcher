@@ -1,0 +1,27 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = "Everything the 911 Launcher UI needs from this section."
+permissions = [
+    "allow-ping",
+    "allow-overview",
+    "allow-tree",
+    "allow-status",
+    "allow-read",
+    "allow-validate",
+    "allow-write",
+    "allow-visual-get",
+    "allow-visual-set",
+    "allow-visual-create",
+    "allow-visual-schema",
+    "allow-backups",
+    "allow-diff",
+    "allow-restore",
+    "allow-baseline-create",
+    "allow-baseline-dismiss",
+    "allow-rpf-list",
+    "allow-rpf-extract",
+    "allow-rpf-read-text",
+    "allow-watch-events",
+    "allow-rescan",
+]

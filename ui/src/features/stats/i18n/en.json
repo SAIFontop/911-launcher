@@ -1,0 +1,152 @@
+{
+  "header": {
+    "playing": "Playing",
+    "range": "Time range",
+    "more": "More"
+  },
+  "range": {
+    "week": "Last 7 days",
+    "month": "Last 30 days",
+    "quarter": "Last 90 days",
+    "year": "Last 12 months",
+    "all": "All time"
+  },
+  "dur": {
+    "hm": "{{h}}h {{m}}m",
+    "h": "{{h}}h",
+    "m": "{{m}}m",
+    "lt1m": "<1m"
+  },
+  "hero": {
+    "playTime": "Play time",
+    "hUnit": "h",
+    "mUnit": "m",
+    "sessions": "Sessions",
+    "streak": "Crash-free streak",
+    "fps": "Average FPS",
+    "vsPrev": "vs previous period",
+    "newPeriod": "Nothing to compare yet",
+    "allTime": "Since {{date}}",
+    "streakUnit_one": "session",
+    "streakUnit_other": "sessions",
+    "best": "Best {{n}}",
+    "noCrash": "No crash recorded",
+    "lastCrash": "Last crash {{date}}",
+    "noFps": "No samples",
+    "low1": "1% low {{fps}}",
+    "servers_one": "on {{count}} server",
+    "servers_other": "on {{count}} servers"
+  },
+  "chart": {
+    "playTime": "Play time",
+    "perDay": "Per day",
+    "perWeek": "Per week",
+    "empty": "No play in this range",
+    "crashDay": "Crash",
+    "readout": "{{date}} · {{time}}"
+  },
+  "servers": {
+    "title": "Top servers",
+    "noServer": "No server",
+    "sessions_one": "{{count}} session",
+    "sessions_other": "{{count}} sessions",
+    "empty": "No server sessions yet",
+    "ping": "{{ms}} ms ping"
+  },
+  "perf": {
+    "title": "Performance trend",
+    "fps": "Avg FPS",
+    "low1": "1% low",
+    "empty": "No performance samples yet",
+    "hint": "Samples come from the performance live view while you play.",
+    "ping": "Avg ping",
+    "ms": "{{ms}} ms"
+  },
+  "crashes": {
+    "title": "Crashes",
+    "by": {
+      "server": "Server",
+      "profile": "Profile",
+      "mod": "Mod",
+      "build": "Build"
+    },
+    "count_one": "{{count}} crash",
+    "count_other": "{{count}} crashes",
+    "rate": "{{rate}} per session",
+    "above": "Above your usual",
+    "none": "No crashes in this range",
+    "noData": "Nothing recorded for this yet",
+    "builds": "{{time}} played"
+  },
+  "sessions": {
+    "title": "Recent sessions",
+    "live": "Live",
+    "noServer": "Main menu",
+    "fps": "{{fps}} FPS",
+    "end": {
+      "exit": "Closed",
+      "crash": "Crashed",
+      "server_change": "Switched server",
+      "disconnect": "Left server",
+      "lost": "Launcher was closed"
+    },
+    "eventLog": "Event log",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "fpsPing": "{{fps}} FPS · {{ms}} ms"
+  },
+  "menu": {
+    "csv": "Export sessions (CSV)",
+    "json": "Export everything (JSON)",
+    "events": "Event log",
+    "clear": "Clear stats",
+    "local": "Stored only on this PC"
+  },
+  "export": {
+    "done": "Stats exported",
+    "fail": "Export failed"
+  },
+  "clear": {
+    "title": "Clear all stats?",
+    "line": "Deletes every recorded session, event and crash record on this PC. Crash reports stay in Crashes.",
+    "confirm": "Clear stats",
+    "cancel": "Cancel",
+    "done": "Stats cleared",
+    "fail": "Could not clear stats"
+  },
+  "events": {
+    "title": "Event log",
+    "description": "Everything the launcher saw, newest first.",
+    "all": "All events",
+    "more": "Load more",
+    "empty": "No events recorded",
+    "close": "Close",
+    "filter": "Filter events",
+    "kind": {
+      "GameStarted": "Game started",
+      "GameExited": "Game closed",
+      "ServerConnected": "Joined server",
+      "ServerDisconnected": "Left server",
+      "JoinRequested": "Join requested",
+      "PreflightStep": "Preflight step",
+      "CrashDetected": "Crash",
+      "ModChanged": "Mod changed",
+      "ProfileActivated": "Profile activated",
+      "TweakChanged": "Tweak changed",
+      "BackupCreated": "Backup created",
+      "GameFileChanged": "Game file changed",
+      "RepairCompleted": "Repair",
+      "FiveMUpdated": "FiveM updated",
+      "Notify": "Notification"
+    }
+  },
+  "empty": {
+    "title": "No sessions yet",
+    "line": "Play on any server and your time, servers and performance show up here.",
+    "action": "Browse servers",
+    "private": "Recorded only on this PC"
+  },
+  "error": {
+    "load": "Stats could not be loaded"
+  }
+}

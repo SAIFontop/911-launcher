@@ -1,0 +1,18 @@
+# visualsettings.dat fixture (format of the game file: "key value", comments with #)
+# not the vanilla file: only lines the perf tweak and its neighbours need
+
+Tonemapping.bright.filmic.A		0.22
+Tonemapping.bright.filmic.B		0.3
+
+# car lights
+car.headlight.day.emissive.on		1.0
+car.headlight.volume.intensityScale	1.0
+car.headlight.volume.sizeScale		1.2
+car.headlight.volume.outerIntensity	0.4
+
+# coronas
+misc.coronas.sizeScale			1.0
+misc.coronas.intensityScale		1.5
+misc.coronas.underwaterFade		0.0
+
+heli.searchlight.volume.intensityScale	1.0

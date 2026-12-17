@@ -1,0 +1,8 @@
+{
+ "clients": 31,
+ "gametype": "",
+ "hostname": "^1Example ^7Server",
+ "iv": "82335733",
+ "mapname": "",
+ "sv_maxclients": "48"
+}

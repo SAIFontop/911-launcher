@@ -1,0 +1,5 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = "Everything the 911 Launcher UI needs from this section."
+permissions = ["allow-ping", "allow-status", "allow-list", "allow-files", "allow-active", "allow-import", "allow-plan", "allow-install", "allow-discard", "allow-uninstall", "allow-toggle", "allow-set-load-order", "allow-conflicts", "allow-conflict-pick", "allow-health", "allow-compat", "allow-profiles", "allow-profile-save", "allow-profile-delete", "allow-profile-activate", "allow-profile-bind", "allow-weapons", "allow-weapon-apply", "allow-weapon-preview", "allow-graphics-schema", "allow-graphics-doc", "allow-graphics-apply", "allow-preset-apply", "allow-settings-get", "allow-settings-set"]

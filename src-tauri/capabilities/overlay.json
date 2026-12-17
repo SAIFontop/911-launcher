@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "overlay",
+  "description": "In-game overlay window (crates/l911-perf/src/overlay.rs): reads live samples only.",
+  "windows": ["overlay"],
+  "permissions": [
+    "core:event:default",
+    "l911-perf:allow-live-state"
+  ]
+}

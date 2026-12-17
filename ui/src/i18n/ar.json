@@ -1,0 +1,819 @@
+{
+  "app": {
+    "suffix": "لانشر"
+  },
+  "common": {
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "dismiss": "إخفاء",
+    "on": "مفعّل",
+    "off": "متوقف",
+    "reset": "استرجاع",
+    "soon": "قريباً"
+  },
+  "languages": {
+    "en": {
+      "native": "English",
+      "dir": "LTR"
+    },
+    "ar": {
+      "native": "العربية",
+      "dir": "RTL"
+    }
+  },
+  "titlebar": {
+    "search": "ابحث عن سيرفر، مود، أمر…",
+    "notifications": "التنبيهات",
+    "minimize": "تصغير",
+    "maximize": "تكبير",
+    "restore": "استعادة الحجم",
+    "close": "إغلاق",
+    "discord": "ديسكورد 911 فاميلي"
+  },
+  "nav": {
+    "label": "الأقسام",
+    "play": "العب",
+    "servers": "السيرفرات",
+    "mods": "المودات",
+    "files": "الملفات",
+    "repair": "الإصلاح",
+    "crashes": "الكراش",
+    "performance": "الأداء",
+    "stats": "الإحصائيات",
+    "settings": "الإعدادات",
+    "about": "حول"
+  },
+  "palette": {
+    "placeholder": "اكتب أمر أو ابحث…",
+    "empty": "ما فيه نتائج",
+    "goTo": "انتقال",
+    "groups": {
+      "actions": "أوامر",
+      "navigate": "تنقل",
+      "servers": "السيرفرات"
+    },
+    "actions": {
+      "play": "العب في {{server}}",
+      "toArabic": "التبديل للعربية",
+      "toEnglish": "التبديل للإنجليزية",
+      "accent": "اللون التالي",
+      "gallery": "فتح معرض التصميم"
+    },
+    "hint": {
+      "navigate": "تنقل",
+      "select": "اختيار",
+      "close": "إغلاق"
+    }
+  },
+  "notifications": {
+    "title": "التنبيهات",
+    "markAllRead": "تعليم الكل كمقروء",
+    "empty": "ما عندك تنبيهات جديدة"
+  },
+  "notify": {
+    "pureLevelChanged": "{{server}} رفع pureLevel إلى {{level}}",
+    "slotFree_zero": "{{server}} ما فيه أماكن فاضية",
+    "slotFree_one": "{{server}} فيه مكان واحد فاضي",
+    "slotFree_two": "{{server}} فيه مكانين فاضيين",
+    "slotFree_few": "{{server}} فيه {{count}} أماكن فاضية",
+    "slotFree_many": "{{server}} فيه {{count}} مكان فاضي",
+    "slotFree_other": "{{server}} فيه {{count}} مكان فاضي",
+    "fivemUpdated": "FiveM تحدّث إلى build {{build}}",
+    "crashDetected": "كراش في {{server}} — التقرير جاهز",
+    "crashDetectedPlain": "FiveM كرش — التقرير جاهز",
+    "change": {
+      "multiple": "{{server}} غيّر أكثر من إعداد",
+      "enforce_build": "{{server}} صار يطلب build {{value}}",
+      "endpoint": "{{server}} انتقل لعنوان جديد",
+      "server_version": "{{server}} حدّث السيرفر ({{value}})",
+      "resources": "{{server}} غيّر الموارد"
+    },
+    "queue": {
+      "joined": "انفتح مكان في {{server}} — جاري الدخول",
+      "failed": "انفتح مكان في {{server}}، بس الدخول فشل"
+    },
+    "core": {
+      "journal_recovered": "رجعنا التغييرات المؤقتة من الجلسة اللي قبل",
+      "journal_recovery_incomplete": "بعض التغييرات المؤقتة ما رجعت للحين",
+      "session_revert_incomplete": "بعض تغييرات الجلسة ما رجعت",
+      "generic": "{{message}}"
+    }
+  },
+  "toast": {
+    "launched": "دخلت {{server}}",
+    "launchedLine": "التغييرات المؤقتة ترجع لما تطلع.",
+    "exited": "انتهت الجلسة",
+    "exitedLine": "رجعت المودات والتعديلات.",
+    "failed": "توقف التشغيل",
+    "copied": "تم نسخ عنوان الدخول",
+    "launchOnly": "تشغيل FiveM بدون دخول سيرفر",
+    "cancelTooLate": "فات وقت الإلغاء — FiveM قاعد يشتغل"
+  },
+  "play": {
+    "live": "مباشر",
+    "full": "ممتلئ",
+    "ping": "{{ms}} ms",
+    "profile": "البروفايل",
+    "profiles": "البروفايلات",
+    "modsCount_zero": "بدون مودات",
+    "modsCount_one": "مود واحد",
+    "modsCount_two": "مودين",
+    "modsCount_few": "{{count}} مودات",
+    "modsCount_many": "{{count}} مود",
+    "modsCount_other": "{{count}} مود",
+    "more": "المزيد",
+    "favorites": "المفضلة",
+    "add": "إضافة سيرفر",
+    "scrollBack": "السابق",
+    "scrollForward": "التالي",
+    "button": {
+      "play": "العب",
+      "checking": "يفحص…",
+      "applying": "يطبق البروفايل…",
+      "launching": "يشغّل…",
+      "running": "داخل اللعبة"
+    },
+    "phase": {
+      "checking": "يفحص",
+      "applying": "يطبق",
+      "launching": "يشغّل"
+    },
+    "menu": {
+      "details": "تفاصيل السيرفر",
+      "copyAddress": "نسخ عنوان الدخول",
+      "launchOnly": "تشغيل بدون دخول",
+      "cancel": "إلغاء التشغيل",
+      "simulateExit": "محاكاة إغلاق اللعبة"
+    },
+    "confirmRunning": {
+      "title": "FiveM شغال من قبل",
+      "body": "تدخل السيرفر هذا من اللعبة الشغالة؟ تعديل ملفات اللعبة ينتخطى في هالجلسة.",
+      "join": "ادخل من اللعبة",
+      "cancel": "إلغاء"
+    }
+  },
+  "profiles": {
+    "builtin": {
+      "performance": "أداء",
+      "balanced": "متوازن",
+      "cinematic": "سينمائي"
+    }
+  },
+  "ready": {
+    "title": "جاهز",
+    "titleWarn_zero": "جاهز",
+    "titleWarn_one": "جاهز · ملاحظة",
+    "titleWarn_two": "جاهز · ملاحظتين",
+    "titleWarn_few": "جاهز · {{count}} ملاحظات",
+    "titleWarn_many": "جاهز · {{count}} ملاحظة",
+    "titleWarn_other": "جاهز · {{count}} ملاحظة",
+    "open": "فتح {{section}}",
+    "build": {
+      "label": "نسخة اللعبة",
+      "ok": "Build {{build}} موجود.",
+      "warn": "Build {{build}} بينزل أول.",
+      "danger": "Build {{build}} ناقص.",
+      "why": "السيرفر يفرض build معين، ولازم يكون عند FiveM قبل الدخول.",
+      "notEnforced": "السيرفر ما يفرض build، وFiveM يستخدم b{{build}}."
+    },
+    "mods": {
+      "label": "المودات",
+      "allowed": "مسموحة",
+      "paused_zero": "ولا واحد",
+      "paused_one": "واحد موقوف",
+      "paused_two": "اثنين موقوفة",
+      "paused_few": "{{count}} موقوفة",
+      "paused_many": "{{count}} موقوف",
+      "paused_other": "{{count}} موقوف",
+      "ok": "كل المودات مسموحة في pureLevel {{level}}.",
+      "warn_zero": "ما فيه مودات بتتوقف (pureLevel {{level}}).",
+      "warn_one": "مود واحد بيتوقف لهالجلسة (pureLevel {{level}}).",
+      "warn_two": "مودين بيتوقفون لهالجلسة (pureLevel {{level}}).",
+      "warn_few": "{{count}} مودات بتتوقف لهالجلسة (pureLevel {{level}}).",
+      "warn_many": "{{count}} مود بيتوقف لهالجلسة (pureLevel {{level}}).",
+      "warn_other": "{{count}} مود بيتوقف لهالجلسة (pureLevel {{level}}).",
+      "danger": "المودات تتعارض مع pureLevel {{level}}.",
+      "why": "المودات الممنوعة تنتقل جانباً مع نسخة احتياطية، وترجع لما تسكر اللعبة."
+    },
+    "cache": {
+      "label": "الكاش",
+      "ok": "الكاش {{size}}، تحت الحد.",
+      "warn": "الكاش {{size}}. بيتنظف تنظيف خفيف أول.",
+      "danger": "الكاش {{size}} ويحتاج تنظيف.",
+      "why": "الكاش الكبير يبطئ الدخول. ينظف بس مجلدات الكاش الآمنة."
+    },
+    "vram": {
+      "label": "VRAM",
+      "ok": "متوقع {{used}} من {{total}} GB.",
+      "warn": "متوقع {{used}} من {{total}} GB — قريب من الحد.",
+      "danger": "متوقع {{used}} من {{total}} GB — فوق الحد.",
+      "why": "السيرفرات الثقيلة والبروفايلات البصرية تاخذ ذاكرة رسوميات أكثر. قريب من الحد ممكن تتأخر الخامات."
+    },
+    "crashes": {
+      "label": "الكراش",
+      "ok": "ما فيه كراشات على هالسيرفر.",
+      "warn_zero": "ما فيه كراشات قريبة.",
+      "warn_one": "كراش واحد قريب هنا.",
+      "warn_two": "كراشين قريبين هنا.",
+      "warn_few": "{{count}} كراشات قريبة هنا.",
+      "warn_many": "{{count}} كراش قريب هنا.",
+      "warn_other": "{{count}} كراش قريب هنا.",
+      "danger_zero": "ما فيه كراش متكرر.",
+      "danger_one": "كراش واحد بنفس السبب هنا.",
+      "danger_two": "كراشين بنفس السبب هنا.",
+      "danger_few": "{{count}} كراشات بنفس السبب هنا.",
+      "danger_many": "{{count}} كراش بنفس السبب هنا.",
+      "danger_other": "{{count}} كراش بنفس السبب هنا.",
+      "why": "الكراش المتكرر بنفس السبب غالباً له حل معروف في تقرير الكراش."
+    },
+    "unavailable": {
+      "noSource": "ما انفحص للحين: القسم هذا ما يعطي المعلومة.",
+      "noFiveM": "ما لقينا FiveM، فما نقدر نفحصه.",
+      "error": "ما قدرنا نفحصه الحين.",
+      "notEnforced": "السيرفر ما يفرض build."
+    }
+  },
+  "preflight": {
+    "title": "خط التجهيز",
+    "step": {
+      "game": "فحص اللعبة",
+      "server": "حالة السيرفر",
+      "build": "نسخة اللعبة",
+      "mods": "توافق المودات",
+      "profile": "البروفايل",
+      "cache": "الكاش",
+      "performance": "الأداء",
+      "launch": "التشغيل",
+      "monitor": "انتظار اللعبة"
+    },
+    "status": {
+      "pending": "ينتظر",
+      "running": "شغال",
+      "ok": "تم",
+      "warn": "تم · ملاحظة",
+      "skipped": "تخطي",
+      "failed": "فشل"
+    }
+  },
+  "server": {
+    "overview": "نظرة عامة",
+    "connection": "الاتصال",
+    "players": "اللاعبين",
+    "ping": "البنق",
+    "framework": "الإطار",
+    "build": "Build اللعبة",
+    "pureLevel": "pureLevel",
+    "onesync": "OneSync",
+    "address": "العنوان",
+    "endpointKind": "المسار",
+    "country": "الدولة",
+    "resources": "الموارد",
+    "kind": {
+      "direct": "مباشر",
+      "relay": "Cfx relay",
+      "cdn_proxy": "بروكسي محمي",
+      "private": "شبكة محلية"
+    }
+  },
+  "pages": {
+    "backToPlay": "رجوع للعب",
+    "servers": {
+      "description": "تصفح السيرفرات وفلترها وأضفها للمفضلة.",
+      "emptyTitle": "متصفح السيرفرات جاي",
+      "emptyLine": "القائمة الحية والفلاتر والتفاصيل تجي مع قسم السيرفرات."
+    },
+    "mods": {
+      "description": "ركّب المودات وشغّلها ونظّمها في بروفايلات.",
+      "emptyTitle": "مدير المودات جاي",
+      "emptyLine": "التركيب بالسحب والبروفايلات تجي مع قسم المودات."
+    },
+    "files": {
+      "description": "ملفات اللعبة والمحررات والنسخ الاحتياطية.",
+      "emptyTitle": "مساحة الملفات جاية",
+      "emptyLine": "الشجرة والمحرر والنسخ تجي مع قسم الملفات."
+    },
+    "repair": {
+      "description": "افحص تثبيت FiveM وأصلحه.",
+      "emptyTitle": "فحص الإصلاح جاي",
+      "emptyLine": "الفحوصات والإصلاح بضغطة يجون مع قسم الإصلاح."
+    },
+    "crashes": {
+      "description": "وش طاح، وليش، وكيف تصلحه.",
+      "emptyTitle": "ما فيه تقارير كراش",
+      "emptyLine": "الخط الزمني والتقارير تجي مع قسم الكراش."
+    },
+    "performance": {
+      "description": "زمن الإطارات والاختبارات والتعديلات.",
+      "emptyTitle": "مختبر الأداء جاي",
+      "emptyLine": "رسم الإطارات الحي والتعديلات تجي مع قسم الأداء."
+    },
+    "stats": {
+      "description": "وقت لعبك وجلساتك وسجلك.",
+      "emptyTitle": "ما فيه إحصائيات للحين",
+      "emptyLine": "العب كم جلسة وتطلع أرقامك هنا."
+    },
+    "settings": {
+      "description": "اللغة والشكل وسلوك اللانشر."
+    }
+  },
+  "settings": {
+    "sections": "الأقسام",
+    "section": {
+      "general": "عام",
+      "appearance": "المظهر",
+      "paths": "مسارات اللعبة",
+      "cache": "الكاش",
+      "sounds": "الأصوات",
+      "updates": "التحديثات"
+    },
+    "language": {
+      "title": "اللغة",
+      "line": "العربية تقلب البرنامج كامل من اليمين لليسار."
+    },
+    "accent": {
+      "title": "اللون الأساسي",
+      "line": "يستخدم في زر اللعب والقسم النشط والتحديد.",
+      "preview": "معاينة",
+      "siren": "أحمر السيرين",
+      "blue": "أزرق الطوارئ",
+      "amber": "كهرماني",
+      "mint": "أخضر الإشارة",
+      "family": "تيل 911 فاميلي"
+    },
+    "motion": {
+      "title": "الحركة",
+      "line": "يتبع إعداد \"إظهار الحركات\" في ويندوز.",
+      "system": "تقليل الحركة يتفعل تلقائياً لما ويندوز يطلبه."
+    },
+    "saveFailed": "ما قدرت أحفظ الإعداد",
+    "tray": {
+      "title": "خله شغال جنب الساعة",
+      "line": "إذا سكّرت النافذة يتخبى البرنامج جنب الساعة، والطابور ومراقبة الكراش يكملون."
+    },
+    "paths": {
+      "key": {
+        "fivem_app": "مجلد FiveM.app",
+        "citizenfx_dir": "مجلد بيانات CitizenFX",
+        "gta_path": "مجلد GTA V",
+        "gta_path_cl2": "مجلد GTA V Enhanced"
+      },
+      "line": {
+        "fivem_app": "مكان عميل FiveM والمودات والإضافات والكاش.",
+        "citizenfx_dir": "الإعدادات والسيرفرات المحفوظة والملفات اللي يكتبها FiveM لكل مستخدم.",
+        "gta_path": "لازم يكون فيه GTA5.exe و x64a.rpf. ينقرا من CitizenFX.ini إذا ما حددته.",
+        "gta_path_cl2": "تحتاجه بس إذا تلعب نسخة Enhanced."
+      },
+      "auto": "تلقائي",
+      "custom": "مخصص",
+      "valid": "موجود",
+      "broken": "غير صالح",
+      "none": "غير محدد",
+      "browse": "تغيير…",
+      "reset": "رجّعه تلقائي",
+      "checking": "جاري الفحص…",
+      "saved": "انحفظ المسار ولقينا FiveM من جديد",
+      "invalid": "هالمجلد ما يصلح",
+      "notFound": "ما لقينا FiveM تلقائياً.",
+      "install": "التثبيت",
+      "build": "بلد b{{build}}",
+      "builds": "البلدات {{builds}}",
+      "pure": "Pure level {{level}}"
+    },
+    "cache": {
+      "now": "الكاش الحين",
+      "nowLine": "التنظيف يمر عبر قسم الإصلاح، ويوريك بالضبط شو بينحذف قبل.",
+      "light": "الكاش الخفيف",
+      "full": "كل اللي ينحذف بالتنظيف الكامل",
+      "clean": "تنظيف…",
+      "protected": "ملفات لعبتك. ما تنلمس أبد.",
+      "limit": "حد الكاش الخفيف",
+      "limitLine": "فوق هالحد لوحة الجاهزية تنبهك والإصلاح يقترح تنظيف.",
+      "fullLimit": "حد الكاش الكامل",
+      "fullLimitLine": "فوق هالحد الفحص الكامل يقترح التنظيف العميق.",
+      "auto": "نظّف قبل PLAY إذا تعدى الحد",
+      "autoLine": "الكاش الخفيف ما ينحفظ له نسخة، عشان كذا مقفل لين تشغله انت.",
+      "scan": "فحص سريع أول ما يشتغل البرنامج",
+      "scanLine": "النتيجة تطلع في لوحة الجاهزية."
+    },
+    "sounds": {
+      "enabled": "أصوات البرنامج",
+      "enabledLine": "نغمات قصيرة يسويها البرنامج نفسه. ما يطلع شي داخل اللعبة.",
+      "volume": "الصوت",
+      "test": "تشغيل",
+      "event": {
+        "launch": {
+          "title": "ضغط PLAY",
+          "line": "صفارة نغمتين أول ما يبدأ التشغيل."
+        },
+        "started": {
+          "title": "اللعبة اشتغلت",
+          "line": "نغمة طالعة أول ما يفتح FiveM."
+        },
+        "failed": {
+          "title": "فشل التشغيل",
+          "line": "نغمة واطية إذا وقف التشغيل على خطأ."
+        },
+        "notify": {
+          "title": "التنبيهات",
+          "line": "رنة خفيفة لمكان في الطابور أو كراش أو تغيير في السيرفر."
+        }
+      }
+    },
+    "updates": {
+      "title": "قناة التحديث",
+      "line": "التحديثات موقعة. البرنامج يرفض أي ملف توقيعه ما يطابق.",
+      "auto": "نبهني إذا نزل تحديث",
+      "autoLine": "البرنامج يفحص بعد التشغيل بـ30 ثانية وكل 6 ساعات. التثبيت بقرارك.",
+      "installed": "المثبت",
+      "installedLine": "النسخة الشغالة الحين.",
+      "foundTitle": "التحديث {{version}} جاهز",
+      "foundLine": "ثبّته من الإعدادات › التحديثات."
+    }
+  },
+  "gallery": {
+    "title": "نظام التصميم",
+    "description": "كل المكونات وحالاتها، من الـ tokens بس.",
+    "colors": "الألوان",
+    "type": "الخطوط",
+    "buttons": "الأزرار",
+    "playButton": "زر اللعب",
+    "tags": "الوسوم والحالة",
+    "rail": "الشريط الجانبي",
+    "hero": "واجهة السيرفر",
+    "preflight": "لوحة الجاهزية",
+    "cards": "بطاقات السيرفرات",
+    "controls": "أدوات التحكم",
+    "overlays": "النوافذ والتنبيهات",
+    "loading": "التحميل",
+    "empty": "الحالة الفاضية",
+    "chart": "الرسم البياني",
+    "disabled": "معطل",
+    "toggle": "مفتاح",
+    "invalid": "قيمة غلط",
+    "outside": "خارج المدى الآمن",
+    "fov": "مجال الرؤية",
+    "lod": "مسافة التفاصيل",
+    "frametime": "زمن الإطار",
+    "baseline": "الأساس",
+    "openDrawer": "فتح الدرج",
+    "openServerDrawer": "فتح درج السيرفر",
+    "openDialog": "فتح نافذة",
+    "openPalette": "فتح لوحة الأوامر",
+    "size": {
+      "sm": "صغير",
+      "md": "متوسط",
+      "lg": "كبير"
+    },
+    "status": {
+      "online": "متصل",
+      "outdated": "قديم",
+      "blocked": "ممنوع"
+    },
+    "toast": {
+      "ok": "تنبيه نجاح",
+      "warn": "تنبيه تحذير",
+      "danger": "تنبيه خطأ",
+      "info": "تنبيه معلومة"
+    },
+    "table": {
+      "title": "جدول بيانات",
+      "name": "الاسم"
+    },
+    "dialog": {
+      "title": "تحذف النسخة الاحتياطية؟",
+      "line": "ما تقدر ترجعها بعد الحذف."
+    },
+    "sample": {
+      "h2": "عنوان قسم",
+      "body": "نص عادي لواجهة الاستخدام.",
+      "small": "تلميحات ووسوم",
+      "arabic": "خط عربي واضح للواجهة",
+      "repair": "إصلاح الكل",
+      "delete": "حذف"
+    }
+  },
+  "srv": {
+    "summary": "{{servers}} سيرفر · {{players}} لاعب متصل",
+    "loadingList": "جاري تحميل قائمة السيرفرات…",
+    "search": "ابحث بالاسم أو الوسم أو الكود أو العنوان",
+    "view": {
+      "grid": "شبكة",
+      "list": "قائمة"
+    },
+    "refresh": "تحديث القائمة",
+    "refreshing": "جاري التحديث…",
+    "updatedAt": "آخر تحديث {{time}}",
+    "sort": {
+      "label": "الترتيب",
+      "relevance": "الأنسب",
+      "players": "الأكثر لاعبين",
+      "name": "الاسم",
+      "upvotes": "التصويت",
+      "ping": "أقل ping"
+    },
+    "filter": {
+      "country": "الدولة",
+      "allCountries": "كل الدول",
+      "language": "اللغة",
+      "allLanguages": "كل اللغات",
+      "framework": "الإطار",
+      "allFrameworks": "كل الأطر",
+      "route": "المسار",
+      "allRoutes": "كل المسارات",
+      "more": "الفلاتر",
+      "reset": "إعادة ضبط",
+      "hideFull": "إخفاء الممتلئ",
+      "hideEmpty": "إخفاء الفاضي",
+      "hideAllowlisted": "إخفاء الوايت لست",
+      "favoritesOnly": "المفضلة فقط",
+      "minPlayers": "أقل عدد لاعبين",
+      "tags": "الوسوم"
+    },
+    "results": "{{total}} سيرفر · {{ms}} ms",
+    "empty": {
+      "title": "ما فيه سيرفر مطابق",
+      "line": "خفف الفلاتر أو جرب بحث ثاني."
+    },
+    "offline": {
+      "title": "القائمة الحية تحتاج تطبيق سطح المكتب",
+      "line": "افتح 911 Launcher عشان تتصفح السيرفرات."
+    },
+    "noList": {
+      "title": "ما فيه قائمة سيرفرات للحين",
+      "line": "القائمة تعيد المحاولة كل دقيقة."
+    },
+    "col": {
+      "name": "السيرفر",
+      "players": "اللاعبين",
+      "ping": "Ping",
+      "country": "الدولة",
+      "framework": "الإطار",
+      "route": "المسار",
+      "build": "نسخة اللعبة"
+    },
+    "tab": {
+      "overview": "نظرة عامة",
+      "players": "اللاعبين",
+      "resources": "الموارد",
+      "history": "السجل",
+      "changes": "التغييرات"
+    },
+    "favorite": {
+      "add": "إضافة للمفضلة",
+      "remove": "إزالة من المفضلة"
+    },
+    "queue": {
+      "start": "انتظر مكان فاضي",
+      "cancel": "إيقاف الانتظار",
+      "progress": "انتظار · {{clients}}/{{max}}",
+      "state": {
+        "waiting": "بانتظار مكان فاضي",
+        "joining": "فيه مكان — جاري الدخول",
+        "joined": "دخلت",
+        "timed_out": "توقف بعد 30 دقيقة",
+        "cancelled": "توقف",
+        "failed": "فشل الدخول"
+      }
+    },
+    "copyConnect": "نسخ أمر الاتصال",
+    "more": "المزيد",
+    "fw": {
+      "Unknown": "غير معروف"
+    },
+    "fwSource": {
+      "tags": "من الوسوم",
+      "resources": "من الموارد",
+      "none": "غير مكتشف"
+    },
+    "allowlisted": "وايت لست",
+    "anticheat": "مضاد الغش",
+    "none": "لا يوجد",
+    "version": "نسخة السيرفر",
+    "owner": "المالك",
+    "locale": "اللغة",
+    "upvotes": "التصويت",
+    "provider": "المزود",
+    "network": "الشبكة",
+    "source": {
+      "label": "مصدر العنوان",
+      "api": "قائمة السيرفرات",
+      "log": "اتصالك",
+      "saved": "آخر اتصال"
+    },
+    "hidden": "خلف relay أو proxy. 911 يعرض العنوان المعلن فقط.",
+    "knownEndpoints": "عناوين اتصلت فيها",
+    "players": {
+      "empty": "قائمة اللاعبين غير متاحة",
+      "emptyLine": "السيرفر ما يشاركها.",
+      "id": "ID",
+      "name": "الاسم",
+      "ping": "Ping"
+    },
+    "resources": {
+      "total": "{{total}} مورد",
+      "emptyLine": "السيرفر ما يشارك موارده."
+    },
+    "group": {
+      "framework": "الإطار",
+      "anticheat": "مضاد الغش",
+      "voice": "الصوت",
+      "database": "قاعدة البيانات",
+      "admin": "الإدارة",
+      "other": "أخرى"
+    },
+    "history": {
+      "empty": "ما فيه سجل للحين",
+      "emptyLine": "عدد اللاعبين ينسجل للمفضلة كل 5 دقائق.",
+      "range": {
+        "day": "24 ساعة",
+        "week": "7 أيام",
+        "month": "30 يوم"
+      },
+      "players": "اللاعبين",
+      "peak": "أوقات الذروة",
+      "peakAt": "الذروة تقريباً {{day}} {{hour}}:00"
+    },
+    "day": {
+      "0": "الإثنين",
+      "1": "الثلاثاء",
+      "2": "الأربعاء",
+      "3": "الخميس",
+      "4": "الجمعة",
+      "5": "السبت",
+      "6": "الأحد"
+    },
+    "changes": {
+      "empty": "ما فيه تغييرات",
+      "emptyLine": "تغييرات نسخة اللعبة والـ pureLevel والموارد تطلع هنا."
+    },
+    "field": {
+      "enforce_build": "نسخة اللعبة",
+      "pure_level": "pureLevel",
+      "server_version": "نسخة السيرفر",
+      "resources": "الموارد",
+      "endpoint": "العنوان"
+    },
+    "error": {
+      "network": "ما فيه اتصال بقائمة السيرفرات.",
+      "timeout": "السيرفر ما رد بالوقت.",
+      "http": "قائمة السيرفرات رجعت خطأ.",
+      "not_found": "السيرفر طافي أو انحذف.",
+      "api_paused": "قائمة السيرفرات مشغولة — بنعيد المحاولة بعد شوي.",
+      "invalid_response": "رد غير متوقع من قائمة السيرفرات.",
+      "unknown_server": "السيرفر مو موجود بالقائمة.",
+      "busy": "فيه تحديث شغال.",
+      "db": "ما قدرنا نحفظ بيانات السيرفر.",
+      "players_hidden": "السيرفر يخفي قائمة اللاعبين.",
+      "generic": "صار خطأ."
+    }
+  },
+  "about": {
+    "name": "911 Launcher",
+    "description": "النسخة، والمكونات المدمجة، والشكر.",
+    "tagline": "لانشر FiveM",
+    "linkFailed": "ما قدرنا نفتح الرابط",
+    "build": {
+      "commit": "رقم البناء (commit)",
+      "date": "تاريخ البناء (UTC)",
+      "runtime": "المنصة ونسخة Tauri",
+      "debug": "نسخة تطوير",
+      "variant": {
+        "full": "النسخة الكاملة",
+        "distributable": "نسخة التوزيع"
+      }
+    },
+    "update": {
+      "title": "التحديثات",
+      "check": "دوّر على تحديث",
+      "checking": "يدوّر…",
+      "install": "ثبّت {{version}}",
+      "installing": "يثبّت…",
+      "installFailed": "التحديث ما تثبّت",
+      "checkedAt": "آخر فحص {{time}}",
+      "state": {
+        "idle": "ما انفحص",
+        "up_to_date": "محدّث",
+        "available": "{{version}} متوفر",
+        "unreachable": "السيرفر ما يرد",
+        "error": "الفحص فشل",
+        "disabled": "مقفل بهالنسخة"
+      },
+      "line": {
+        "idle": "اللانشر يفحص عند التشغيل وكل 6 ساعات.",
+        "checking": "نسأل سيرفر التحديثات…",
+        "up_to_date": "عندك آخر نسخة.",
+        "available": "النسخة {{version}} موقّعة وجاهزة. اللانشر يعيد التشغيل عشان يثبتها.",
+        "unreachable": "سيرفر التحديثات ما رد. كل شي ثاني شغال، ويحاول مرة ثانية بعدين.",
+        "error": "السيرفر رد، بس ما قدرنا نتأكد من التحديث.",
+        "disabled": "هالنسخة ما فيها قناة تحديث."
+      }
+    },
+    "components": {
+      "title": "المكونات",
+      "helper": {
+        "name": "المساعد بصلاحية المدير",
+        "line": "يطلب صلاحية المدير بس إذا تعديل يحتاجها"
+      },
+      "presentmon": {
+        "name": "PresentMon 2.6.1",
+        "line": "توقيت الفريمات، ببصمة مثبتة"
+      },
+      "gtaformats": {
+        "name": "gtaformats",
+        "line": "يفتح أرشيفات GTA وصيغها"
+      },
+      "state": {
+        "present": "جاهز",
+        "missing": "مفقود",
+        "excluded": "مو بهالنسخة",
+        "user_supplied": "أضفته أنت",
+        "hash_mismatch": "ملف غلط"
+      },
+      "noPath": {
+        "missing": "ما لقيناه جنب اللانشر",
+        "excluded": "مستبعد عن قصد"
+      },
+      "test": "اختبر",
+      "testOk": "gtaformats رد",
+      "testDetail": "البروتوكول {{protocol}} · v{{version}}",
+      "testFailed": "gtaformats ما رد"
+    },
+    "credits": {
+      "title": "الشكر",
+      "source": "المصدر",
+      "site": "الموقع",
+      "licenseLink": "الرخصة",
+      "dbip": {
+        "name": "DB-IP Lite",
+        "by": "DB-IP",
+        "license": "CC BY 4.0",
+        "attribution": "IP Geolocation by DB-IP",
+        "line": "دولة وشبكة كل سيرفر، بدون اتصال."
+      },
+      "presentmon": {
+        "name": "PresentMon",
+        "by": "Intel Corporation",
+        "license": "MIT",
+        "line": "توقيت الفريمات لقسم الأداء."
+      },
+      "codewalker": {
+        "name": "CodeWalker",
+        "by": "dexyfex",
+        "license": "بدون رخصة مفتوحة",
+        "line": "يقرأ أرشيفات وصيغ GTA V في قسم الملفات.",
+        "notIncluded": "مو موجود بهالنسخة.",
+        "terms": "⁦© 2017–2019 dexyfex⁩. الكود منشور لأغراض تعليمية بس، وما فيه إذن بإعادة التوزيع. مدمج بالنسخ المحلية بس."
+      }
+    },
+    "oss": {
+      "title": "مفتوح المصدر",
+      "line": "حزمة داخل ⁦911 Launcher⁩",
+      "generated": "انولّدت {{date}}",
+      "byLicense": "الحزم حسب الرخصة",
+      "others": "رخص ثانية",
+      "all": "كل الرخص",
+      "notices": "نصوص الرخص كاملة",
+      "drawerLine": "{{count}} حزمة، كل وحدة برخصتها.",
+      "search": "دوّر حزمة",
+      "empty": "ما فيه حزمة تطابق",
+      "eco": {
+        "all": "الكل",
+        "rust": "Rust",
+        "npm": "الواجهة",
+        "dotnet": "⁦.NET⁩"
+      }
+    },
+    "community": {
+      "join": "انضم لـ 911 فاميلي في ديسكورد"
+    }
+  },
+  "errors": {
+    "unknown": "صار خطأ.",
+    "core": {
+      "game_running": "FiveM شغال من قبل.",
+      "fivem_not_found": "ما لقينا FiveM. حدد مكانه من الإعدادات.",
+      "invalid_target": "عنوان السيرفر غير صالح.",
+      "preflight_busy": "فيه تشغيل ثاني ما خلص.",
+      "preflight_cancelled": "انلغى التشغيل.",
+      "launch_failed": "ما قدرنا نشغل FiveM.",
+      "game_not_started": "FiveM ما اشتغل.",
+      "helper_denied": "انرفضت صلاحية المدير.",
+      "other": "صار خطأ."
+    },
+    "servers": {
+      "unknown_server": "السيرفر هذا ما عاد موجود في القائمة.",
+      "timeout": "السيرفر ما رد في الوقت.",
+      "network": "ما فيه اتصال بقائمة السيرفرات.",
+      "not_found": "ما لقينا السيرفر.",
+      "api_paused": "قائمة السيرفرات موقفة."
+    },
+    "app": {
+      "licenses_missing": "قائمة الرخص مو موجودة بهالنسخة.",
+      "licenses_invalid": "ما قدرنا نقرأ قائمة الرخص.",
+      "open_failed": "ما قدرنا نفتحه.",
+      "update_failed": "التحديث فشل.",
+      "update_none": "ما فيه تحديث نثبته.",
+      "internal": "صار خطأ."
+    }
+  }
+}

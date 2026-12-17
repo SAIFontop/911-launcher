@@ -1,0 +1,681 @@
+{
+  "version": 1,
+  "_doc": "Crash knowledge base (SYSTEM.md 2.5). Each entry: `match` lists independent kinds of evidence; every kind present counts once. Confidence = confirmed with >= 2 kinds, likely with 1, never above the entry's `confidence` ceiling. `require` = kinds that must be present. `evidence` says what the entry matches and why; `sources` say where that knowledge comes from. Module lists below decide what is flagged as overlay / injector / third party.",
+  "module_classes": {
+    "game": [
+      "gta5.exe",
+      "fivem_*gtaprocess*.exe",
+      "fivem_*gtaprocess"
+    ],
+    "gpu_driver": [
+      {
+        "pattern": "nvwgf2um*.dll",
+        "label": "NVIDIA Direct3D 10/11 driver"
+      },
+      {
+        "pattern": "nvldumd*.dll",
+        "label": "NVIDIA user-mode driver loader"
+      },
+      {
+        "pattern": "nvd3dum*.dll",
+        "label": "NVIDIA Direct3D 9 driver"
+      },
+      {
+        "pattern": "nvgpucomp64.dll",
+        "label": "NVIDIA shader compiler"
+      },
+      {
+        "pattern": "nvumdshim*.dll",
+        "label": "NVIDIA user-mode driver shim"
+      },
+      {
+        "pattern": "nvoglv64.dll",
+        "label": "NVIDIA OpenGL driver"
+      },
+      {
+        "pattern": "nvapi64.dll",
+        "label": "NVIDIA NVAPI"
+      },
+      {
+        "pattern": "atidxx64.dll",
+        "label": "AMD Direct3D 11 driver"
+      },
+      {
+        "pattern": "atiumd64.dll",
+        "label": "AMD Direct3D 9 driver"
+      },
+      {
+        "pattern": "aticfx64.dll",
+        "label": "AMD driver"
+      },
+      {
+        "pattern": "amdxx64.dll",
+        "label": "AMD Direct3D 12 driver"
+      },
+      {
+        "pattern": "amdxc64.dll",
+        "label": "AMD shader compiler"
+      },
+      {
+        "pattern": "igd10iumd64.dll",
+        "label": "Intel Direct3D 11 driver"
+      },
+      {
+        "pattern": "igdumdim64.dll",
+        "label": "Intel Direct3D 9 driver"
+      },
+      {
+        "pattern": "igd12umd64.dll",
+        "label": "Intel Direct3D 12 driver"
+      },
+      {
+        "pattern": "igc64.dll",
+        "label": "Intel graphics compiler"
+      }
+    ],
+    "overlay": [
+      {
+        "pattern": "discordhook64.dll",
+        "label": "Discord overlay"
+      },
+      {
+        "pattern": "gameoverlayrenderer64.dll",
+        "label": "Steam overlay"
+      },
+      {
+        "pattern": "rtsshooks64.dll",
+        "label": "RivaTuner Statistics Server (MSI Afterburner OSD)"
+      },
+      {
+        "pattern": "graphics-hook64.dll",
+        "label": "OBS game capture"
+      },
+      {
+        "pattern": "nvspcap64.dll",
+        "label": "NVIDIA ShadowPlay / Share capture"
+      },
+      {
+        "pattern": "eosovh-win64-shipping.dll",
+        "label": "Epic Games overlay"
+      },
+      {
+        "pattern": "fraps64.dll",
+        "label": "Fraps"
+      },
+      {
+        "pattern": "action_x64.dll",
+        "label": "Mirillis Action! capture"
+      },
+      {
+        "pattern": "reshade64.dll",
+        "label": "ReShade"
+      }
+    ],
+    "injector": [
+      {
+        "pattern": "scripthookv.dll",
+        "label": "Script Hook V (single-player script loader)"
+      },
+      {
+        "pattern": "dinput8.dll",
+        "label": "ASI loader (dinput8.dll next to the game)",
+        "paths": [
+          "gta"
+        ]
+      },
+      {
+        "pattern": "dsound.dll",
+        "label": "ASI loader (dsound.dll next to the game)",
+        "paths": [
+          "gta"
+        ]
+      },
+      {
+        "pattern": "*.asi",
+        "label": "ASI plugin"
+      }
+    ],
+    "trusted": [
+      {
+        "pattern": "mpoav.dll",
+        "label": "Microsoft Defender"
+      },
+      {
+        "pattern": "mpclient.dll",
+        "label": "Microsoft Defender"
+      },
+      {
+        "pattern": "socialclub*.dll",
+        "label": "Rockstar Games Social Club"
+      },
+      {
+        "pattern": "libcef.dll",
+        "label": "Chromium Embedded Framework"
+      }
+    ],
+    "gta_files": [
+      "bink2w64.dll",
+      "gfsdk_*.dll",
+      "gpuperfapi*.dll",
+      "nvpmapi*.dll",
+      "d3dcompiler_46.dll",
+      "gta5.exe",
+      "playgtav.exe"
+    ]
+  },
+  "entries": [
+    {
+      "id": "gpu-tdr",
+      "cause_key": "crash.gpu_tdr.cause",
+      "match": {
+        "event": [
+          "tdr"
+        ],
+        "module_category": [
+          "gpu_driver"
+        ],
+        "log_contains": [
+          "DXGI_ERROR_DEVICE_REMOVED",
+          "DXGI_ERROR_DEVICE_HUNG",
+          "DXGI_ERROR_DEVICE_RESET"
+        ]
+      },
+      "require": [
+        "event"
+      ],
+      "fix_ids": [
+        "sys.update_gpu_driver",
+        "perf.lower_settings"
+      ],
+      "confidence": "confirmed",
+      "evidence": "System event 4101 (provider Display) within 2 minutes of the crash means Windows' Timeout Detection and Recovery reset the graphics driver because the GPU stopped responding; the game loses its Direct3D device and crashes. A fault inside the GPU driver's user-mode DLL or a DXGI device-removed error in the log is a second, independent sign.",
+      "sources": [
+        "Microsoft Learn: Timeout Detection and Recovery (TDR)",
+        "Microsoft Learn: DXGI_ERROR codes (device removed / hung / reset)"
+      ],
+      "text": {
+        "en": {
+          "title": "Graphics driver stopped responding",
+          "cause": "Windows reset the graphics driver because the GPU stopped answering (TDR). Typical causes: an unstable GPU overclock or undervolt, overheating, or a driver bug. Update or clean-install the driver and remove any GPU overclock."
+        },
+        "ar": {
+          "title": "تعريف كرت الشاشة توقف عن الاستجابة",
+          "cause": "ويندوز أعاد تشغيل تعريف كرت الشاشة لأن الكرت توقف عن الرد (TDR). الأسباب المعتادة: كسر سرعة غير مستقر، حرارة عالية، أو خلل في التعريف. حدّث التعريف أو ثبته من جديد وشيل أي كسر سرعة."
+        }
+      }
+    },
+    {
+      "id": "gpu-driver-fault",
+      "cause_key": "crash.gpu_driver.cause",
+      "match": {
+        "module_category": [
+          "gpu_driver"
+        ],
+        "event": [
+          "app_error"
+        ]
+      },
+      "require": [
+        "module_category"
+      ],
+      "fix_ids": [
+        "sys.update_gpu_driver",
+        "perf.lower_settings"
+      ],
+      "confidence": "likely",
+      "evidence": "The faulting instruction is inside the graphics driver's user-mode DLL (classified from module_classes.gpu_driver). That places the crash in driver code, but the driver may be reacting to bad input from the game, so this alone is not proof that the driver is at fault.",
+      "sources": [
+        "Faulting module from the minidump exception record"
+      ],
+      "text": {
+        "en": {
+          "title": "Crash inside the graphics driver",
+          "cause": "The game crashed inside the graphics driver. Updating (or rolling back) the driver fixes many of these; very high texture settings or an unstable GPU overclock can trigger them too."
+        },
+        "ar": {
+          "title": "كراش داخل تعريف كرت الشاشة",
+          "cause": "اللعبة كرشت داخل تعريف كرت الشاشة. تحديث التعريف (أو الرجوع لنسخة أقدم) يحل كثير منها، وإعدادات التكسشر العالية جداً أو كسر السرعة غير المستقر ممكن يسببها."
+        }
+      }
+    },
+    {
+      "id": "gpu-vram",
+      "cause_key": "crash.gpu_oom.cause",
+      "match": {
+        "log_contains": [
+          "ERR_GFX_D3D_DEFERRED_MEM",
+          "ERR_GFX_D3D_NOMEM",
+          "out of video memory"
+        ],
+        "module_category": [
+          "gpu_driver"
+        ]
+      },
+      "require": [
+        "log"
+      ],
+      "fix_ids": [
+        "perf.lower_textures",
+        "perf.vram_guard",
+        "repair.cache_clean_light"
+      ],
+      "confidence": "likely",
+      "evidence": "GTA V reports ERR_GFX_D3D_DEFERRED_MEM / ERR_GFX_D3D_NOMEM when a Direct3D allocation fails; on PC this is almost always video memory running out (texture quality, resolution, heavy server textures). Matches only when such a line is in the log tail.",
+      "sources": [
+        "GTA V error codes as shown in its own error dialog / CitizenFX log"
+      ],
+      "text": {
+        "en": {
+          "title": "Video memory ran out",
+          "cause": "The game could not allocate graphics memory. Lower texture quality or resolution, and avoid servers or mods with very heavy textures on this GPU."
+        },
+        "ar": {
+          "title": "ذاكرة كرت الشاشة خلصت",
+          "cause": "اللعبة ما قدرت تحجز ذاكرة رسوميات. نزّل جودة التكسشر أو الدقة، وتجنب السيرفرات أو المودات اللي تكسشراتها ثقيلة جداً على هذا الكرت."
+        }
+      }
+    },
+    {
+      "id": "fivem-error-stop",
+      "cause_key": "crash.fivem_error.cause",
+      "match": {
+        "access_address": [
+          "0xdeed"
+        ],
+        "log_contains": [
+          "Error: ",
+          "FatalError",
+          "error-pickup"
+        ]
+      },
+      "require": [
+        "access_address"
+      ],
+      "fix_ids": [
+        "repair.cache_clean_light"
+      ],
+      "confidence": "likely",
+      "evidence": "An access violation whose target address is exactly 0xDEED. FiveM's common/Error.cpp recognises 'error exceptions' as access violations whose second parameter equals ERROR_CRASH_MAGIC; on this machine three dumps in three different FiveM modules fault on 0xDEED, which an ordinary bug would not do. So this marks FiveM stopping on purpose after showing a fatal error; the error text (logged as 'Error: …' and written to data\\cache\\error-pickup) is the real cause. The value of ERROR_CRASH_MAGIC itself is not verified in source, hence 'likely'.",
+      "sources": [
+        "citizenfx/fivem code/client/common/Error.cpp (IsErrorException, GlobalErrorHandler)",
+        "docs/findings/crash.md (real dumps)"
+      ],
+      "text": {
+        "en": {
+          "title": "FiveM stopped after an error",
+          "cause": "FiveM hit an error it could not recover from and closed the game on purpose. The error message just before the crash (log lines below) names the real problem — often a broken server resource or a damaged cache."
+        },
+        "ar": {
+          "title": "FiveM وقف بعد خطأ",
+          "cause": "FiveM واجه خطأ ما يقدر يكمل بعده وسكّر اللعبة عمداً. رسالة الخطأ قبل الكراش (سطور السجل تحت) هي السبب الحقيقي، وغالباً تكون مورد سيرفر خربان أو كاش تالف."
+        }
+      }
+    },
+    {
+      "id": "system-memory",
+      "cause_key": "crash.system_memory.cause",
+      "match": {
+        "memory": {
+          "load_pct_min": 95,
+          "commit_pct_min": 95,
+          "pagefile_free_mb_max": 512,
+          "streaming_oom": true
+        },
+        "null_pointer": true,
+        "null_pointer_ignore": [
+          "0xdeed"
+        ],
+        "log_contains": [
+          "ERR_MEM_",
+          "bad_alloc",
+          "Out of memory"
+        ]
+      },
+      "require": [
+        "memory"
+      ],
+      "fix_ids": [
+        "sys.pagefile",
+        "perf.close_apps",
+        "perf.lower_textures"
+      ],
+      "confidence": "likely",
+      "evidence": "At crash time the dump's SystemMemoryInfo stream (or FiveM's .gamelog) shows RAM load >= 95%, committed memory >= 95% of the commit limit, almost no free page file, or GTA's streaming 'out of memory' flag. When the commit limit is reached, allocations fail; code that does not check for that then touches a null pointer (an access violation on an address below 64 KiB is counted as a second sign). This is a strong correlation, not proof, so the ceiling is 'likely'.",
+      "sources": [
+        "MINIDUMP_SYSTEM_MEMORY_INFO_1 / MINIDUMP_PROCESS_VM_COUNTERS_2 streams",
+        "FiveM .gamelog SYSTEM INFO and STREAMING INFO sections",
+        "Microsoft Learn: commit charge and commit limit"
+      ],
+      "text": {
+        "en": {
+          "title": "Windows was out of memory",
+          "cause": "RAM and the page file were almost full when the game crashed, so memory requests could fail. Close heavy background apps, let Windows manage the page file (at least 16 GB), or lower texture settings."
+        },
+        "ar": {
+          "title": "ذاكرة الجهاز كانت خالصة",
+          "cause": "الرامات وملف الصفحات كانوا شبه ممتلئين وقت الكراش، فطلبات الذاكرة ممكن تفشل. سكّر البرامج الثقيلة بالخلفية، وخلي ويندوز يدير ملف الصفحات (16 جيجا على الأقل)، أو نزّل إعدادات التكسشر."
+        }
+      }
+    },
+    {
+      "id": "overlay-hook",
+      "cause_key": "crash.overlay.cause",
+      "match": {
+        "module_category": [
+          "overlay"
+        ]
+      },
+      "require": [
+        "module_category"
+      ],
+      "fix_ids": [
+        "sys.disable_overlays"
+      ],
+      "confidence": "likely",
+      "evidence": "The faulting instruction is inside a known overlay / capture DLL (module_classes.overlay). Overlays hook the game's Direct3D present path; a fault in their code points at the overlay. Overlays that are merely loaded are listed as evidence but never matched on their own.",
+      "sources": [
+        "Faulting module from the minidump exception record"
+      ],
+      "text": {
+        "en": {
+          "title": "Crash inside an overlay",
+          "cause": "The crash happened inside an overlay or screen-capture tool that hooks into the game. Turn that overlay off for FiveM (or update it) and try again."
+        },
+        "ar": {
+          "title": "كراش داخل أداة overlay",
+          "cause": "الكراش صار داخل أداة overlay أو تصوير شاشة تدخل على اللعبة. طفّها لـ FiveM (أو حدّثها) وجرب مرة ثانية."
+        }
+      }
+    },
+    {
+      "id": "injected-module",
+      "cause_key": "crash.injector.cause",
+      "match": {
+        "module_category": [
+          "injector"
+        ],
+        "loaded_category": [
+          "injector"
+        ]
+      },
+      "require": [
+        "module_category"
+      ],
+      "fix_ids": [
+        "mods.review"
+      ],
+      "confidence": "likely",
+      "evidence": "The faulting instruction is inside a script/ASI loader or plugin (module_classes.injector). These are made for single-player GTA V and are not supported by FiveM.",
+      "sources": [
+        "Faulting module from the minidump exception record"
+      ],
+      "text": {
+        "en": {
+          "title": "Crash inside a script or ASI loader",
+          "cause": "The crash happened inside a single-player script/ASI loader that got loaded into FiveM. Remove it from the GTA V folder or FiveM's plugins folder."
+        },
+        "ar": {
+          "title": "كراش داخل محمّل سكربتات أو ASI",
+          "cause": "الكراش صار داخل محمّل سكربتات/ASI مصنوع للعب الفردي وانحمل داخل FiveM. شيله من مجلد GTA V أو من مجلد plugins حق FiveM."
+        }
+      }
+    },
+    {
+      "id": "third-party-module",
+      "cause_key": "crash.third_party.cause",
+      "match": {
+        "module_category": [
+          "third_party"
+        ]
+      },
+      "require": [
+        "module_category"
+      ],
+      "fix_ids": [
+        "sys.disable_overlays"
+      ],
+      "confidence": "likely",
+      "evidence": "The faulting instruction is inside a module that belongs neither to Windows, GTA V, FiveM nor a known driver (path and name checked against module_classes). Programs that inject into games (monitoring, RGB, security, macro tools) are the usual source.",
+      "sources": [
+        "Faulting module and its load path kind from the minidump module list"
+      ],
+      "text": {
+        "en": {
+          "title": "Crash inside another program's module",
+          "cause": "The crash happened in a DLL from another program that loaded itself into the game (monitoring, RGB, macro or security tools do this). Close or update that program and try again."
+        },
+        "ar": {
+          "title": "كراش داخل ملف من برنامج ثاني",
+          "cause": "الكراش صار داخل DLL من برنامج ثاني دخل على اللعبة (برامج المراقبة أو الإضاءة أو الماكرو أو الحماية تسوي كذا). سكّر البرنامج أو حدّثه وجرب."
+        }
+      }
+    },
+    {
+      "id": "fivem-known",
+      "cause_key": "crash.fivem_known.cause",
+      "match": {
+        "fivem_known": true
+      },
+      "require": [
+        "fivem_known"
+      ],
+      "fix_ids": [],
+      "confidence": "likely",
+      "evidence": "FiveM ships citizen\\crash-data.json, a map from its three-word crash names to an explanation written by the FiveM team. The name is computed here the way FiveM's crash dialog does (MiniDump.cpp HashCrash/UnblameCrash); the hash function is assumed to be joaat, so a match is shown as FiveM's note with confidence 'likely'.",
+      "sources": [
+        "FiveM.app\\citizen\\crash-data.json",
+        "citizenfx/fivem code/client/launcher/MiniDump.cpp"
+      ],
+      "text": {
+        "en": {
+          "title": "Known FiveM crash",
+          "cause": "FiveM's own crash list knows this crash. Its note is shown below."
+        },
+        "ar": {
+          "title": "كراش معروف عند FiveM",
+          "cause": "قائمة FiveM للكراشات تعرف هذا الكراش، وملاحظتهم تحت."
+        }
+      }
+    },
+    {
+      "id": "pack-limit",
+      "cause_key": "crash.pack_limit.cause",
+      "match": {
+        "packs_pct_min": 98,
+        "log_contains": [
+          "ERR_FIL_PACK"
+        ]
+      },
+      "require": [
+        "gamelog"
+      ],
+      "fix_ids": [
+        "mods.review",
+        "repair.cache_clean_light"
+      ],
+      "confidence": "likely",
+      "evidence": "FiveM's .gamelog PACK INFO section ends with 'Total : <mounted> / <limit>' pack files. At >= 98% of the limit, new streamed archives cannot be mounted; GTA's ERR_FIL_PACK errors report that family of failure. Servers with a lot of streamed content plus local mods push the count up.",
+      "sources": [
+        "FiveM .gamelog PACK INFO section (docs/findings/crash.md)"
+      ],
+      "text": {
+        "en": {
+          "title": "Too many game archives loaded",
+          "cause": "Almost every pack-file slot GTA has was in use. Servers with a lot of custom content plus local mods can hit this limit. Remove local mods you don't need for this server."
+        },
+        "ar": {
+          "title": "أرشيفات اللعبة المحملة كثيرة",
+          "cause": "تقريباً كل خانات ملفات الـ pack في GTA كانت مستخدمة. السيرفرات اللي فيها محتوى كثير مع مودات محلية توصل هالحد. شيل المودات المحلية اللي ما تحتاجها لهذا السيرفر."
+        }
+      }
+    },
+    {
+      "id": "streaming-cache",
+      "cause_key": "crash.cache.cause",
+      "match": {
+        "module": [
+          "gta-streaming-five.dll",
+          "vfs-impl-rage.dll"
+        ],
+        "log_contains": [
+          "failed to read",
+          "is corrupt",
+          "corrupted",
+          "couldn't load",
+          "failed to open packfile",
+          "invalid rpf"
+        ]
+      },
+      "require": [
+        "log"
+      ],
+      "fix_ids": [
+        "repair.cache_clean_light",
+        "repair.cache_clean_full"
+      ],
+      "confidence": "likely",
+      "evidence": "The log tail reports a streamed file that could not be read or is corrupt, optionally with the fault inside FiveM's streaming / file-system modules. Server assets are stored in data\\server-cache, which FiveM re-downloads when cleared, so clearing it is safe and removes damaged copies.",
+      "sources": [
+        "CitizenFX log tail",
+        "FiveM cache layout (docs/findings/core.md §5)"
+      ],
+      "text": {
+        "en": {
+          "title": "A downloaded server file was damaged",
+          "cause": "The game failed while loading a server file that could not be read. Clearing the server cache is safe — FiveM downloads it again."
+        },
+        "ar": {
+          "title": "ملف سيرفر محمّل كان تالف",
+          "cause": "اللعبة فشلت وهي تحمّل ملف من السيرفر ما انقرى. تنظيف كاش السيرفر آمن، وFiveM ينزله من جديد."
+        }
+      }
+    },
+    {
+      "id": "mods-recent-change",
+      "cause_key": "crash.mod_change.cause",
+      "match": {
+        "mod_change_within_min": 60,
+        "module_category": [
+          "game",
+          "fivem"
+        ]
+      },
+      "require": [
+        "mod_change"
+      ],
+      "fix_ids": [
+        "mods.review"
+      ],
+      "confidence": "likely",
+      "evidence": "A ModChanged event (install, update, enable) happened within 60 minutes before the crash. Timing alone is suggestive, not proof; repeated crashes after the same change are picked up by the pattern detector.",
+      "sources": [
+        "ModChanged events (SYSTEM.md 1.7)"
+      ],
+      "text": {
+        "en": {
+          "title": "Mods changed right before the crash",
+          "cause": "You changed mods shortly before this crash. Try the same server with the last change disabled."
+        },
+        "ar": {
+          "title": "تغيرت المودات قبل الكراش بشوي",
+          "cause": "غيّرت المودات قبل هالكراش بفترة قصيرة. جرب نفس السيرفر وآخر تغيير معطّل."
+        }
+      }
+    },
+    {
+      "id": "stack-overflow",
+      "cause_key": "crash.stack_overflow.cause",
+      "match": {
+        "exception_code": [
+          "0xC00000FD"
+        ]
+      },
+      "require": [
+        "exception_code"
+      ],
+      "fix_ids": [],
+      "confidence": "likely",
+      "evidence": "Exception 0xC00000FD is STATUS_STACK_OVERFLOW: a thread used up its stack, usually through runaway recursion. That is certain; which code recursed is not (no symbols), so the cause stays generic.",
+      "sources": [
+        "Microsoft Learn: NTSTATUS values"
+      ],
+      "text": {
+        "en": {
+          "title": "Stack overflow",
+          "cause": "A part of the game ran out of stack space, usually endless recursion triggered by a specific server resource or mod. If it repeats on one server, report it to that server."
+        },
+        "ar": {
+          "title": "امتلاء المكدس (Stack overflow)",
+          "cause": "جزء من اللعبة خلّص مساحة المكدس، غالباً تكرار لا نهائي سببه مورد سيرفر أو مود معين. إذا تكرر على سيرفر واحد بلّغ السيرفر."
+        }
+      }
+    },
+    {
+      "id": "heap-corruption",
+      "cause_key": "crash.heap_corruption.cause",
+      "match": {
+        "exception_code": [
+          "0xC0000374"
+        ],
+        "loaded_category": [
+          "injector",
+          "overlay",
+          "third_party"
+        ]
+      },
+      "require": [
+        "exception_code"
+      ],
+      "fix_ids": [
+        "sys.disable_overlays",
+        "mods.review"
+      ],
+      "confidence": "likely",
+      "evidence": "Exception 0xC0000374 is STATUS_HEAP_CORRUPTION: Windows' heap detected that memory was overwritten. The writer is often not the code that crashes; injected or third-party modules loaded in the process are listed as a second sign.",
+      "sources": [
+        "Microsoft Learn: NTSTATUS values"
+      ],
+      "text": {
+        "en": {
+          "title": "Memory was corrupted",
+          "cause": "Something overwrote game memory, and Windows stopped the game. Injected tools and broken mods are the usual suspects; try without overlays and extra tools."
+        },
+        "ar": {
+          "title": "الذاكرة تخربت",
+          "cause": "شي كتب فوق ذاكرة اللعبة فويندوز وقفها. الأدوات اللي تدخل على اللعبة والمودات الخربانة هي المتهم المعتاد؛ جرب بدون overlays وأدوات إضافية."
+        }
+      }
+    },
+    {
+      "id": "illegal-instruction",
+      "cause_key": "crash.illegal_instruction.cause",
+      "match": {
+        "exception_code": [
+          "0xC000001D",
+          "0xC0000096"
+        ]
+      },
+      "require": [
+        "exception_code"
+      ],
+      "fix_ids": [
+        "sys.cpu_stability"
+      ],
+      "confidence": "likely",
+      "evidence": "Exceptions 0xC000001D (illegal instruction) and 0xC0000096 (privileged instruction) mean the CPU refused an instruction. In shipped game code this points at corrupted code bytes or an unstable CPU (overclock / undervolt) rather than a logic bug.",
+      "sources": [
+        "Microsoft Learn: NTSTATUS values"
+      ],
+      "text": {
+        "en": {
+          "title": "The CPU refused an instruction",
+          "cause": "This usually means an unstable CPU (overclock or undervolt) or damaged game files. Reset CPU tuning to default and verify the game files."
+        },
+        "ar": {
+          "title": "المعالج رفض أمر",
+          "cause": "هذا عادة معناه معالج غير مستقر (كسر سرعة أو undervolt) أو ملفات لعبة تالفة. رجّع إعدادات المعالج للافتراضي وتحقق من ملفات اللعبة."
+        }
+      }
+    }
+  ]
+}

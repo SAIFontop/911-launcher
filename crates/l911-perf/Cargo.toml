@@ -1,0 +1,43 @@
+[package]
+name = "l911-perf"
+version.workspace = true
+edition.workspace = true
+links = "l911-perf"
+
+[dependencies]
+tauri.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+async-trait.workspace = true
+l911-core.workspace = true
+l911-helper.workspace = true
+specta.workspace = true
+tauri-specta.workspace = true
+specta-typescript.workspace = true
+# Same version as l911-crash (one bundled libsqlite3 per workspace).
+rusqlite.workspace = true
+# Same version/features as l911-core.
+sysinfo.workspace = true
+nvml-wrapper = "0.13"
+global-hotkey = "0.11"
+blake3.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.56"
+windows-sys = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_System_Power",
+    "Win32_System_Registry",
+    "Win32_System_Pipes",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[build-dependencies]
+tauri-plugin.workspace = true

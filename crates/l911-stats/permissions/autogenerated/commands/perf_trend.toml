@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-perf-trend"
+description = "Enables the perf_trend command without any pre-configured scope."
+commands.allow = ["perf_trend"]
+
+[[permission]]
+identifier = "deny-perf-trend"
+description = "Denies the perf_trend command without any pre-configured scope."
+commands.deny = ["perf_trend"]

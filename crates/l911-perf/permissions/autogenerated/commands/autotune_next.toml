@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-autotune-next"
+description = "Enables the autotune_next command without any pre-configured scope."
+commands.allow = ["autotune_next"]
+
+[[permission]]
+identifier = "deny-autotune-next"
+description = "Denies the autotune_next command without any pre-configured scope."
+commands.deny = ["autotune_next"]

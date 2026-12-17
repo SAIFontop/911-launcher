@@ -1,0 +1,253 @@
+{
+ "version": 1,
+ "file": "common/data/levels/gta5/weather.xml",
+ "sources": [
+  "observed: update.rpf common/data/levels/gta5/weather.xml, GTA V Legacy 1.0.3889 (names only)",
+  "documented: Sun/Cloud/Rain/Snow/Fog are 0..1 weights (community documentation)"
+ ],
+ "weathers": [
+  "EXTRASUNNY",
+  "CLEAR",
+  "CLOUDS",
+  "SMOG",
+  "FOGGY",
+  "OVERCAST",
+  "RAIN",
+  "THUNDER",
+  "CLEARING",
+  "NEUTRAL",
+  "SNOW",
+  "BLIZZARD",
+  "SNOWLIGHT",
+  "XMAS",
+  "HALLOWEEN",
+  "RAIN_HALLOWEEN",
+  "SNOW_HALLOWEEN"
+ ],
+ "default_safe_factor": 3.0,
+ "params": [
+  {
+   "key": "Sun",
+   "group": "sky",
+   "label": {
+    "en": "Sun",
+    "ar": "الشمس"
+   },
+   "featured": true,
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "key": "Cloud",
+   "group": "sky",
+   "label": {
+    "en": "Clouds",
+    "ar": "السحب"
+   },
+   "featured": true,
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "key": "WindMin",
+   "group": "sky",
+   "label": {
+    "en": "Wind (min)",
+    "ar": "الرياح (أدنى)"
+   },
+   "featured": true,
+   "range": null
+  },
+  {
+   "key": "WindMax",
+   "group": "sky",
+   "label": {
+    "en": "Wind (max)",
+    "ar": "الرياح (أقصى)"
+   },
+   "featured": true,
+   "range": null
+  },
+  {
+   "key": "Rain",
+   "group": "sky",
+   "label": {
+    "en": "Rain",
+    "ar": "المطر"
+   },
+   "featured": true,
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "key": "Snow",
+   "group": "sky",
+   "label": {
+    "en": "Snow",
+    "ar": "الثلج"
+   },
+   "featured": true,
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "key": "SnowMist",
+   "group": "sky",
+   "label": {
+    "en": "Snow mist",
+    "ar": "ضباب الثلج"
+   },
+   "featured": true,
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "key": "Fog",
+   "group": "sky",
+   "label": {
+    "en": "Fog",
+    "ar": "الضباب"
+   },
+   "featured": true,
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "key": "RippleBumpiness",
+   "group": "water",
+   "label": {
+    "en": "Puddle ripples",
+    "ar": "تموج البرك"
+   },
+   "featured": true,
+   "range": null
+  },
+  {
+   "key": "RippleMinBumpiness",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "RippleMaxBumpiness",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "RippleBumpinessWindScale",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "RippleScale",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "RippleSpeed",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "RippleVelocityTransfer",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "OceanBumpiness",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "DeepOceanScale",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "OceanNoiseMinAmplitude",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "OceanWaveAmplitude",
+   "group": "water",
+   "label": {
+    "en": "Ocean waves",
+    "ar": "أمواج البحر"
+   },
+   "featured": true,
+   "range": null
+  },
+  {
+   "key": "ShoreWaveAmplitude",
+   "group": "water",
+   "label": {
+    "en": "Shore waves",
+    "ar": "أمواج الشاطئ"
+   },
+   "featured": true,
+   "range": null
+  },
+  {
+   "key": "OceanWaveWindScale",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "ShoreWaveWindScale",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "OceanWaveMinAmplitude",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "ShoreWaveMinAmplitude",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "OceanWaveMaxAmplitude",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "ShoreWaveMaxAmplitude",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "OceanFoamIntensity",
+   "group": "water",
+   "label": {
+    "en": "Ocean foam",
+    "ar": "زبد البحر"
+   },
+   "featured": true,
+   "range": null
+  },
+  {
+   "key": "OceanFoamScale",
+   "group": "water",
+   "range": null
+  },
+  {
+   "key": "RippleDisturb",
+   "group": "water",
+   "range": null
+  }
+ ]
+}

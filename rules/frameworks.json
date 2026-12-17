@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "_doc": "SYSTEM.md 2.1. First match wins, so more specific frameworks come first. `resources` are case-insensitive regexes matched against whole resource names (info.json / single API). `tags` are a weak fallback used only while a server's resources are unknown (the list stream carries no resources, docs/findings/servers.md §1).",
+  "frameworks": [
+    { "id": "Qbox", "resources": ["^qbx_core$"], "tags": ["qbox", "qbx"] },
+    { "id": "QBCore", "resources": ["^qb-core$"], "tags": ["qbcore", "qb-core", "qb"] },
+    { "id": "ESX", "resources": ["^es_extended$"], "tags": ["esx", "esx legacy", "esxlegacy", "esx-legacy"] },
+    { "id": "vRP", "resources": ["^vrp$", "^vrp_.*core$", "^vrpex$"], "tags": ["vrp", "vrpex", "vrp2"] },
+    { "id": "ND", "resources": ["^nd_core$"], "tags": ["ndcore", "nd_core", "nd-core", "nd framework"] }
+  ],
+  "standalone": "Standalone",
+  "_doc_anticheat": "Known anticheat resource names (public product names). Servers can rename resources, so absence proves nothing.",
+  "anticheat": [
+    { "id": "FiveGuard", "resources": ["^fiveguard", "^fg_"] },
+    { "id": "WaveShield", "resources": ["^waveshield"] },
+    { "id": "ElectronAC", "resources": ["^electronac", "^electron_ac", "^electron-ac"] },
+    { "id": "FIREAC", "resources": ["^fireac"] },
+    { "id": "Phoenix AC", "resources": ["^phoenixac", "^phoenix_ac", "^phoenix-ac"] },
+    { "id": "SecureServe", "resources": ["^secureserve"] },
+    { "id": "ReaperAC", "resources": ["^reaperv4$", "^reaper_ac", "^reaperac"] },
+    { "id": "FiniAC", "resources": ["^finiac", "^fini_ac"] },
+    { "id": "FiveEye", "resources": ["^fiveeye"] },
+    { "id": "Badger Anticheat", "resources": ["^badger-anticheat", "^badger_anticheat"] },
+    { "id": "Anticheese", "resources": ["^anticheese"] },
+    { "id": "TigoAntiCheat", "resources": ["^tigoanticheat"] },
+    { "id": "Icarus", "resources": ["^icarus$", "^icarus_ac", "^icarus-ac"] }
+  ]
+}

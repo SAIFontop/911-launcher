@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-reanalyze"
+description = "Enables the reanalyze command without any pre-configured scope."
+commands.allow = ["reanalyze"]
+
+[[permission]]
+identifier = "deny-reanalyze"
+description = "Denies the reanalyze command without any pre-configured scope."
+commands.deny = ["reanalyze"]

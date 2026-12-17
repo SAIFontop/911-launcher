@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-plan-fix"
+description = "Enables the plan_fix command without any pre-configured scope."
+commands.allow = ["plan_fix"]
+
+[[permission]]
+identifier = "deny-plan-fix"
+description = "Denies the plan_fix command without any pre-configured scope."
+commands.deny = ["plan_fix"]

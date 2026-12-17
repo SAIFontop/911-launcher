@@ -1,0 +1,202 @@
+{
+  "range": {
+    "label": "Time range",
+    "day": "Last 24 hours",
+    "week": "Last 7 days",
+    "month": "Last 30 days",
+    "quarter": "Last 90 days",
+    "all": "All"
+  },
+  "status": {
+    "watching": "Watching for crashes",
+    "scanning": "Reading past crashes…",
+    "notFound": "FiveM crash folder not found",
+    "kbError": "Crash rules failed to load — using built-in rules"
+  },
+  "confidence": {
+    "confirmed": "Confirmed",
+    "likely": "Likely",
+    "unknown": "Unknown"
+  },
+  "timeline": {
+    "title": "Timeline",
+    "count_one": "{{count}} crash",
+    "count_other": "{{count}} crashes",
+    "same_one": "×{{count}} same",
+    "same_other": "×{{count}} same",
+    "noServer": "Server not recorded",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "rawTitle": "{{exception}} in {{module}}"
+  },
+  "empty": {
+    "title": "No crashes",
+    "line": "Nothing crashed in this time range.",
+    "wider": "Show all",
+    "noFolderTitle": "FiveM not found yet",
+    "noFolderLine": "Crashes appear here as soon as FiveM writes its crash folder."
+  },
+  "side": {
+    "overview": "Overview",
+    "patterns": "Patterns",
+    "noPatterns": "No pattern yet. Patterns need at least 3 crashes and sessions to compare.",
+    "byConfidence": "By confidence"
+  },
+  "pattern": {
+    "line": "{{rateWith}} crashes per session with {{what}} vs {{rateWithout}} without",
+    "factor": {
+      "mod": "Mod",
+      "server": "Server",
+      "profile": "Profile",
+      "build": "Game build"
+    }
+  },
+  "report": {
+    "close": "Close",
+    "tabs": {
+      "cause": "Cause",
+      "details": "Details",
+      "log": "Log"
+    },
+    "cause": "Cause",
+    "evidence": "Evidence",
+    "fixes": "Fix",
+    "noFix": "No automatic fix for this cause.",
+    "unknownTitle": "Cause not known",
+    "unknownLine": "No rule matched. The raw details below are all there is; export the report to share it.",
+    "also": "Also matched",
+    "patternNote": "Pattern",
+    "context": "When it crashed",
+    "contextHistory": "Found by the start-up scan — server, profile and mods were not recorded.",
+    "server": "Server",
+    "profile": "Profile",
+    "mods": "Active mods",
+    "modChange": "Last mod change",
+    "modChangeValue": "{{minutes}} min before",
+    "vram": "VRAM in use",
+    "none": "—",
+    "crash": "Crash",
+    "exception": "Exception",
+    "access": "Access",
+    "accessValue": "{{kind}} at {{address}}",
+    "accessKind": {
+      "read": "Read",
+      "write": "Write",
+      "execute": "Execute"
+    },
+    "faulting": "Faulting module",
+    "uptime": "Game ran for",
+    "uptimeValue": "{{minutes}} min {{seconds}} s",
+    "build": "Game build",
+    "gameState": "Game state",
+    "fivem": "FiveM",
+    "fivemSignature": "FiveM signature",
+    "fivemName": "Crash name (computed)",
+    "fivemKnown": "FiveM's note",
+    "gpu": "GPU",
+    "packs": "Packs",
+    "memory": "Memory",
+    "ramLoad": "RAM load",
+    "commit": "Commit",
+    "pagefile": "Page file free",
+    "processPrivate": "Game private memory",
+    "streamingOom": "Game streaming out of memory",
+    "yes": "Yes",
+    "no": "No",
+    "mb": "{{value}} MB",
+    "pct": "{{value}}%",
+    "of": "{{used}} / {{total}}",
+    "flagged": "Flagged modules",
+    "noFlagged": "No overlays, injectors or unknown modules were loaded.",
+    "stack": "Crashing thread",
+    "stackHint": "Frames after the first are found by scanning; treat them as hints.",
+    "noStack": "The dump has no usable stack.",
+    "modulesCount_one": "{{count}} module loaded",
+    "modulesCount_other": "{{count}} modules loaded",
+    "events": "Windows events",
+    "noEvents": "No related Windows events within two minutes.",
+    "logTail": "Log before the crash",
+    "noLog": "No FiveM log covers this crash. FiveM keeps only recent logs.",
+    "dumpGone": "FiveM has removed this dump. The report stays.",
+    "dumpError": "The dump could not be read.",
+    "signature": "Signature",
+    "export": "Export",
+    "reanalyze": "Analyse again",
+    "reanalyzed": "Report updated",
+    "copy": "Copy signature",
+    "copied": "Signature copied"
+  },
+  "category": {
+    "game": "Game",
+    "fivem": "FiveM",
+    "system": "Windows",
+    "gpu_driver": "GPU driver",
+    "overlay": "Overlay",
+    "injector": "Injector",
+    "third_party": "Third-party"
+  },
+  "evidence": {
+    "module": "Module",
+    "module_category": "Module type",
+    "exception_code": "Exception",
+    "access_address": "Address",
+    "null_pointer": "Null pointer",
+    "log": "Log",
+    "fivem_name": "FiveM name",
+    "fivem_known": "FiveM note",
+    "loaded_module": "Loaded module",
+    "loaded_category": "Loaded module",
+    "event": "Windows event",
+    "memory": "Memory",
+    "gamelog": "Game log",
+    "packs": "Packs",
+    "mod_change": "Mod change"
+  },
+  "fix": {
+    "sys": {
+      "update_gpu_driver": "Update GPU driver",
+      "pagefile": "Check page file",
+      "disable_overlays": "Turn off overlays",
+      "cpu_stability": "Check CPU stability"
+    },
+    "perf": {
+      "lower_settings": "Lower graphics",
+      "lower_textures": "Lower textures",
+      "vram_guard": "Turn on VRAM guard",
+      "close_apps": "Close heavy apps"
+    },
+    "repair": {
+      "cache_clean_light": "Clear cache",
+      "cache_clean_full": "Full cache clean"
+    },
+    "mods": {
+      "review": "Review recent mods"
+    }
+  },
+  "exportDialog": {
+    "title": "Export crash report",
+    "line": "A zip with the report, the log tail and the dump summary. User names are removed from paths.",
+    "includeDump": "Include the crash dump",
+    "dumpWarning": "The dump holds a copy of the game's memory. It can contain chat, server addresses and account data. Share it only with people you trust.",
+    "noDump": "The dump file is no longer on disk.",
+    "confirm": "Export",
+    "cancel": "Cancel",
+    "done": "Report exported",
+    "show": "Show in folder",
+    "failed": "Export failed"
+  },
+  "error": {
+    "load": "Could not load crashes"
+  },
+  "exception": {
+    "access_violation": "Access violation",
+    "stack_overflow": "Stack overflow",
+    "heap_corruption": "Heap corruption",
+    "illegal_instruction": "Illegal instruction",
+    "privileged_instruction": "Privileged instruction",
+    "stack_buffer_overrun": "Stack buffer overrun",
+    "integer_division": "Division by zero",
+    "breakpoint": "Breakpoint",
+    "cpp_exception": "Unhandled C++ exception"
+  }
+}

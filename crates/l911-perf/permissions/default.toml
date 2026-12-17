@@ -1,0 +1,24 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = "Everything the 911 Launcher UI (main window and overlay) needs from this section."
+permissions = [
+    "allow-ping",
+    "allow-live-start",
+    "allow-live-stop",
+    "allow-live-state",
+    "allow-benchmark-start",
+    "allow-benchmark-result",
+    "allow-benchmarks",
+    "allow-tweaks",
+    "allow-tweak-apply",
+    "allow-tweak-revert",
+    "allow-revert-all",
+    "allow-autotune-start",
+    "allow-autotune-next",
+    "allow-autotune-cancel",
+    "allow-autotune-state",
+    "allow-overlay-toggle",
+    "allow-gpu-info",
+    "allow-vram-estimate",
+]

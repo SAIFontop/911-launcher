@@ -1,0 +1,11 @@
+target/
+node_modules/
+dist/
+ui/dist/
+*.log
+.vite/
+src-tauri/gen/
+sidecars/*/bin/
+sidecars/*/obj/
+.claude/worktrees/
+!crates/*/tests/fixtures/*.log

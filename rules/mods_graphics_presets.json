@@ -1,0 +1,60 @@
+{
+ "version": 1,
+ "note": "Native data only (visualsettings.dat, timecycle w_*.xml, weather.xml). No ReShade, ENB or graphics DLLs. 'mul' multiplies the game value (every number of a timecycle row).",
+ "presets": [
+  {
+   "id": "night_city",
+   "name": { "en": "Night city", "ar": "مدينة الليل" },
+   "description": { "en": "Brighter distant city lights and stars.", "ar": "أضواء مدينة بعيدة أوضح ونجوم أكثر." },
+   "changes": [
+    { "file": "visualsettings", "key": "distantlights.streetlight.HDRIntensity", "op": "mul", "value": 1.25 },
+    { "file": "visualsettings", "key": "distantlights.carlight.HDRIntensity", "op": "mul", "value": 1.25 },
+    { "file": "visualsettings", "key": "distantlights.size", "op": "mul", "value": 1.1 },
+    { "file": "timecycle:w_clear", "key": "GLOBAL/sky_stars_iten", "op": "mul", "value": 1.5 },
+    { "file": "timecycle:w_extrasunny", "key": "GLOBAL/sky_stars_iten", "op": "mul", "value": 1.5 }
+   ]
+  },
+  {
+   "id": "siren_glow",
+   "name": { "en": "Siren glow", "ar": "وهج السيرين" },
+   "description": { "en": "Stronger emergency light emissives at night.", "ar": "إضاءة سيارات الطوارئ أقوى في الليل." },
+   "changes": [
+    { "file": "visualsettings", "key": "car.sirenlight.night.emissive.on", "op": "mul", "value": 1.35 },
+    { "file": "visualsettings", "key": "car.sirenlight.day.emissive.on", "op": "mul", "value": 1.5 },
+    { "file": "visualsettings", "key": "reflection.tweaks.emissive.boost", "op": "mul", "value": 1.2 }
+   ]
+  },
+  {
+   "id": "cinematic",
+   "name": { "en": "Cinematic", "ar": "سينمائي" },
+   "description": { "en": "Softer bloom and a light vignette on clear days.", "ar": "توهج ناعم وتعتيم أطراف خفيف في الأيام الصافية." },
+   "changes": [
+    { "file": "timecycle:w_clear", "key": "GLOBAL/postfx_vignetting_intensity", "op": "mul", "value": 1.3 },
+    { "file": "timecycle:w_clear", "key": "GLOBAL/postfx_intensity_bloom", "op": "mul", "value": 1.15 },
+    { "file": "timecycle:w_extrasunny", "key": "GLOBAL/postfx_vignetting_intensity", "op": "mul", "value": 1.3 },
+    { "file": "timecycle:w_extrasunny", "key": "GLOBAL/postfx_intensity_bloom", "op": "mul", "value": 1.15 },
+    { "file": "visualsettings", "key": "Tonemapping.bright.filmic.W", "op": "mul", "value": 1.05 }
+   ]
+  },
+  {
+   "id": "long_headlights",
+   "name": { "en": "Long headlights", "ar": "أنوار بعيدة المدى" },
+   "description": { "en": "Headlights reach further; lights cut off later.", "ar": "الأنوار توصل أبعد والإضاءة تختفي متأخر." },
+   "changes": [
+    { "file": "visualsettings", "key": "car.headlights.global.HeadlightDistMult", "op": "mul", "value": 1.3 },
+    { "file": "visualsettings", "key": "car.headlights.fullbeam.DistMult", "op": "mul", "value": 1.2 },
+    { "file": "visualsettings", "key": "lights.cutoff.distance", "op": "mul", "value": 1.25 }
+   ]
+  },
+  {
+   "id": "heavy_rain",
+   "name": { "en": "Heavy rain", "ar": "مطر غزير" },
+   "description": { "en": "Denser rain particles and stronger storm wind.", "ar": "قطرات مطر أكثف ورياح عاصفة أقوى." },
+   "changes": [
+    { "file": "visualsettings", "key": "rain.NumberParticles", "op": "mul", "value": 1.6 },
+    { "file": "weather", "key": "RAIN/Rain", "op": "set", "value": 1.0 },
+    { "file": "weather", "key": "THUNDER/WindMax", "op": "mul", "value": 1.2 }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-graphics-schema"
+description = "Enables the graphics_schema command without any pre-configured scope."
+commands.allow = ["graphics_schema"]
+
+[[permission]]
+identifier = "deny-graphics-schema"
+description = "Denies the graphics_schema command without any pre-configured scope."
+commands.deny = ["graphics_schema"]

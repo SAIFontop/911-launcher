@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-favorite-remove"
+description = "Enables the favorite_remove command without any pre-configured scope."
+commands.allow = ["favorite_remove"]
+
+[[permission]]
+identifier = "deny-favorite-remove"
+description = "Denies the favorite_remove command without any pre-configured scope."
+commands.deny = ["favorite_remove"]

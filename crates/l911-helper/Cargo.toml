@@ -1,0 +1,38 @@
+[package]
+name = "l911-helper"
+version.workspace = true
+edition.workspace = true
+
+# The library holds only the wire protocol (shared with the client in l911-core).
+# The binary is the elevated helper itself (docs/SYSTEM.md 1.11).
+[lib]
+name = "l911_helper"
+path = "src/lib.rs"
+
+[[bin]]
+name = "l911-helper"
+path = "src/main.rs"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true }
+sha2 = "0.10"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_System_Pipes",
+    "Win32_System_Power",
+    "Win32_System_Registry",
+    "Win32_System_Threading",
+    "Win32_System_Memory",
+    "Win32_System_JobObjects",
+] }
+
+[dev-dependencies]
+# Integration tests drive the real binary through the real client.
+l911-core = { workspace = true }
+tempfile.workspace = true

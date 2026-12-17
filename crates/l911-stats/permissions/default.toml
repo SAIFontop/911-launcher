@@ -1,0 +1,21 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = "Everything the 911 Launcher UI needs from this section."
+permissions = [
+    "allow-ping",
+    "allow-status",
+    "allow-summary",
+    "allow-sessions",
+    "allow-by-server",
+    "allow-by-period",
+    "allow-by-build",
+    "allow-crashes-breakdown",
+    "allow-perf-trend",
+    "allow-events",
+    "allow-import-crashes",
+    "allow-import-connections",
+    "allow-export",
+    "allow-reveal-export",
+    "allow-clear",
+]

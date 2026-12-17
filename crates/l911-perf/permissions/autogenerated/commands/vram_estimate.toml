@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-vram-estimate"
+description = "Enables the vram_estimate command without any pre-configured scope."
+commands.allow = ["vram_estimate"]
+
+[[permission]]
+identifier = "deny-vram-estimate"
+description = "Denies the vram_estimate command without any pre-configured scope."
+commands.deny = ["vram_estimate"]

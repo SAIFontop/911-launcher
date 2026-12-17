@@ -1,0 +1,19 @@
+<Project>
+  <!--
+    Imported by every project under sidecars/gtaformats, including the vendored
+    vendor/CodeWalker/CodeWalker.Core/CodeWalker.Core.csproj (MSBuild walks up the folder tree;
+    CodeWalker has no Directory.Build.* of its own). Vendor files are never edited.
+
+    Licence: CodeWalker.Core/Utils/Fbx.cs (and FbxConverter.cs, which uses it) contain Hamish Milne's
+    GPL FbxWriter. The sidecar does not need FBX, so both files are removed from the CodeWalker.Core
+    build; nothing else in CodeWalker.Core references them, and the library builds without them.
+  -->
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'CodeWalker.Core'">
+    <Compile Remove="Utils\Fbx.cs;Utils\FbxConverter.cs" />
+  </ItemGroup>
+
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'CodeWalker.Core'">
+    <!-- upstream code: keep its warnings out of our build log -->
+    <NoWarn>$(NoWarn);CS0168;CS0169;CS0219;CS0414;CS0649;CS0162;CS0618;CS0108;CS0114;CS0659;CS0661;CS0660;CS1998;CS0067</NoWarn>
+  </PropertyGroup>
+</Project>

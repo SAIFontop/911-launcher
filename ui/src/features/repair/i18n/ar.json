@@ -1,0 +1,335 @@
+{
+  "scan": {
+    "start": "افحص",
+    "again": "افحص مرة ثانية",
+    "scanning": "جاري الفحص",
+    "kind": "نوع الفحص",
+    "quick": "فحص سريع",
+    "full": "فحص كامل",
+    "quickHint": "FiveM واللعبة والإعدادات والكاش والجهاز. أقل من ثانية.",
+    "fullHint": "يتحقق كمان من ملفات FiveM بالبصمة ويختبر الشبكة. ممكن يأخذ دقيقة أول مرة.",
+    "last": "آخر {{kind}} · {{time}}",
+    "progress": "{{done}} / {{total}}"
+  },
+  "severity": {
+    "error": "مشاكل",
+    "warning": "تنبيهات",
+    "info": "ملاحظات",
+    "ok": "سليمة"
+  },
+  "results": {
+    "title": "النتائج",
+    "fixAll": "أصلح الكل",
+    "details": "التفاصيل",
+    "hideDetails": "أخفِ التفاصيل",
+    "clean": "كل شي سليم",
+    "cleanLine": "كل الفحوصات نجحت.",
+    "neverTitle": "ما انفحص للحين",
+    "neverLine": "افحص عشان نتأكد من FiveM واللعبة وجهازك.",
+    "running": "FiveM شغال: الإصلاحات تنتظر لين يتقفل",
+    "noFivem": "ما لقينا FiveM",
+    "showPassed": "اعرض السليمة",
+    "hidePassed": "أخفِ السليمة"
+  },
+  "state": {
+    "failed": "الفحص فشل",
+    "timeout": "أخذ أكثر من {{seconds}} ث",
+    "skipped_running": "انتجاوز لأن اللعبة شغالة",
+    "skipped_no_fivem": "انتجاوز: ما لقينا FiveM",
+    "unknown": "ما قدرنا نقرأه"
+  },
+  "checks": {
+    "fivem.installed": {
+      "name": "FiveM",
+      "ok": "مثبت",
+      "not_found": "مو مثبت",
+      "no_exe": "ملف FiveM.exe ناقص"
+    },
+    "fivem.integrity": {
+      "name": "ملفات FiveM",
+      "ok": "{{checked}} ملف مطابق لقائمة FiveM",
+      "ok_hashed": "{{checked}} ملف متحقق منه (SHA-256)",
+      "extras": "الملفات سليمة، و{{extras}} مضافة من مودات أو محررات",
+      "bad": "{{count}} من {{checked}} ملف خربان أو ناقص",
+      "no_manifest": "ما لقينا قائمة ملفات FiveM"
+    },
+    "fivem.ini": {
+      "name": "CitizenFX.ini",
+      "ok": "يأشر على مجلد اللعبة",
+      "missing": "ما انسوى للحين",
+      "no_ivpath": "مجلد اللعبة مو محدد",
+      "bad_ivpath": "يأشر على مجلد ما فيه GTA V"
+    },
+    "gta.path": {
+      "name": "مجلد GTA V",
+      "ok": "سليم",
+      "missing": "ما لقيناه",
+      "invalid": "GTA5.exe أو بيانات اللعبة ناقصة",
+      "cl2_invalid": "سليم، بس مسار نسخة Enhanced غلط"
+    },
+    "gta.builds": {
+      "name": "إصدارات اللعبة",
+      "ok": "{{count}} إصدار، أحدثها {{latest}}",
+      "none": "ما فيه إصدارات مسجلة",
+      "default_unsupported": "الإصدار الافتراضي {{build}} مو مدعوم"
+    },
+    "config.gta5_settings": {
+      "name": "ملف إعدادات الرسوم",
+      "ok": "سليم",
+      "missing": "ما انسوى للحين",
+      "malformed": "خربان وما ينقرأ",
+      "out_of_range": "{{count}} قيم خارج الحدود"
+    },
+    "config.fivem_cfg": {
+      "name": "fivem.cfg",
+      "ok": "سليم",
+      "missing": "ما انسوى للحين",
+      "empty": "فاضي",
+      "broken": "خربان"
+    },
+    "mods.broken": {
+      "name": "ملفات المودات",
+      "ok": "{{count}} أرشيف مود سليم",
+      "no_mods": "ما فيه مودات مثبتة",
+      "broken": "{{count}} أرشيف مود خربان"
+    },
+    "mods.conflicts": {
+      "name": "تعارض المودات",
+      "delegated": "ينفحص في قسم المودات",
+      "ok": "ما فيه تعارض",
+      "conflicts": "{{count}} تعارض ما انحل"
+    },
+    "cache.size": {
+      "name": "حجم الكاش",
+      "ok": "{{light_mb}} ميغا من {{limit_mb}} ميغا",
+      "ok_full": "{{full_gb}} غيغا في كل الكاش",
+      "over_limit": "{{light_mb}} ميغا، فوق حد {{limit_mb}} ميغا",
+      "full_over_limit": "{{full_gb}} غيغا، فوق حد {{full_limit_gb}} غيغا"
+    },
+    "cache.corrupt": {
+      "name": "سلامة الكاش",
+      "ok": "ما فيه خراب",
+      "corrupt": "{{count}} عناصر كاش خربانة",
+      "stale_unconfirmed": "{{count}} تحميلات ما كملت ({{mb}} ميغا)"
+    },
+    "sys.disk": {
+      "name": "المساحة الفاضية",
+      "ok": "{{free_gb}} غيغا فاضية في {{drive}}",
+      "low": "بس {{free_gb}} غيغا فاضية في {{drive}}",
+      "critical": "{{free_gb}} غيغا فاضية في {{drive}}، ما تكفي للعب"
+    },
+    "sys.ram": {
+      "name": "الذاكرة",
+      "ok": "رام {{ram_gb}} غيغا، ملف الصفحات {{pagefile_gb}} غيغا",
+      "low_ram": "رام {{ram_gb}} غيغا، أقل من 8 غيغا",
+      "no_pagefile": "ملف الصفحات مطفي",
+      "small_pagefile": "ملف الصفحات بس {{pagefile_gb}} غيغا"
+    },
+    "sys.gpu_driver": {
+      "name": "تعريف كرت الشاشة",
+      "ok": "{{name}}، {{date}}",
+      "old": "تعريف {{name}} عمره {{age_days}} يوم",
+      "no_date": "تاريخ التعريف مو معروف"
+    },
+    "sys.vcredist": {
+      "name": "مكتبات Visual C++",
+      "ok": "مثبتة ({{version}})",
+      "missing": "مو مثبتة"
+    },
+    "sys.dotnet10": {
+      "name": "‏.NET 10",
+      "ok": "مثبت ({{version}})",
+      "missing": "مو مثبت، أدوات ملفات اللعبة تحتاجه"
+    },
+    "sys.conflicting_software": {
+      "name": "برامج بالخلفية",
+      "ok": "ما فيه برامج متعارضة معروفة",
+      "found": "{{names}}"
+    },
+    "net.dns": {
+      "name": "DNS",
+      "ok": "كل خوادم FiveM ({{count}}) تنحل",
+      "partial": "{{failed}} من {{count}} خوادم ما تنحل",
+      "failed": "خوادم FiveM ما تنحل"
+    },
+    "net.cfx": {
+      "name": "خدمات FiveM",
+      "ok": "توصل خلال {{ms}} مللي ثانية",
+      "partial": "{{failed}} من {{count}} خدمات ما توصل",
+      "unreachable": "ما توصل"
+    },
+    "net.loss": {
+      "name": "الاتصال بالسيرفر",
+      "ok": "فقد {{loss}}%، {{rtt_ms}} مللي ثانية",
+      "loss": "فقد حزم {{loss}}%",
+      "unreachable": "السيرفر ما يرد",
+      "no_server": "ادخل سيرفر أول",
+      "not_direct": "دخلت برابط، ما نقدر نختبره",
+      "unresolved": "عنوان السيرفر ما ينحل"
+    }
+  },
+  "fix": {
+    "sys.update_gpu_driver": "حدّث التعريف",
+    "perf.lower_settings": "نزّل الإعدادات",
+    "perf.lower_textures": "نزّل الخامات",
+    "perf.vram_guard": "حماية ذاكرة الكرت",
+    "repair.cache_clean_light": "نظّف الكاش",
+    "repair.cache_clean_full": "تنظيف عميق",
+    "sys.pagefile": "أصلح ملف الصفحات",
+    "perf.close_apps": "سكّر البرامج",
+    "sys.disable_overlays": "طفّ الواجهات",
+    "mods.review": "راجع المودات",
+    "sys.cpu_stability": "ثبات المعالج",
+    "repair.restore_fivem_files": "رجّع الملفات",
+    "repair.ini_path": "أصلح مجلد اللعبة",
+    "repair.gta5_settings": "أصلح الإعدادات",
+    "repair.fivem_cfg": "أصلح fivem.cfg",
+    "repair.reset_everything": "رجّع كل شي",
+    "settings.paths": "حدد مجلد اللعبة",
+    "fivem.install": "ثبّت FiveM",
+    "fivem.first_start": "طريقة الإصلاح",
+    "gta.builds_info": "طريقة الإصلاح",
+    "sys.vcredist_install": "ثبّت",
+    "sys.dotnet10_install": "ثبّت",
+    "net.check_connection": "افحص الاتصال",
+    "all": "أصلح الكل"
+  },
+  "guidance": {
+    "sys.update_gpu_driver": {
+      "1": "افتح صفحة التعريفات حق الشركة المصنعة لكرتك.",
+      "2": "نزّل آخر تعريف لكرتك وويندوز 11.",
+      "3": "ثبته، أعد تشغيل ويندوز، وافحص مرة ثانية."
+    },
+    "sys.pagefile": {
+      "1": "افتح خيارات الأداء، ثم خيارات متقدمة، ثم الذاكرة الظاهرية: تغيير.",
+      "2": "فعّل \"إدارة حجم ملف ترحيل الصفحات تلقائياً لكل محركات الأقراص\".",
+      "3": "اضغط موافق وأعد تشغيل ويندوز."
+    },
+    "sys.disable_overlays": {
+      "1": "سكّر برامج الواجهات اللي ما تحتاجها وقت اللعب.",
+      "2": "في اللي تخليها، طفّ واجهتها داخل اللعبة.",
+      "3": "شغل FiveM مرة ثانية وشوف إذا الكراش يتكرر."
+    },
+    "sys.cpu_stability": {
+      "1": "شيل أي كسر سرعة للمعالج أو الرام، حتى XMP و EXPO.",
+      "2": "حدّث البايوس من موقع الشركة المصنعة.",
+      "3": "إذا استمر الكراش، اختبر الجهاز بأداة ثبات."
+    },
+    "fivem.install": {
+      "1": "نزّل FiveM من fivem.net.",
+      "2": "شغله مرة عشان يتثبت، ثم افحص مرة ثانية."
+    },
+    "fivem.first_start": {
+      "1": "شغل FiveM مرة واختر مجلد GTA V: هو يسوي هذا الملف."
+    },
+    "gta.builds_info": {
+      "1": "شغل FiveM مرة عشان ينزّل قائمة الإصدارات.",
+      "2": "بعدها اختر إصدار من القائمة في الإعدادات."
+    },
+    "sys.vcredist_install": {
+      "1": "نزّل Visual C++ Redistributable x64 من مايكروسوفت.",
+      "2": "ثبته وأعد تشغيل ويندوز."
+    },
+    "sys.dotnet10_install": {
+      "1": "نزّل .NET 10 Runtime (x64) من مايكروسوفت.",
+      "2": "ثبته. ما يحتاج إعادة تشغيل."
+    },
+    "net.check_connection": {
+      "1": "شوف صفحة حالة خدمات FiveM.",
+      "2": "أعد تشغيل الراوتر أو جرب DNS ثاني (1.1.1.1 أو 8.8.8.8).",
+      "3": "طفّ أي VPN أو بروكسي وافحص مرة ثانية."
+    }
+  },
+  "plan": {
+    "title": "وش بيتغير",
+    "loading": "نحسب التغييرات…",
+    "reversible": "تقدر تتراجع",
+    "notReversible": "ما تقدر تتراجع",
+    "partlyReversible": "جزء الكاش ما يرجع",
+    "needsClosed": "لازم FiveM يكون مقفل",
+    "total": "{{size}} في {{files}} ملف",
+    "files": "{{files}} ملف",
+    "includes": "الإصلاحات المشمولة",
+    "steps": "الخطوات",
+    "action": {
+      "delete": "حذف",
+      "write": "تعديل",
+      "restore": "استرجاع",
+      "backup": "نسخة احتياطية",
+      "keep": "يبقى",
+      "navigate": "فتح",
+      "open": "فتح الصفحة"
+    },
+    "note": {
+      "rebuilds": "FiveM يرجع يبنيه",
+      "nui_local_storage": "إعدادات الويب المحفوظة للسيرفرات تروح",
+      "never_touched": "ما ينلمس أبداً (تسجيل دخول روكستار)",
+      "marker": "يبقى",
+      "no_good_copy": "ما فيه نسخة سليمة، ما يتغير",
+      "last_good_copy": "آخر نسخة سليمة",
+      "game_recreates": "اللعبة تسوي واحد جديد",
+      "fivem_recreates": "FiveM يسوي واحد جديد",
+      "pinned": "تبقى لين تتراجع",
+      "mods_removed": "تنشال، وترجع بالتراجع",
+      "not_shipped": "مو من ملفات FiveM",
+      "cache_not_backed_up": "الكاش ما ينحفظ له نسخة: FiveM ينزله من جديد.",
+      "fivem_updater": "الملفات اللي ما لها نسخة سليمة يصلحها محدّث FiveM، أو أعد تثبيت FiveM.",
+      "no_manifest": "قائمة ملفات FiveM ناقصة، فملفاته ما تنفحص.",
+      "reset_undo": "كل شي يرجع بالتراجع إلا الكاش. المودات اللي تثبتها بعد الإرجاع يكتب عليها التراجع."
+    },
+    "blocked": {
+      "game_running": "سكّر FiveM واللعبة أول",
+      "nothing_to_do": "ما فيه شي يحتاج إصلاح",
+      "no_fivem": "ما لقينا FiveM",
+      "no_good_copy": "ما فيه نسخة سليمة محفوظة",
+      "no_candidate": "ما لقينا مجلد GTA V: حدده من الإعدادات"
+    }
+  },
+  "drawer": {
+    "close": "إغلاق",
+    "cancel": "إلغاء",
+    "apply": "طبّق الإصلاح",
+    "applyReset": "رجّع كل شي",
+    "applying": "جاري التطبيق…",
+    "openLink": "افتح الصفحة",
+    "goTo": "روح له",
+    "evidence": "اللي لقيناه"
+  },
+  "outcome": {
+    "done": "انصلح",
+    "partial": "انصلح جزئياً",
+    "failed": "ما انصلح",
+    "changed": "{{files}} ملف تغير",
+    "freed": "{{size}} انفضى",
+    "backup": "نسخة {{id}}",
+    "undo": "تراجع",
+    "undone": "تم التراجع",
+    "undoFailed": "التراجع فشل",
+    "errors": "أخطاء",
+    "rescan": "نفحص مرة ثانية…"
+  },
+  "cache": {
+    "title": "الكاش",
+    "light": "خفيف",
+    "lightLine": "ملفات مؤقتة",
+    "full": "عميق",
+    "fullLine": "كل كاش السيرفرات",
+    "protected": "ما ينلمس",
+    "measuring": "نقيس…",
+    "clean": "نظّف"
+  },
+  "reset": {
+    "title": "إرجاع كامل",
+    "line": "نسخة احتياطية أول، ثم FiveM يرجع جديد.",
+    "button": "إرجاع…",
+    "undo": "تراجع عن آخر إرجاع"
+  },
+  "crash": {
+    "last": "آخر كراش",
+    "open": "افتح"
+  },
+  "error": {
+    "load": "ما قدرنا نحمّل",
+    "generic": "صار خطأ"
+  }
+}

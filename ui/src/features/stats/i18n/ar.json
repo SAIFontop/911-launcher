@@ -1,0 +1,168 @@
+{
+  "header": {
+    "playing": "تلعب الحين",
+    "range": "الفترة",
+    "more": "المزيد"
+  },
+  "range": {
+    "week": "آخر 7 أيام",
+    "month": "آخر 30 يوم",
+    "quarter": "آخر 90 يوم",
+    "year": "آخر 12 شهر",
+    "all": "كل الوقت"
+  },
+  "dur": {
+    "hm": "{{h}} س {{m}} د",
+    "h": "{{h}} س",
+    "m": "{{m}} د",
+    "lt1m": "أقل من دقيقة"
+  },
+  "hero": {
+    "playTime": "وقت اللعب",
+    "hUnit": "س",
+    "mUnit": "د",
+    "sessions": "الجلسات",
+    "streak": "سلسلة بدون كراش",
+    "fps": "متوسط FPS",
+    "vsPrev": "مقارنة بالفترة اللي قبلها",
+    "newPeriod": "ما فيه شي نقارن فيه للحين",
+    "allTime": "من {{date}}",
+    "streakUnit_zero": "جلسة",
+    "streakUnit_one": "جلسة",
+    "streakUnit_two": "جلستين",
+    "streakUnit_few": "جلسات",
+    "streakUnit_many": "جلسة",
+    "streakUnit_other": "جلسة",
+    "best": "الأفضل {{n}}",
+    "noCrash": "ما انسجل أي كراش",
+    "lastCrash": "آخر كراش {{date}}",
+    "noFps": "ما فيه قياسات",
+    "low1": "أدنى 1% {{fps}}",
+    "servers_zero": "على {{count}} سيرفر",
+    "servers_one": "على سيرفر واحد",
+    "servers_two": "على سيرفرين",
+    "servers_few": "على {{count}} سيرفرات",
+    "servers_many": "على {{count}} سيرفر",
+    "servers_other": "على {{count}} سيرفر"
+  },
+  "chart": {
+    "playTime": "وقت اللعب",
+    "perDay": "لكل يوم",
+    "perWeek": "لكل أسبوع",
+    "empty": "ما لعبت في هذي الفترة",
+    "crashDay": "كراش",
+    "readout": "{{date}} · {{time}}"
+  },
+  "servers": {
+    "title": "أكثر السيرفرات",
+    "noServer": "بدون سيرفر",
+    "sessions_zero": "{{count}} جلسة",
+    "sessions_one": "جلسة وحدة",
+    "sessions_two": "جلستين",
+    "sessions_few": "{{count}} جلسات",
+    "sessions_many": "{{count}} جلسة",
+    "sessions_other": "{{count}} جلسة",
+    "empty": "ما فيه جلسات على سيرفرات للحين",
+    "ping": "بنق {{ms}} ms"
+  },
+  "perf": {
+    "title": "الأداء مع الوقت",
+    "fps": "متوسط FPS",
+    "low1": "أدنى 1%",
+    "empty": "ما فيه قياسات أداء للحين",
+    "hint": "القياسات تجي من شاشة الأداء الحية وقت ما تلعب.",
+    "ping": "متوسط البنق",
+    "ms": "{{ms}} ms"
+  },
+  "crashes": {
+    "title": "الكراشات",
+    "by": {
+      "server": "السيرفر",
+      "profile": "البروفايل",
+      "mod": "المود",
+      "build": "الإصدار"
+    },
+    "count_zero": "{{count}} كراش",
+    "count_one": "كراش واحد",
+    "count_two": "كراشين",
+    "count_few": "{{count}} كراشات",
+    "count_many": "{{count}} كراش",
+    "count_other": "{{count}} كراش",
+    "rate": "{{rate}} لكل جلسة",
+    "above": "أعلى من المعتاد",
+    "none": "ما فيه كراشات في هذي الفترة",
+    "noData": "ما انسجل شي لهذا للحين",
+    "builds": "{{time}} لعب"
+  },
+  "sessions": {
+    "title": "آخر الجلسات",
+    "live": "مباشر",
+    "noServer": "القائمة الرئيسية",
+    "fps": "{{fps}} FPS",
+    "end": {
+      "exit": "انقفلت",
+      "crash": "كراش",
+      "server_change": "انتقلت لسيرفر ثاني",
+      "disconnect": "طلعت من السيرفر",
+      "lost": "اللانشر كان مقفل"
+    },
+    "eventLog": "سجل الأحداث",
+    "today": "اليوم",
+    "yesterday": "أمس",
+    "fpsPing": "{{fps}} FPS · {{ms}} ms"
+  },
+  "menu": {
+    "csv": "تصدير الجلسات (CSV)",
+    "json": "تصدير كل شي (JSON)",
+    "events": "سجل الأحداث",
+    "clear": "مسح الإحصائيات",
+    "local": "محفوظة على هذا الجهاز بس"
+  },
+  "export": {
+    "done": "تم تصدير الإحصائيات",
+    "fail": "فشل التصدير"
+  },
+  "clear": {
+    "title": "تمسح كل الإحصائيات؟",
+    "line": "ينحذف كل سجل للجلسات والأحداث والكراشات على هذا الجهاز. تقارير الكراش تبقى في قسم الكراش.",
+    "confirm": "مسح الإحصائيات",
+    "cancel": "إلغاء",
+    "done": "انمسحت الإحصائيات",
+    "fail": "ما قدرنا نمسح الإحصائيات"
+  },
+  "events": {
+    "title": "سجل الأحداث",
+    "description": "كل شي شافه اللانشر، الأحدث أول.",
+    "all": "كل الأحداث",
+    "more": "عرض المزيد",
+    "empty": "ما فيه أحداث مسجلة",
+    "close": "إغلاق",
+    "filter": "فلترة الأحداث",
+    "kind": {
+      "GameStarted": "اللعبة اشتغلت",
+      "GameExited": "اللعبة انقفلت",
+      "ServerConnected": "دخلت سيرفر",
+      "ServerDisconnected": "طلعت من سيرفر",
+      "JoinRequested": "طلب دخول",
+      "PreflightStep": "خطوة تجهيز",
+      "CrashDetected": "كراش",
+      "ModChanged": "تغيير مود",
+      "ProfileActivated": "تفعيل بروفايل",
+      "TweakChanged": "تغيير تعديل أداء",
+      "BackupCreated": "نسخة احتياطية",
+      "GameFileChanged": "تغيير ملف في اللعبة",
+      "RepairCompleted": "إصلاح",
+      "FiveMUpdated": "تحديث FiveM",
+      "Notify": "تنبيه"
+    }
+  },
+  "empty": {
+    "title": "ما فيه جلسات للحين",
+    "line": "العب على أي سيرفر ويطلع لك وقتك وسيرفراتك وأداؤك هنا.",
+    "action": "تصفح السيرفرات",
+    "private": "تنسجل على هذا الجهاز بس"
+  },
+  "error": {
+    "load": "ما قدرنا نحمّل الإحصائيات"
+  }
+}

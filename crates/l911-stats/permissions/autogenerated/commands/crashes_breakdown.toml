@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-crashes-breakdown"
+description = "Enables the crashes_breakdown command without any pre-configured scope."
+commands.allow = ["crashes_breakdown"]
+
+[[permission]]
+identifier = "deny-crashes-breakdown"
+description = "Denies the crashes_breakdown command without any pre-configured scope."
+commands.deny = ["crashes_breakdown"]

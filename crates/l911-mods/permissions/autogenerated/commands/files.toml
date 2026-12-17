@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-files"
+description = "Enables the files command without any pre-configured scope."
+commands.allow = ["files"]
+
+[[permission]]
+identifier = "deny-files"
+description = "Denies the files command without any pre-configured scope."
+commands.deny = ["files"]

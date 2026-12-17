@@ -1,0 +1,34 @@
+[package]
+name = "l911-servers"
+version.workspace = true
+edition.workspace = true
+links = "l911-servers"
+
+[dependencies]
+tauri.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+l911-core.workspace = true
+specta.workspace = true
+tauri-specta.workspace = true
+specta-typescript.workspace = true
+prost = "0.14"
+reqwest = { version = "0.13", default-features = false, features = ["native-tls", "gzip", "json"] }
+rusqlite.workspace = true
+maxminddb = { version = "0.34", features = ["mmap"] }
+flate2 = "1"
+regex.workspace = true
+chrono.workspace = true
+futures.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+tauri = { workspace = true, features = ["test"] }
+
+[build-dependencies]
+tauri-plugin.workspace = true
+prost-build = "0.14"
+protox = "0.10"

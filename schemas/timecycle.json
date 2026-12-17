@@ -1,0 +1,2166 @@
+{
+ "version": 1,
+ "file": "timecycle w_<weather>.xml",
+ "sources": [
+  "observed: update.rpf common/data/timecycle/w_clear.xml, GTA V Legacy 1.0.3889 (parameter names only)",
+  "guess: the hour of each of the 13 columns (community documentation)"
+ ],
+ "columns": [
+  0,
+  5,
+  6,
+  7,
+  10,
+  13,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "columns_confidence": "guess",
+ "regions": [
+  "GLOBAL",
+  "URBAN"
+ ],
+ "weathers": [
+  "w_extrasunny",
+  "w_clear",
+  "w_clouds",
+  "w_smog",
+  "w_foggy",
+  "w_overcast",
+  "w_rain",
+  "w_thunder",
+  "w_clearing",
+  "w_neutral",
+  "w_snow",
+  "w_blizzard",
+  "w_snowlight",
+  "w_xmas",
+  "w_halloween"
+ ],
+ "default_safe_factor": 3.0,
+ "groups": [
+  {
+   "id": "light",
+   "label": {
+    "en": "Light",
+    "ar": "الإضاءة"
+   }
+  },
+  {
+   "id": "sky",
+   "label": {
+    "en": "Sky",
+    "ar": "السماء"
+   }
+  },
+  {
+   "id": "fog",
+   "label": {
+    "en": "Fog",
+    "ar": "الضباب"
+   }
+  },
+  {
+   "id": "fogray",
+   "label": {
+    "en": "Fog rays",
+    "ar": "أشعة الضباب"
+   }
+  },
+  {
+   "id": "fogvolume",
+   "label": {
+    "en": "Fog volumes",
+    "ar": "أحجام الضباب"
+   }
+  },
+  {
+   "id": "postfx",
+   "label": {
+    "en": "Post effects",
+    "ar": "المؤثرات اللاحقة"
+   }
+  },
+  {
+   "id": "water",
+   "label": {
+    "en": "Water",
+    "ar": "الماء"
+   }
+  },
+  {
+   "id": "reflection",
+   "label": {
+    "en": "Reflections",
+    "ar": "الانعكاسات"
+   }
+  },
+  {
+   "id": "dof",
+   "label": {
+    "en": "Depth of field",
+    "ar": "عمق المجال"
+   }
+  },
+  {
+   "id": "bokeh",
+   "label": {
+    "en": "Depth of field",
+    "ar": "عمق المجال"
+   }
+  },
+  {
+   "id": "lod",
+   "label": {
+    "en": "Detail distance",
+    "ar": "مسافة التفاصيل"
+   }
+  },
+  {
+   "id": "lens",
+   "label": {
+    "en": "Lens",
+    "ar": "العدسة"
+   }
+  },
+  {
+   "id": "sun",
+   "label": {
+    "en": "Sky",
+    "ar": "السماء"
+   }
+  },
+  {
+   "id": "moon",
+   "label": {
+    "en": "Sky",
+    "ar": "السماء"
+   }
+  },
+  {
+   "id": "cloud",
+   "label": {
+    "en": "Sky",
+    "ar": "السماء"
+   }
+  },
+  {
+   "id": "nv",
+   "label": {
+    "en": "Night vision",
+    "ar": "الرؤية الليلية"
+   }
+  },
+  {
+   "id": "ssao",
+   "label": {
+    "en": "Ambient occlusion",
+    "ar": "الإظلال المحيطي"
+   }
+  },
+  {
+   "id": "other",
+   "label": {
+    "en": "Other",
+    "ar": "أخرى"
+   }
+  }
+ ],
+ "params": [
+  {
+   "key": "light_dir_col_r",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_dir_col_g",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_dir_col_b",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_dir_mult",
+   "group": "light",
+   "kind": "value",
+   "label": {
+    "en": "Sun light strength",
+    "ar": "قوة ضوء الشمس"
+   },
+   "featured": true
+  },
+  {
+   "key": "light_directional_amb_col_r",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_directional_amb_col_g",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_directional_amb_col_b",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_directional_amb_intensity",
+   "group": "light",
+   "kind": "value",
+   "label": {
+    "en": "Ambient light",
+    "ar": "الإضاءة المحيطة"
+   },
+   "featured": true
+  },
+  {
+   "key": "light_directional_amb_intensity_mult",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_directional_amb_bounce_enabled",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_amb_down_wrap",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_natural_amb_down_col_r",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_natural_amb_down_col_g",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_natural_amb_down_col_b",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_natural_amb_down_intensity",
+   "group": "light",
+   "kind": "value",
+   "label": {
+    "en": "Ground bounce light",
+    "ar": "ضوء الارتداد من الأرض"
+   },
+   "featured": true
+  },
+  {
+   "key": "light_natural_amb_up_col_r",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_natural_amb_up_col_g",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_natural_amb_up_col_b",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_natural_amb_up_intensity",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_natural_amb_up_intensity_mult",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_natural_push",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_ambient_bake_ramp",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_artificial_int_down_col_r",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_int_down_col_g",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_int_down_col_b",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_int_down_intensity",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_artificial_int_up_col_r",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_int_up_col_g",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_int_up_col_b",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_int_up_intensity",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_artificial_ext_down_col_r",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_ext_down_col_g",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_ext_down_col_b",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_ext_down_intensity",
+   "group": "light",
+   "kind": "value",
+   "label": {
+    "en": "Street light ambient",
+    "ar": "إضاءة الشوارع المحيطة"
+   },
+   "featured": true
+  },
+  {
+   "key": "light_artificial_ext_up_col_r",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_ext_up_col_g",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_ext_up_col_b",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_artificial_ext_up_intensity",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "ped_light_col_r",
+   "group": "other",
+   "kind": "color"
+  },
+  {
+   "key": "ped_light_col_g",
+   "group": "other",
+   "kind": "color"
+  },
+  {
+   "key": "ped_light_col_b",
+   "group": "other",
+   "kind": "color"
+  },
+  {
+   "key": "ped_light_mult",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "light_amb_occ_mult",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_amb_occ_mult_ped",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_amb_occ_mult_veh",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_amb_occ_mult_prop",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_amb_volumes_in_diffuse",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "ssao_inten",
+   "group": "ssao",
+   "kind": "value"
+  },
+  {
+   "key": "ssao_type",
+   "group": "ssao",
+   "kind": "value"
+  },
+  {
+   "key": "ssao_cp_strength",
+   "group": "ssao",
+   "kind": "value"
+  },
+  {
+   "key": "ssao_qs_strength",
+   "group": "ssao",
+   "kind": "value"
+  },
+  {
+   "key": "light_ped_rim_mult",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_dynamic_bake_tweak",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_vehicle_second_spec_override",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_vehicle_intenity_scale",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_direction_override",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_direction_override_overrides_sun",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "sun_direction_x",
+   "group": "sun",
+   "kind": "value"
+  },
+  {
+   "key": "sun_direction_y",
+   "group": "sun",
+   "kind": "value"
+  },
+  {
+   "key": "sun_direction_z",
+   "group": "sun",
+   "kind": "value"
+  },
+  {
+   "key": "moon_direction_x",
+   "group": "moon",
+   "kind": "value"
+  },
+  {
+   "key": "moon_direction_y",
+   "group": "moon",
+   "kind": "value"
+  },
+  {
+   "key": "moon_direction_z",
+   "group": "moon",
+   "kind": "value"
+  },
+  {
+   "key": "light_ray_col_r",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_ray_col_g",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_ray_col_b",
+   "group": "light",
+   "kind": "color"
+  },
+  {
+   "key": "light_ray_mult",
+   "group": "light",
+   "kind": "value",
+   "label": {
+    "en": "Light rays",
+    "ar": "أشعة الضوء"
+   },
+   "featured": true
+  },
+  {
+   "key": "light_ray_underwater_mult",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_ray_dist",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_ray_heightfalloff",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_ray_height_falloff_start",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_ray_add_reducer",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_ray_blit_size",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "light_ray_length",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_exposure",
+   "group": "postfx",
+   "kind": "value",
+   "label": {
+    "en": "Exposure",
+    "ar": "التعريض"
+   },
+   "featured": true
+  },
+  {
+   "key": "postfx_exposure_min",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_exposure_max",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_bright_pass_thresh_width",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_bright_pass_thresh",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_intensity_bloom",
+   "group": "postfx",
+   "kind": "value",
+   "label": {
+    "en": "Bloom",
+    "ar": "التوهج"
+   },
+   "featured": true
+  },
+  {
+   "key": "postfx_correct_col_r",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_correct_col_g",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_correct_col_b",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_correct_cutoff",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_shift_col_r",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_shift_col_g",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_shift_col_b",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_shift_cutoff",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_desaturation",
+   "group": "postfx",
+   "kind": "value",
+   "label": {
+    "en": "Desaturation",
+    "ar": "إزالة التشبع"
+   },
+   "featured": true
+  },
+  {
+   "key": "postfx_noise",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_noise_size",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_override_dark",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_exposure_dark",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_a",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_b",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_c",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_d",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_e",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_f",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_w",
+   "group": "postfx",
+   "kind": "value",
+   "label": {
+    "en": "Tonemap white point",
+    "ar": "نقطة البياض"
+   },
+   "featured": true
+  },
+  {
+   "key": "postfx_tonemap_filmic_override_bright",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_exposure_bright",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_a_bright",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_b_bright",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_c_bright",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_d_bright",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_e_bright",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_f_bright",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_tonemap_filmic_w_bright",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_vignetting_intensity",
+   "group": "postfx",
+   "kind": "value",
+   "label": {
+    "en": "Vignette",
+    "ar": "التعتيم الطرفي"
+   },
+   "featured": true
+  },
+  {
+   "key": "postfx_vignetting_radius",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_vignetting_contrast",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_vignetting_col_r",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_vignetting_col_g",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_vignetting_col_b",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_top_col_r",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_top_col_g",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_top_col_b",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_middle_col_r",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_middle_col_g",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_middle_col_b",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_bottom_col_r",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_bottom_col_g",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_bottom_col_b",
+   "group": "postfx",
+   "kind": "color"
+  },
+  {
+   "key": "postfx_grad_midpoint",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_grad_top_middle_midpoint",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_grad_middle_bottom_midpoint",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_scanlineintensity",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_scanline_frequency_0",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_scanline_frequency_1",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "postfx_scanline_speed",
+   "group": "postfx",
+   "kind": "value"
+  },
+  {
+   "key": "dof_far",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "dof_blur_mid",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "dof_blur_far",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "dof_enable_hq",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "dof_hq_smallblur",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "dof_hq_shallowdof",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "dof_hq_nearplane_out",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "dof_hq_nearplane_in",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "dof_hq_farplane_out",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "dof_hq_farplane_in",
+   "group": "dof",
+   "kind": "value"
+  },
+  {
+   "key": "environmental_blur_in",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "environmental_blur_out",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "environmental_blur_size",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "bokeh_brightness_min",
+   "group": "bokeh",
+   "kind": "value"
+  },
+  {
+   "key": "bokeh_brightness_max",
+   "group": "bokeh",
+   "kind": "value"
+  },
+  {
+   "key": "bokeh_fade_min",
+   "group": "bokeh",
+   "kind": "value"
+  },
+  {
+   "key": "bokeh_fade_max",
+   "group": "bokeh",
+   "kind": "value"
+  },
+  {
+   "key": "nv_light_dir_mult",
+   "group": "nv",
+   "kind": "value"
+  },
+  {
+   "key": "nv_light_amb_down_mult",
+   "group": "nv",
+   "kind": "value"
+  },
+  {
+   "key": "nv_light_amb_up_mult",
+   "group": "nv",
+   "kind": "value"
+  },
+  {
+   "key": "lens_dist_coeff",
+   "group": "lens",
+   "kind": "value"
+  },
+  {
+   "key": "lens_dist_cube_coeff",
+   "group": "lens",
+   "kind": "value"
+  },
+  {
+   "key": "chrom_aberration_coeff",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "chrom_aberration_coeff2",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "lens_artefacts_intensity",
+   "group": "lens",
+   "kind": "value"
+  },
+  {
+   "key": "lens_artefacts_min_exp_intensity",
+   "group": "lens",
+   "kind": "value"
+  },
+  {
+   "key": "lens_artefacts_max_exp_intensity",
+   "group": "lens",
+   "kind": "value"
+  },
+  {
+   "key": "blur_vignetting_radius",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "blur_vignetting_intensity",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "screen_blur_intensity",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "sky_zenith_transition_position",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_zenith_transition_east_blend",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_zenith_transition_west_blend",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_zenith_blend_start",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_zenith_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_zenith_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_zenith_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_zenith_col_inten",
+   "group": "sky",
+   "kind": "value",
+   "label": {
+    "en": "Sky brightness (top)",
+    "ar": "سطوع السماء (الأعلى)"
+   },
+   "featured": true
+  },
+  {
+   "key": "sky_zenith_transition_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_zenith_transition_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_zenith_transition_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_zenith_transition_col_inten",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_azimuth_transition_position",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_azimuth_east_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_azimuth_east_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_azimuth_east_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_azimuth_east_col_inten",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_azimuth_transition_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_azimuth_transition_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_azimuth_transition_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_azimuth_transition_col_inten",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_azimuth_west_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_azimuth_west_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_azimuth_west_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_azimuth_west_col_inten",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_hdr",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_plane_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_plane_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_plane_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_plane_inten",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_sun_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_sun_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_sun_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_sun_disc_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_sun_disc_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_sun_disc_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_sun_disc_size",
+   "group": "sky",
+   "kind": "value",
+   "label": {
+    "en": "Sun size",
+    "ar": "حجم الشمس"
+   },
+   "featured": true
+  },
+  {
+   "key": "sky_sun_hdr",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_sun_miephase",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_sun_miescatter",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_sun_mie_intensity_mult",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_sun_influence_radius",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_sun_scatter_inten",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_moon_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_moon_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_moon_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_moon_disc_size",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_moon_iten",
+   "group": "sky",
+   "kind": "value",
+   "label": {
+    "en": "Moon light",
+    "ar": "ضوء القمر"
+   },
+   "featured": true
+  },
+  {
+   "key": "sky_stars_iten",
+   "group": "sky",
+   "kind": "value",
+   "label": {
+    "en": "Stars",
+    "ar": "النجوم"
+   },
+   "featured": true
+  },
+  {
+   "key": "sky_moon_influence_radius",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_moon_scatter_inten",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_gen_frequency",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_gen_scale",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_gen_threshold",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_gen_softness",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_density_mult",
+   "group": "sky",
+   "kind": "value",
+   "label": {
+    "en": "Cloud density",
+    "ar": "كثافة السحب"
+   },
+   "featured": true
+  },
+  {
+   "key": "sky_cloud_density_bias",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_mid_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_cloud_mid_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_cloud_mid_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_cloud_base_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_cloud_base_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_cloud_base_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_cloud_base_strength",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_shadow_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_cloud_shadow_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_cloud_shadow_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_cloud_shadow_strength",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_gen_density_offset",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_offset",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_overall_strength",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_overall_color",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_edge_strength",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_fadeout",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_hdr",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_cloud_dither_strength",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_small_cloud_col_r",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_small_cloud_col_g",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_small_cloud_col_b",
+   "group": "sky",
+   "kind": "color"
+  },
+  {
+   "key": "sky_small_cloud_detail_strength",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_small_cloud_detail_scale",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_small_cloud_density_mult",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "sky_small_cloud_density_bias",
+   "group": "sky",
+   "kind": "value"
+  },
+  {
+   "key": "cloud_shadow_density",
+   "group": "cloud",
+   "kind": "value"
+  },
+  {
+   "key": "cloud_shadow_softness",
+   "group": "cloud",
+   "kind": "value"
+  },
+  {
+   "key": "cloud_shadow_opacity",
+   "group": "cloud",
+   "kind": "value"
+  },
+  {
+   "key": "dir_shadow_num_cascades",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "dir_shadow_distance_multiplier",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "dir_shadow_softness",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "dir_shadow_cascade0_scale",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "sprite_brightness",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "sprite_size",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "sprite_corona_screenspace_expansion",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "sprite_distant_light_twinkle",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_far_clip",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_sky_flod_range",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_enabled",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_hd_start",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_hd_end",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_orphanhd_start",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_orphanhd_end",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_lod_start",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_lod_end",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_slod1_start",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_slod1_end",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_slod2_start",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_slod2_end",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_slod3_start",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_slod3_end",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_slod4_start",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_lod_range_slod4_end",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_height_offset",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_height_override",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_height_override_amount",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_distant_light_intensity",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_reflection_corona_intensity",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_foglight",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_interior",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_fogstreaming",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_foam_intensity_mult",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_drying_speed_mult",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "water_specular_intensity",
+   "group": "water",
+   "kind": "value"
+  },
+  {
+   "key": "mirror_reflection_local_light_intensity",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "fog_start",
+   "group": "fog",
+   "kind": "value",
+   "label": {
+    "en": "Fog start",
+    "ar": "بداية الضباب"
+   },
+   "featured": true
+  },
+  {
+   "key": "fog_near_col_r",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_near_col_g",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_near_col_b",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_near_col_a",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_col_r",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_col_g",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_col_b",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_col_a",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_sun_lighting_calc_pow",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_moon_col_r",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_moon_col_g",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_moon_col_b",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_moon_col_a",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_moon_lighting_calc_pow",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_east_col_r",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_east_col_g",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_east_col_b",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_east_col_a",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_density",
+   "group": "fog",
+   "kind": "value",
+   "label": {
+    "en": "Fog density",
+    "ar": "كثافة الضباب"
+   },
+   "featured": true
+  },
+  {
+   "key": "fog_falloff",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_base_height",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_alpha",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_horizon_tint_scale",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_hdr",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_haze_col_r",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_haze_col_g",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_haze_col_b",
+   "group": "fog",
+   "kind": "color"
+  },
+  {
+   "key": "fog_haze_density",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_haze_alpha",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_haze_hdr",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_haze_start",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shape_bottom",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shape_top",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shape_log_10_of_visibility",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shape_weight_0",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shape_weight_1",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shape_weight_2",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shape_weight_3",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shadow_amount",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shadow_falloff",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_shadow_base_height",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_volume_light_range",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_volume_light_fade",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_volume_light_intensity",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fog_volume_light_size",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "fogray_contrast",
+   "group": "fogray",
+   "kind": "value"
+  },
+  {
+   "key": "fogray_intensity",
+   "group": "fogray",
+   "kind": "value"
+  },
+  {
+   "key": "fogray_density",
+   "group": "fogray",
+   "kind": "value"
+  },
+  {
+   "key": "fogray_nearfade",
+   "group": "fogray",
+   "kind": "value"
+  },
+  {
+   "key": "fogray_farfade",
+   "group": "fogray",
+   "kind": "value"
+  },
+  {
+   "key": "reflection_lod_range_start",
+   "group": "reflection",
+   "kind": "value",
+   "label": {
+    "en": "Reflection distance",
+    "ar": "مسافة الانعكاس"
+   },
+   "featured": true
+  },
+  {
+   "key": "reflection_lod_range_end",
+   "group": "reflection",
+   "kind": "value"
+  },
+  {
+   "key": "reflection_slod_range_start",
+   "group": "reflection",
+   "kind": "value"
+  },
+  {
+   "key": "reflection_slod_range_end",
+   "group": "reflection",
+   "kind": "value"
+  },
+  {
+   "key": "reflection_interior_range",
+   "group": "reflection",
+   "kind": "value"
+  },
+  {
+   "key": "reflection_tweak_interior_amb",
+   "group": "reflection",
+   "kind": "value"
+  },
+  {
+   "key": "reflection_tweak_exterior_amb",
+   "group": "reflection",
+   "kind": "value"
+  },
+  {
+   "key": "reflection_tweak_emissive",
+   "group": "reflection",
+   "kind": "value"
+  },
+  {
+   "key": "reflection_tweak_directional",
+   "group": "reflection",
+   "kind": "value"
+  },
+  {
+   "key": "reflection_hdr_mult",
+   "group": "reflection",
+   "kind": "value"
+  },
+  {
+   "key": "far_clip",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "temperature",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "particle_emissive_intensity_mult",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "vfxlightning_intensity_mult",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "particle_light_intensity_mult",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "natural_ambient_multiplier",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "artificial_int_ambient_multiplier",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "fog_cut_off",
+   "group": "fog",
+   "kind": "value"
+  },
+  {
+   "key": "no_weather_fx",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "no_gpu_fx",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "no_rain",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "fogvolume_density_scalar",
+   "group": "fogvolume",
+   "kind": "value"
+  },
+  {
+   "key": "fogvolume_density_scalar_interior",
+   "group": "fogvolume",
+   "kind": "value"
+  },
+  {
+   "key": "fogvolume_fog_scaler",
+   "group": "fogvolume",
+   "kind": "value"
+  },
+  {
+   "key": "time_offset",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "vehicle_dirt_mod",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "wind_speed_mult",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "entity_reject",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "lod_mult",
+   "group": "lod",
+   "kind": "value"
+  },
+  {
+   "key": "enable_occlusion",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "enable_shadow_occlusion",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "render_exterior",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "portal_weight",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "light_falloff_mult",
+   "group": "light",
+   "kind": "value"
+  },
+  {
+   "key": "lodlight_range_mult",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "shadow_distance_mult",
+   "group": "other",
+   "kind": "value"
+  },
+  {
+   "key": "lod_mult_hd",
+   "group": "lod",
+   "kind": "value"
+  },
+  {
+   "key": "lod_mult_orphanhd",
+   "group": "lod",
+   "kind": "value"
+  },
+  {
+   "key": "lod_mult_lod",
+   "group": "lod",
+   "kind": "value"
+  },
+  {
+   "key": "lod_mult_slod1",
+   "group": "lod",
+   "kind": "value"
+  },
+  {
+   "key": "lod_mult_slod2",
+   "group": "lod",
+   "kind": "value"
+  },
+  {
+   "key": "lod_mult_slod3",
+   "group": "lod",
+   "kind": "value"
+  },
+  {
+   "key": "lod_mult_slod4",
+   "group": "lod",
+   "kind": "value"
+  }
+ ]
+}

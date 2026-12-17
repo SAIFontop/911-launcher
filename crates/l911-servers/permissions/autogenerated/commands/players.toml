@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-players"
+description = "Enables the players command without any pre-configured scope."
+commands.allow = ["players"]
+
+[[permission]]
+identifier = "deny-players"
+description = "Denies the players command without any pre-configured scope."
+commands.deny = ["players"]

@@ -1,0 +1,23 @@
+{
+ "version": 1,
+ "file": "common/data/ai/weapons.meta (+ dlc_patch/*/common/data/ai/weapon*.meta)",
+ "sources": [
+  "observed: update.rpf common/data/ai/weapons.meta, GTA V Legacy 1.0.3889 (element names and shapes only)",
+  "guess: safe ranges; the game accepts any float, ranges are where the editor stops before warning"
+ ],
+ "lock": "Stat edits only apply on servers listed in 'My private servers' or in local play, and are gameplay data (blocked by sv_pureLevel 1 and 2).",
+ "stats": [
+  { "key": "Damage", "label": { "en": "Damage", "ar": "الضرر" }, "min": 0, "max": 500, "step": 0.5, "kind": "float" },
+  { "key": "ClipSize", "label": { "en": "Magazine size", "ar": "سعة المخزن" }, "min": 1, "max": 500, "step": 1, "kind": "int" },
+  { "key": "TimeBetweenShots", "label": { "en": "Time between shots (s)", "ar": "الوقت بين الطلقات (ث)" }, "min": 0.01, "max": 3, "step": 0.01, "kind": "float" },
+  { "key": "AccuracySpread", "label": { "en": "Spread", "ar": "التشتت" }, "min": 0, "max": 10, "step": 0.1, "kind": "float" },
+  { "key": "HeadShotDamageModifierPlayer", "label": { "en": "Headshot multiplier", "ar": "مضاعف الضربة في الرأس" }, "min": 0, "max": 100, "step": 0.5, "kind": "float" },
+  { "key": "Force", "label": { "en": "Impact force", "ar": "قوة الارتطام" }, "min": 0, "max": 1000, "step": 1, "kind": "float" },
+  { "key": "Penetration", "label": { "en": "Penetration", "ar": "الاختراق" }, "min": 0, "max": 1, "step": 0.01, "kind": "float" },
+  { "key": "Speed", "label": { "en": "Projectile speed", "ar": "سرعة المقذوف" }, "min": 0, "max": 5000, "step": 10, "kind": "float" },
+  { "key": "WeaponRange", "label": { "en": "Range (m)", "ar": "المدى (م)" }, "min": 1, "max": 2000, "step": 1, "kind": "float" },
+  { "key": "LockOnRange", "label": { "en": "Lock-on range (m)", "ar": "مدى القفل (م)" }, "min": 0, "max": 2000, "step": 1, "kind": "float" },
+  { "key": "AnimReloadRate", "label": { "en": "Reload speed", "ar": "سرعة التعبئة" }, "min": 0.1, "max": 5, "step": 0.05, "kind": "float" },
+  { "key": "NetworkPlayerDamageModifier", "label": { "en": "Damage to players", "ar": "الضرر على اللاعبين" }, "min": 0, "max": 10, "step": 0.05, "kind": "float" }
+ ]
+}

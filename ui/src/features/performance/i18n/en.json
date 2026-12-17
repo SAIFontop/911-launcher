@@ -1,0 +1,151 @@
+{
+  "title": "Performance",
+  "description": "Live frame time, fair before/after benchmarks and reversible tweaks.",
+  "tabs": { "live": "Live", "compare": "Compare", "tweaks": "Tweaks" },
+  "actions": {
+    "benchmark": "Benchmark 60 s",
+    "overlay": "Overlay",
+    "overlayHide": "Hide overlay",
+    "liveStart": "Start monitoring",
+    "liveStop": "Stop monitoring",
+    "revertAll": "Revert all",
+    "autotune": "Auto-tune",
+    "start": "Start",
+    "next": "Write next step",
+    "cancel": "Cancel and restore",
+    "close": "Close"
+  },
+  "metric": {
+    "fps": "FPS",
+    "low1": "1% low",
+    "low01": "0.1% low",
+    "frametime": "Frame time",
+    "p99": "99th pct",
+    "gpu": "GPU",
+    "gpuTemp": "GPU temp",
+    "cpuTemp": "CPU temp",
+    "vram": "VRAM",
+    "ram": "RAM",
+    "power": "Power",
+    "clock": "Clock",
+    "cpu": "CPU",
+    "ping": "Ping",
+    "avgFps": "Avg FPS"
+  },
+  "unit": { "ms": "ms", "mb": "MB", "gb": "GB", "c": "°C", "w": "W", "mhz": "MHz", "pct": "%", "s": "s", "fps": "FPS" },
+  "live": {
+    "chartTitle": "Frame time",
+    "chartLine": "Every frame of the last {{seconds}} s. Flat is smooth; spikes are stutters.",
+    "capturing": "Capturing {{process}}",
+    "waitingGame": "Waiting for the game — sensors only",
+    "stopped": "Monitoring is off",
+    "noFrames": "No frames yet",
+    "sensors": "Sensors",
+    "overlayLimit": "The overlay shows over Borderless or Windowed mode only, not exclusive fullscreen.",
+    "hotkeys": "Hotkeys",
+    "hotkeyOverlay": "Overlay",
+    "hotkeyBenchmark": "Benchmark",
+    "cpuTempNone": "CPU temperature needs a vendor sensor driver; not shown."
+  },
+  "bench": {
+    "running": "Benchmarking “{{label}}”",
+    "progress": "{{elapsed}} / {{total}} s",
+    "before": "Before",
+    "after": "After",
+    "noBaseline": "No fair baseline yet",
+    "noBaselineLine": "Run a benchmark at the same spot on the same server, then change one thing and run again.",
+    "emptyTitle": "No benchmarks yet",
+    "emptyLine": "Start the game, stand at {{scene}} and press Benchmark (or the hotkey).",
+    "recent": "Recent runs",
+    "scene": "Scene",
+    "frames": "{{count}} frames",
+    "perSecond": "FPS per second",
+    "verdict": {
+      "better": "Better",
+      "worse": "Worse",
+      "no_difference": "No real difference"
+    },
+    "noDiffLine": "Under 3% — within normal run-to-run noise.",
+    "unfair": "Not a fair comparison",
+    "reason": {
+      "different_scene": "Different spot",
+      "different_server": "Different server",
+      "too_far_apart": "Too far apart in time",
+      "too_few_frames": "Too few frames"
+    },
+    "failed": "Benchmark stopped: {{message}}"
+  },
+  "tweaks": {
+    "vramTitle": "VRAM estimate",
+    "vramLine": "{{used}} of {{total}} GB · {{pct}}%",
+    "vramLearnt": "Corrected ×{{factor}} from real readings",
+    "measured": "{{before}} → {{after}} FPS",
+    "kind": { "persistent": "Stays", "session": "While playing", "notice": "Info only" },
+    "admin": "Admin",
+    "unavailable": "Unavailable",
+    "on": "On",
+    "off": "Off",
+    "level": {
+      "game_settings": "Game settings",
+      "game_data": "Game data",
+      "windows": "Windows",
+      "process": "Process",
+      "driver": "Driver"
+    },
+    "revertedAll": "Everything reverted",
+    "revertFailed": "{{count}} could not be reverted",
+    "applied": "Applied",
+    "reverted": "Reverted",
+    "item": {
+      "game_preset_low": { "name": "Preset: Low", "line": "Lowest settings for the most FPS." },
+      "game_preset_medium": { "name": "Preset: Medium", "line": "Balanced settings for mid-range cards." },
+      "game_preset_high": { "name": "Preset: High", "line": "High settings, kept inside your VRAM." },
+      "game_preset_ultra": { "name": "Preset: Ultra", "line": "Everything up, kept inside your VRAM." },
+      "game_vram_guard": { "name": "VRAM guard", "line": "Lowers the heaviest settings until they fit in 90% of VRAM." },
+      "data_light_effects": { "name": "Lighter light effects", "line": "Softer headlight volumes and coronas in visualsettings.dat." },
+      "win_power_plan": { "name": "High performance power", "line": "Switches the power plan while you play." },
+      "win_game_mode": { "name": "Windows Game Mode", "line": "Lets Windows prioritise the game." },
+      "win_hags": { "name": "Hardware GPU scheduling", "line": "Shown only — changing it needs a reboot." },
+      "win_standby_purge": { "name": "Free standby memory", "line": "Clears the standby list every 5 minutes while playing." },
+      "proc_priority": { "name": "High process priority", "line": "Raises the game's priority when it starts." },
+      "proc_close_apps": { "name": "Close background apps", "line": "Closes the apps you choose; reopens them after." },
+      "nv_profile": { "name": "NVIDIA game profile", "line": "Driver profile for FiveM's executables." }
+    }
+  },
+  "autotune": {
+    "title": "Auto-tune",
+    "line": "One setting at a time until the 1% low reaches your target.",
+    "target": "Target 1% low",
+    "step": "Step {{n}}",
+    "start": "Starting point",
+    "lowered": "{{key}}: {{from}} → {{to}}",
+    "best": "Chosen",
+    "instruction": {
+      "close_game": "Close the game — the next settings are written when it exits.",
+      "measure": "Start the game, stand at {{scene}} and run a benchmark.",
+      "done": "Done. The chosen settings are saved as the Auto profile.",
+      "cancelled": "Cancelled. Your previous settings are back."
+    },
+    "reached": "Target reached",
+    "notReached": "Target not reachable — kept the fastest configuration"
+  },
+  "capture": {
+    "error": "Frame capture unavailable: {{message}}",
+    "uac": "Frame capture needs administrator permission (one prompt per session)."
+  },
+  "errors": {
+    "perf_unknown_tweak": "Unknown tweak.",
+    "perf_unavailable": "Not available on this PC.",
+    "perf_game_not_running": "Start the game first.",
+    "perf_no_frames": "No frames captured yet — is the game in focus?",
+    "perf_benchmark_running": "A benchmark is already running.",
+    "perf_benchmark_not_found": "That benchmark no longer exists.",
+    "perf_autotune": "Auto-tune could not continue.",
+    "perf_settings_file": "The game settings file could not be changed.",
+    "perf_db": "The performance database could not be read.",
+    "perf_system": "Windows refused the change.",
+    "core_game_running": "Close the game first — files cannot change while it runs.",
+    "core_not_implemented": "Disabled in this build.",
+    "unknown": "Something went wrong."
+  }
+}

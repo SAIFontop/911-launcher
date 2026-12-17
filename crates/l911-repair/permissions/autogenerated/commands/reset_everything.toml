@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-reset-everything"
+description = "Enables the reset_everything command without any pre-configured scope."
+commands.allow = ["reset_everything"]
+
+[[permission]]
+identifier = "deny-reset-everything"
+description = "Denies the reset_everything command without any pre-configured scope."
+commands.deny = ["reset_everything"]

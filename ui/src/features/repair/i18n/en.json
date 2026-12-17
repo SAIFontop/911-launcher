@@ -1,0 +1,335 @@
+{
+  "scan": {
+    "start": "Scan",
+    "again": "Scan again",
+    "scanning": "Scanning",
+    "kind": "Scan type",
+    "quick": "Quick scan",
+    "full": "Full scan",
+    "quickHint": "FiveM, game, settings, cache and PC. Under a second.",
+    "fullHint": "Also hashes FiveM's files and tests the network. Up to a minute the first time.",
+    "last": "Last {{kind}} · {{time}}",
+    "progress": "{{done}} / {{total}}"
+  },
+  "severity": {
+    "error": "Problems",
+    "warning": "Warnings",
+    "info": "Notes",
+    "ok": "Passed"
+  },
+  "results": {
+    "title": "Results",
+    "fixAll": "Repair all",
+    "details": "Details",
+    "hideDetails": "Hide details",
+    "clean": "All clear",
+    "cleanLine": "Every check passed.",
+    "neverTitle": "Not scanned yet",
+    "neverLine": "Scan to check FiveM, the game and your PC.",
+    "running": "FiveM is running: fixes wait until it closes",
+    "noFivem": "FiveM not found",
+    "showPassed": "Show passed",
+    "hidePassed": "Hide passed"
+  },
+  "state": {
+    "failed": "Check failed",
+    "timeout": "Took longer than {{seconds}} s",
+    "skipped_running": "Skipped while the game runs",
+    "skipped_no_fivem": "Skipped: FiveM not found",
+    "unknown": "Could not be read"
+  },
+  "checks": {
+    "fivem.installed": {
+      "name": "FiveM",
+      "ok": "Installed",
+      "not_found": "Not installed",
+      "no_exe": "FiveM.exe is missing"
+    },
+    "fivem.integrity": {
+      "name": "FiveM files",
+      "ok": "{{checked}} files match FiveM's list",
+      "ok_hashed": "{{checked}} files verified (SHA-256)",
+      "extras": "Files OK, {{extras}} added by mods or editors",
+      "bad": "{{count}} of {{checked}} files damaged or missing",
+      "no_manifest": "FiveM's file list not found"
+    },
+    "fivem.ini": {
+      "name": "CitizenFX.ini",
+      "ok": "Points to the game folder",
+      "missing": "Not created yet",
+      "no_ivpath": "Game folder not set",
+      "bad_ivpath": "Points to a folder without GTA V"
+    },
+    "gta.path": {
+      "name": "GTA V folder",
+      "ok": "Valid",
+      "missing": "Not found",
+      "invalid": "GTA5.exe or game data missing",
+      "cl2_invalid": "Valid, but the Enhanced path is wrong"
+    },
+    "gta.builds": {
+      "name": "Game builds",
+      "ok": "{{count}} builds, latest {{latest}}",
+      "none": "No game builds listed",
+      "default_unsupported": "Default build {{build}} is not supported"
+    },
+    "config.gta5_settings": {
+      "name": "Graphics settings file",
+      "ok": "Valid",
+      "missing": "Not created yet",
+      "malformed": "Damaged, cannot be read",
+      "out_of_range": "{{count}} values out of range"
+    },
+    "config.fivem_cfg": {
+      "name": "fivem.cfg",
+      "ok": "Valid",
+      "missing": "Not created yet",
+      "empty": "Empty",
+      "broken": "Damaged"
+    },
+    "mods.broken": {
+      "name": "Mod files",
+      "ok": "{{count}} mod archives OK",
+      "no_mods": "No mods installed",
+      "broken": "{{count}} damaged mod archives"
+    },
+    "mods.conflicts": {
+      "name": "Mod conflicts",
+      "delegated": "Checked in Mods",
+      "ok": "No conflicts",
+      "conflicts": "{{count}} unresolved conflicts"
+    },
+    "cache.size": {
+      "name": "Cache size",
+      "ok": "{{light_mb}} MB of {{limit_mb}} MB",
+      "ok_full": "{{full_gb}} GB in all caches",
+      "over_limit": "{{light_mb}} MB, over the {{limit_mb}} MB limit",
+      "full_over_limit": "{{full_gb}} GB, over the {{full_limit_gb}} GB limit"
+    },
+    "cache.corrupt": {
+      "name": "Cache health",
+      "ok": "No damage found",
+      "corrupt": "{{count}} damaged cache entries",
+      "stale_unconfirmed": "{{count}} unfinished downloads ({{mb}} MB)"
+    },
+    "sys.disk": {
+      "name": "Free disk space",
+      "ok": "{{free_gb}} GB free on {{drive}}",
+      "low": "Only {{free_gb}} GB free on {{drive}}",
+      "critical": "{{free_gb}} GB free on {{drive}}, too low to play"
+    },
+    "sys.ram": {
+      "name": "Memory",
+      "ok": "{{ram_gb}} GB RAM, page file {{pagefile_gb}} GB",
+      "low_ram": "{{ram_gb}} GB RAM, below 8 GB",
+      "no_pagefile": "Page file is off",
+      "small_pagefile": "Page file is only {{pagefile_gb}} GB"
+    },
+    "sys.gpu_driver": {
+      "name": "Graphics driver",
+      "ok": "{{name}}, {{date}}",
+      "old": "{{name}} driver is {{age_days}} days old",
+      "no_date": "Driver date unknown"
+    },
+    "sys.vcredist": {
+      "name": "Visual C++ runtime",
+      "ok": "Installed ({{version}})",
+      "missing": "Not installed"
+    },
+    "sys.dotnet10": {
+      "name": ".NET 10 runtime",
+      "ok": "Installed ({{version}})",
+      "missing": "Not installed, game-file tools need it"
+    },
+    "sys.conflicting_software": {
+      "name": "Background apps",
+      "ok": "No known conflicts",
+      "found": "{{names}}"
+    },
+    "net.dns": {
+      "name": "DNS",
+      "ok": "All {{count}} FiveM hosts resolve",
+      "partial": "{{failed}} of {{count}} hosts do not resolve",
+      "failed": "FiveM hosts do not resolve"
+    },
+    "net.cfx": {
+      "name": "FiveM services",
+      "ok": "Reachable in {{ms}} ms",
+      "partial": "{{failed}} of {{count}} services not reachable",
+      "unreachable": "Not reachable"
+    },
+    "net.loss": {
+      "name": "Server connection",
+      "ok": "{{loss}}% loss, {{rtt_ms}} ms",
+      "loss": "{{loss}}% packet loss",
+      "unreachable": "Server does not answer",
+      "no_server": "Join a server first",
+      "not_direct": "Joined by link, cannot be tested",
+      "unresolved": "Server address does not resolve"
+    }
+  },
+  "fix": {
+    "sys.update_gpu_driver": "Update driver",
+    "perf.lower_settings": "Lower settings",
+    "perf.lower_textures": "Lower textures",
+    "perf.vram_guard": "VRAM guard",
+    "repair.cache_clean_light": "Clean cache",
+    "repair.cache_clean_full": "Deep clean",
+    "sys.pagefile": "Fix page file",
+    "perf.close_apps": "Close apps",
+    "sys.disable_overlays": "Turn off overlays",
+    "mods.review": "Review mods",
+    "sys.cpu_stability": "CPU stability",
+    "repair.restore_fivem_files": "Restore files",
+    "repair.ini_path": "Fix game folder",
+    "repair.gta5_settings": "Repair settings",
+    "repair.fivem_cfg": "Repair fivem.cfg",
+    "repair.reset_everything": "Reset everything",
+    "settings.paths": "Set game folder",
+    "fivem.install": "Install FiveM",
+    "fivem.first_start": "How to fix",
+    "gta.builds_info": "How to fix",
+    "sys.vcredist_install": "Install",
+    "sys.dotnet10_install": "Install",
+    "net.check_connection": "Check connection",
+    "all": "Repair all"
+  },
+  "guidance": {
+    "sys.update_gpu_driver": {
+      "1": "Open your graphics card maker's driver page.",
+      "2": "Download the latest driver for your card and Windows 11.",
+      "3": "Install it, restart Windows, then scan again."
+    },
+    "sys.pagefile": {
+      "1": "Open Performance Options, then Advanced, then Virtual memory: Change.",
+      "2": "Tick \"Automatically manage paging file size for all drives\".",
+      "3": "Press OK and restart Windows."
+    },
+    "sys.disable_overlays": {
+      "1": "Close the overlay apps you do not need while playing.",
+      "2": "In each one you keep, turn its in-game overlay off.",
+      "3": "Start FiveM again and see if the crash repeats."
+    },
+    "sys.cpu_stability": {
+      "1": "Undo any CPU or memory overclock, XMP and EXPO included.",
+      "2": "Update the BIOS from your laptop or board maker.",
+      "3": "If crashes continue, test the PC with a stability tool."
+    },
+    "fivem.install": {
+      "1": "Download FiveM from fivem.net.",
+      "2": "Run it once so it installs, then scan again."
+    },
+    "fivem.first_start": {
+      "1": "Start FiveM once and pick the GTA V folder: it creates this file."
+    },
+    "gta.builds_info": {
+      "1": "Start FiveM once so it downloads its build list.",
+      "2": "Then choose a listed build in Settings."
+    },
+    "sys.vcredist_install": {
+      "1": "Download Visual C++ Redistributable x64 from Microsoft.",
+      "2": "Install it and restart Windows."
+    },
+    "sys.dotnet10_install": {
+      "1": "Download the .NET 10 Runtime (x64) from Microsoft.",
+      "2": "Install it. No restart needed."
+    },
+    "net.check_connection": {
+      "1": "Check FiveM's service status page.",
+      "2": "Restart your router or try another DNS (1.1.1.1 or 8.8.8.8).",
+      "3": "Turn off any VPN or proxy and scan again."
+    }
+  },
+  "plan": {
+    "title": "What will change",
+    "loading": "Working out the changes…",
+    "reversible": "Undo available",
+    "notReversible": "Cannot be undone",
+    "partlyReversible": "Cache part cannot be undone",
+    "needsClosed": "FiveM must be closed",
+    "total": "{{size}} in {{files}} files",
+    "files": "{{files}} files",
+    "includes": "Fixes included",
+    "steps": "Steps",
+    "action": {
+      "delete": "Delete",
+      "write": "Change",
+      "restore": "Restore",
+      "backup": "Back up",
+      "keep": "Keep",
+      "navigate": "Open",
+      "open": "Open page"
+    },
+    "note": {
+      "rebuilds": "FiveM rebuilds it",
+      "nui_local_storage": "Servers' saved web settings are lost",
+      "never_touched": "Never touched (Rockstar sign-in)",
+      "marker": "Kept",
+      "no_good_copy": "No good copy saved, not changed",
+      "last_good_copy": "Last good copy",
+      "game_recreates": "The game makes a new one",
+      "fivem_recreates": "FiveM makes a new one",
+      "pinned": "Kept until you undo",
+      "mods_removed": "Removed, back with Undo",
+      "not_shipped": "Not part of FiveM",
+      "cache_not_backed_up": "The cache is not backed up: FiveM downloads it again.",
+      "fivem_updater": "Files without a good copy are fixed by FiveM's updater, or by reinstalling FiveM.",
+      "no_manifest": "FiveM's file list is missing, so its files are not checked.",
+      "reset_undo": "Everything except the cache comes back with Undo. Mods installed after the reset are overwritten by Undo."
+    },
+    "blocked": {
+      "game_running": "Close FiveM and the game first",
+      "nothing_to_do": "Nothing to fix",
+      "no_fivem": "FiveM not found",
+      "no_good_copy": "No good copy saved",
+      "no_candidate": "No GTA V folder found: set it in Settings"
+    }
+  },
+  "drawer": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "apply": "Apply fix",
+    "applyReset": "Reset everything",
+    "applying": "Applying…",
+    "openLink": "Open page",
+    "goTo": "Go there",
+    "evidence": "Found"
+  },
+  "outcome": {
+    "done": "Fixed",
+    "partial": "Partly fixed",
+    "failed": "Not fixed",
+    "changed": "{{files}} files changed",
+    "freed": "{{size}} freed",
+    "backup": "Backup {{id}}",
+    "undo": "Undo",
+    "undone": "Undone",
+    "undoFailed": "Undo failed",
+    "errors": "Errors",
+    "rescan": "Checking again…"
+  },
+  "cache": {
+    "title": "Cache",
+    "light": "Light",
+    "lightLine": "Temporary files",
+    "full": "Deep",
+    "fullLine": "Every server cache",
+    "protected": "never touched",
+    "measuring": "Measuring…",
+    "clean": "Clean"
+  },
+  "reset": {
+    "title": "Full reset",
+    "line": "Backup first, then FiveM back to fresh.",
+    "button": "Reset…",
+    "undo": "Undo last reset"
+  },
+  "crash": {
+    "last": "Last crash",
+    "open": "Open"
+  },
+  "error": {
+    "load": "Could not load",
+    "generic": "Something went wrong"
+  }
+}

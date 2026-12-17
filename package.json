@@ -1,0 +1,20 @@
+{
+  "name": "911-launcher",
+  "private": true,
+  "packageManager": "pnpm@11.15.1",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "ui:dev": "pnpm --dir ui dev",
+    "ui:build": "pnpm --dir ui build",
+    "typecheck": "pnpm --dir ui typecheck",
+    "test": "pnpm --dir ui test",
+    "package": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package.ps1",
+    "package:fast": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package.ps1 -Fast",
+    "package:dist": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package.ps1 -Variant distributable",
+    "licenses": "node scripts/gen-licenses.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  }
+}

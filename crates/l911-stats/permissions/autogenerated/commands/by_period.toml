@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-by-period"
+description = "Enables the by_period command without any pre-configured scope."
+commands.allow = ["by_period"]
+
+[[permission]]
+identifier = "deny-by-period"
+description = "Denies the by_period command without any pre-configured scope."
+commands.deny = ["by_period"]

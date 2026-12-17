@@ -1,0 +1,11 @@
+name: Feature request
+description: An idea for 911 Launcher.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you want to do and why the launcher should help.
+    validations:
+      required: true

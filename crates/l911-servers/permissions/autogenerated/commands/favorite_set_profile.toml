@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-favorite-set-profile"
+description = "Enables the favorite_set_profile command without any pre-configured scope."
+commands.allow = ["favorite_set_profile"]
+
+[[permission]]
+identifier = "deny-favorite-set-profile"
+description = "Denies the favorite_set_profile command without any pre-configured scope."
+commands.deny = ["favorite_set_profile"]

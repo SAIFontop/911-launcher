@@ -1,0 +1,43 @@
+// FiveM master list, as served by https://frontend.cfx-services.net/api/servers/stream/<ts>/
+// Verified 2026-12-17 against the live response and the FiveM client's own decoder
+// (FiveM.app\citizen\ui.zip → WorkerSource.worker-*.js). See docs/findings/servers.md §1.
+//
+// Wire framing (not part of protobuf): each message is preceded by a 4-byte little-endian length.
+syntax = "proto3";
+
+package master;
+
+message Player {
+  string name = 1;
+  repeated string identifiers = 2;
+  string endpoint = 3;
+  int32 ping = 4;
+  int32 id = 5;
+}
+
+message ServerData {
+  int32 svMaxclients = 1;
+  int32 clients = 2;
+  int32 protocol = 3;
+  string hostname = 4;
+  string gametype = 5;
+  string mapname = 6;
+  repeated string resources = 8;
+  string server = 9;
+  repeated Player players = 10;
+  int32 iconVersion = 11;
+  map<string, string> vars = 12;
+  bool enhancedHostSupport = 16;
+  int32 upvotePower = 17;
+  repeated string connectEndPoints = 18;
+  int32 burstPower = 19;
+}
+
+message Server {
+  string EndPoint = 1;
+  ServerData Data = 2;
+}
+
+message Servers {
+  repeated Server servers = 1;
+}

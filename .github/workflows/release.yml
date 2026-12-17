@@ -1,0 +1,80 @@
+name: Release
+
+# Push a tag like v0.2.0 (matching src-tauri/tauri.conf.json "version") to build the
+# distributable installer (no CodeWalker) and attach it, its updater signature and
+# latest.json to a draft GitHub release.
+#
+# Secrets: TAURI_UPDATER_KEY (contents of %USERPROFILE%\.l911\updater.key) and, if the key
+# has one, TAURI_UPDATER_KEY_PASSWORD.
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup show active-toolchain || rustup toolchain install
+      - uses: Swatinem/rust-cache@v2
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Check tag matches the app version
+        shell: pwsh
+        run: |
+          $v = (Get-Content src-tauri/tauri.conf.json -Raw | ConvertFrom-Json).version
+          if ("v$v" -ne "${{ github.ref_name }}") { throw "tag ${{ github.ref_name }} != app version v$v" }
+
+      - name: Updater key
+        shell: pwsh
+        env:
+          KEY: ${{ secrets.TAURI_UPDATER_KEY }}
+          KEY_PASSWORD: ${{ secrets.TAURI_UPDATER_KEY_PASSWORD }}
+        run: |
+          if (-not $env:KEY) { throw "secret TAURI_UPDATER_KEY is not set" }
+          $dir = Join-Path $env:RUNNER_TEMP 'l911'
+          New-Item -ItemType Directory -Force $dir | Out-Null
+          Set-Content -NoNewline -Path "$dir/updater.key" -Value $env:KEY
+          if ($env:KEY_PASSWORD) { Set-Content -NoNewline -Path "$dir/updater.key.password" -Value $env:KEY_PASSWORD }
+
+      - name: Build distributable installer
+        shell: pwsh
+        run: ./scripts/package.ps1 -Variant distributable -SigningKey "$env:RUNNER_TEMP/l911/updater.key"
+
+      - name: latest.json
+        shell: pwsh
+        run: |
+          $v = (Get-Content src-tauri/tauri.conf.json -Raw | ConvertFrom-Json).version
+          $out = 'target/package/out/distributable'
+          $exe = Get-ChildItem $out -Filter "*_${v}_x64-setup.exe" | Select-Object -First 1
+          $asset = "911-Launcher_${v}_x64-setup.exe"
+          Copy-Item $exe.FullName "$out/$asset"
+          Copy-Item "$($exe.FullName).sig" "$out/$asset.sig"
+          [ordered]@{
+            version   = $v
+            notes     = "See the release notes on GitHub."
+            pub_date  = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+            platforms = [ordered]@{ 'windows-x86_64' = [ordered]@{
+              signature = (Get-Content "$out/$asset.sig" -Raw).Trim()
+              url       = "https://github.com/${{ github.repository }}/releases/download/${{ github.ref_name }}/$asset"
+            } }
+          } | ConvertTo-Json -Depth 5 | Set-Content -Encoding utf8 "$out/latest.json"
+
+      - name: Draft release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = (Get-Content src-tauri/tauri.conf.json -Raw | ConvertFrom-Json).version
+          $out = 'target/package/out/distributable'
+          gh release create "${{ github.ref_name }}" --draft --title "911 Launcher $v" --generate-notes `
+            "$out/911-Launcher_${v}_x64-setup.exe" "$out/911-Launcher_${v}_x64-setup.exe.sig" "$out/latest.json"

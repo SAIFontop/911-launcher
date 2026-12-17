@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-tweaks"
+description = "Enables the tweaks command without any pre-configured scope."
+commands.allow = ["tweaks"]
+
+[[permission]]
+identifier = "deny-tweaks"
+description = "Denies the tweaks command without any pre-configured scope."
+commands.deny = ["tweaks"]

@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-favorite-reorder"
+description = "Enables the favorite_reorder command without any pre-configured scope."
+commands.allow = ["favorite_reorder"]
+
+[[permission]]
+identifier = "deny-favorite-reorder"
+description = "Denies the favorite_reorder command without any pre-configured scope."
+commands.deny = ["favorite_reorder"]

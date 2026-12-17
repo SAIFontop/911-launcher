@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-revert-all"
+description = "Enables the revert_all command without any pre-configured scope."
+commands.allow = ["revert_all"]
+
+[[permission]]
+identifier = "deny-revert-all"
+description = "Denies the revert_all command without any pre-configured scope."
+commands.deny = ["revert_all"]

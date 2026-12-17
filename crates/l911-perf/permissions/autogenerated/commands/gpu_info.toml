@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-gpu-info"
+description = "Enables the gpu_info command without any pre-configured scope."
+commands.allow = ["gpu_info"]
+
+[[permission]]
+identifier = "deny-gpu-info"
+description = "Denies the gpu_info command without any pre-configured scope."
+commands.deny = ["gpu_info"]

@@ -1,0 +1,1978 @@
+{
+ "version": 1,
+ "file": "gta5_settings.xml",
+ "sources": [
+  "observed: %APPDATA%\\CitizenFX\\gta5_settings.xml on the target machine (version 27, 2026-12-17)",
+  "documented: GTA V PC graphics menu ↔ settings.xml mapping (public community documentation)",
+  "guess: ranges and VRAM estimates not verified on this machine; shown as estimates in the UI"
+ ],
+ "groups": [
+  {
+   "id": "quality",
+   "label": {
+    "en": "Quality",
+    "ar": "الجودة"
+   }
+  },
+  {
+   "id": "aa",
+   "label": {
+    "en": "Anti-aliasing",
+    "ar": "التنعيم"
+   }
+  },
+  {
+   "id": "shadows",
+   "label": {
+    "en": "Shadows & lighting",
+    "ar": "الظلال والإضاءة"
+   }
+  },
+  {
+   "id": "distance",
+   "label": {
+    "en": "Distance & population",
+    "ar": "المدى والسكان"
+   }
+  },
+  {
+   "id": "camera",
+   "label": {
+    "en": "Camera effects",
+    "ar": "مؤثرات الكاميرا"
+   }
+  },
+  {
+   "id": "display",
+   "label": {
+    "en": "Display",
+    "ar": "الشاشة"
+   }
+  },
+  {
+   "id": "audio",
+   "label": {
+    "en": "Audio",
+    "ar": "الصوت"
+   }
+  },
+  {
+   "id": "system",
+   "label": {
+    "en": "Replay & memory",
+    "ar": "الإعادة والذاكرة"
+   }
+  },
+  {
+   "id": "meta",
+   "label": {
+    "en": "File",
+    "ar": "الملف"
+   }
+  }
+ ],
+ "keys": [
+  {
+   "path": "version",
+   "group": "meta",
+   "type": "int",
+   "label": {
+    "en": "File version",
+    "ar": "إصدار الملف"
+   },
+   "description": {
+    "en": "Format version the game wrote. Do not change.",
+    "ar": "إصدار صيغة الملف، تكتبه اللعبة. لا تغيره."
+   },
+   "impact": "none",
+   "confidence": "observed",
+   "default": "27",
+   "readonly": true
+  },
+  {
+   "path": "configSource",
+   "group": "meta",
+   "type": "string",
+   "label": {
+    "en": "Config source",
+    "ar": "مصدر الإعدادات"
+   },
+   "description": {
+    "en": "SMC_AUTO = the game picked the settings, SMC_USER = you changed them in the menu.",
+    "ar": "SMC_AUTO = اللعبة اختارت الإعدادات، SMC_USER = أنت غيرتها من القائمة."
+   },
+   "impact": "none",
+   "confidence": "documented",
+   "readonly": true
+  },
+  {
+   "path": "VideoCardDescription",
+   "group": "meta",
+   "type": "string",
+   "label": {
+    "en": "Graphics card",
+    "ar": "كرت الشاشة"
+   },
+   "description": {
+    "en": "Card the game detected. Written by the game.",
+    "ar": "الكرت اللي اكتشفته اللعبة. تكتبه اللعبة بنفسها."
+   },
+   "impact": "none",
+   "confidence": "observed",
+   "readonly": true
+  },
+  {
+   "path": "graphics/TextureQuality",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Texture quality",
+    "ar": "جودة التكسشرات"
+   },
+   "description": {
+    "en": "Resolution of world textures. The biggest VRAM consumer.",
+    "ar": "دقة تكسشرات العالم. أكبر مستهلك لذاكرة الكرت."
+   },
+   "impact": "high",
+   "confidence": "documented",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Very High",
+      "ar": "عالي جداً"
+     }
+    }
+   ],
+   "vram": {
+    "points": [
+     {
+      "value": "0",
+      "mb": 550
+     },
+     {
+      "value": "1",
+      "mb": 1100
+     },
+     {
+      "value": "2",
+      "mb": 2200
+     }
+    ],
+    "confidence": "guess"
+   }
+  },
+  {
+   "path": "graphics/ShaderQuality",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Shader quality",
+    "ar": "جودة الشيدرات"
+   },
+   "description": {
+    "en": "Detail of material and lighting shaders.",
+    "ar": "تفاصيل المواد والإضاءة."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Very High",
+      "ar": "عالي جداً"
+     }
+    }
+   ],
+   "vram": {
+    "points": [
+     {
+      "value": "0",
+      "mb": 20
+     },
+     {
+      "value": "1",
+      "mb": 40
+     },
+     {
+      "value": "2",
+      "mb": 60
+     }
+    ],
+    "confidence": "guess"
+   }
+  },
+  {
+   "path": "graphics/ShadowQuality",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Shadow quality",
+    "ar": "جودة الظلال"
+   },
+   "description": {
+    "en": "Shadow map resolution.",
+    "ar": "دقة خريطة الظلال."
+   },
+   "impact": "high",
+   "confidence": "documented",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Off (file only)",
+      "ar": "مطفي (من الملف بس)"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    },
+    {
+     "value": "3",
+     "label": {
+      "en": "Very High",
+      "ar": "عالي جداً"
+     }
+    }
+   ],
+   "vram": {
+    "points": [
+     {
+      "value": "1",
+      "mb": 60
+     },
+     {
+      "value": "2",
+      "mb": 150
+     },
+     {
+      "value": "3",
+      "mb": 330
+     }
+    ],
+    "confidence": "guess"
+   }
+  },
+  {
+   "path": "graphics/ReflectionQuality",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Reflection quality",
+    "ar": "جودة الانعكاسات"
+   },
+   "description": {
+    "en": "Resolution of reflections on cars, water and glass.",
+    "ar": "دقة الانعكاسات على السيارات والماء والزجاج."
+   },
+   "impact": "high",
+   "confidence": "documented",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Very High",
+      "ar": "عالي جداً"
+     }
+    },
+    {
+     "value": "3",
+     "label": {
+      "en": "Ultra",
+      "ar": "فائق"
+     }
+    }
+   ],
+   "vram": {
+    "points": [
+     {
+      "value": "0",
+      "mb": 20
+     },
+     {
+      "value": "1",
+      "mb": 40
+     },
+     {
+      "value": "2",
+      "mb": 80
+     },
+     {
+      "value": "3",
+      "mb": 150
+     }
+    ],
+    "confidence": "guess"
+   }
+  },
+  {
+   "path": "graphics/ReflectionMSAA",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Reflection MSAA",
+    "ar": "تنعيم الانعكاسات"
+   },
+   "description": {
+    "en": "Anti-aliasing of reflections.",
+    "ar": "تنعيم حواف الانعكاسات."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0,
+   "max": 8,
+   "default": "0",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Off",
+      "ar": "مطفي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "2×",
+      "ar": "2×"
+     }
+    },
+    {
+     "value": "4",
+     "label": {
+      "en": "4×",
+      "ar": "4×"
+     }
+    },
+    {
+     "value": "8",
+     "label": {
+      "en": "8×",
+      "ar": "8×"
+     }
+    }
+   ],
+   "vram": {
+    "points": [
+     {
+      "value": "0",
+      "mb": 0
+     },
+     {
+      "value": "2",
+      "mb": 20
+     },
+     {
+      "value": "4",
+      "mb": 40
+     },
+     {
+      "value": "8",
+      "mb": 80
+     }
+    ],
+    "confidence": "guess"
+   }
+  },
+  {
+   "path": "graphics/WaterQuality",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Water quality",
+    "ar": "جودة الماء"
+   },
+   "description": {
+    "en": "Water surface detail and refraction.",
+    "ar": "تفاصيل سطح الماء والانكسار."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Very High",
+      "ar": "عالي جداً"
+     }
+    }
+   ]
+  },
+  {
+   "path": "graphics/ParticleQuality",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Particle quality",
+    "ar": "جودة الجزيئات"
+   },
+   "description": {
+    "en": "Smoke, sparks, explosions.",
+    "ar": "الدخان والشرار والانفجارات."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Very High",
+      "ar": "عالي جداً"
+     }
+    }
+   ],
+   "vram": {
+    "points": [
+     {
+      "value": "0",
+      "mb": 40
+     },
+     {
+      "value": "1",
+      "mb": 80
+     },
+     {
+      "value": "2",
+      "mb": 120
+     }
+    ],
+    "confidence": "guess"
+   }
+  },
+  {
+   "path": "graphics/GrassQuality",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Grass quality",
+    "ar": "جودة العشب"
+   },
+   "description": {
+    "en": "Grass density and its shadows. Ultra is very heavy outside the city.",
+    "ar": "كثافة العشب وظلاله. الفائق ثقيل جداً برا المدينة."
+   },
+   "impact": "very_high",
+   "confidence": "documented",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Very High",
+      "ar": "عالي جداً"
+     }
+    },
+    {
+     "value": "3",
+     "label": {
+      "en": "Ultra",
+      "ar": "فائق"
+     }
+    }
+   ]
+  },
+  {
+   "path": "graphics/PostFX",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Post FX",
+    "ar": "المؤثرات اللاحقة"
+   },
+   "description": {
+    "en": "Bloom, motion blur and other screen effects.",
+    "ar": "التوهج والضبابية ومؤثرات الشاشة."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Very High",
+      "ar": "عالي جداً"
+     }
+    },
+    {
+     "value": "3",
+     "label": {
+      "en": "Ultra",
+      "ar": "فائق"
+     }
+    }
+   ],
+   "vram": {
+    "points": [
+     {
+      "value": "0",
+      "mb": 40
+     },
+     {
+      "value": "1",
+      "mb": 60
+     },
+     {
+      "value": "2",
+      "mb": 90
+     },
+     {
+      "value": "3",
+      "mb": 120
+     }
+    ],
+    "confidence": "guess"
+   }
+  },
+  {
+   "path": "graphics/Tessellation",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Tessellation",
+    "ar": "التقسيم الهندسي"
+   },
+   "description": {
+    "en": "Extra geometry on trees and terrain (DX11 only).",
+    "ar": "تفاصيل هندسية إضافية للأشجار والأرض (DX11 بس)."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Off",
+      "ar": "مطفي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    },
+    {
+     "value": "3",
+     "label": {
+      "en": "Very High",
+      "ar": "عالي جداً"
+     }
+    }
+   ]
+  },
+  {
+   "path": "graphics/SSAO",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Ambient occlusion",
+    "ar": "الإظلال المحيطي"
+   },
+   "description": {
+    "en": "Soft contact shadows in corners.",
+    "ar": "ظلال خفيفة في الزوايا ونقاط التلامس."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": "1",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Off",
+      "ar": "مطفي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "Normal",
+      "ar": "عادي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "High",
+      "ar": "عالي"
+     }
+    }
+   ]
+  },
+  {
+   "path": "graphics/AnisotropicFiltering",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "Anisotropic filtering",
+    "ar": "الفلترة المتباينة"
+   },
+   "description": {
+    "en": "Sharpness of textures seen at an angle. Cheap on modern cards.",
+    "ar": "وضوح التكسشرات من زاوية مائلة. خفيفة على الكروت الحديثة."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "min": 0,
+   "max": 16,
+   "default": "16",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Off",
+      "ar": "مطفي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "2×",
+      "ar": "2×"
+     }
+    },
+    {
+     "value": "4",
+     "label": {
+      "en": "4×",
+      "ar": "4×"
+     }
+    },
+    {
+     "value": "8",
+     "label": {
+      "en": "8×",
+      "ar": "8×"
+     }
+    },
+    {
+     "value": "16",
+     "label": {
+      "en": "16×",
+      "ar": "16×"
+     }
+    }
+   ]
+  },
+  {
+   "path": "graphics/DX_Version",
+   "group": "quality",
+   "type": "enum",
+   "label": {
+    "en": "DirectX version",
+    "ar": "نسخة DirectX"
+   },
+   "description": {
+    "en": "FiveM needs DirectX 11 for most features.",
+    "ar": "FiveM يحتاج DirectX 11 لأغلب المزايا."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": "2",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "DirectX 10",
+      "ar": "DirectX 10"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "DirectX 10.1",
+      "ar": "DirectX 10.1"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "DirectX 11",
+      "ar": "DirectX 11"
+     }
+    }
+   ]
+  },
+  {
+   "path": "graphics/FXAA_Enabled",
+   "group": "aa",
+   "type": "bool",
+   "label": {
+    "en": "FXAA",
+    "ar": "FXAA"
+   },
+   "description": {
+    "en": "Cheap post-process anti-aliasing; slightly blurs the image.",
+    "ar": "تنعيم خفيف بعد المعالجة، يغبش الصورة شوي."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "default": "true"
+  },
+  {
+   "path": "graphics/MSAA",
+   "group": "aa",
+   "type": "enum",
+   "label": {
+    "en": "MSAA",
+    "ar": "MSAA"
+   },
+   "description": {
+    "en": "Hardware anti-aliasing. Very heavy on VRAM and FPS.",
+    "ar": "تنعيم الحواف بالكرت. ثقيل جداً على الذاكرة والأداء."
+   },
+   "impact": "very_high",
+   "confidence": "documented",
+   "min": 0,
+   "max": 8,
+   "default": "0",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Off",
+      "ar": "مطفي"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "2×",
+      "ar": "2×"
+     }
+    },
+    {
+     "value": "4",
+     "label": {
+      "en": "4×",
+      "ar": "4×"
+     }
+    },
+    {
+     "value": "8",
+     "label": {
+      "en": "8×",
+      "ar": "8×"
+     }
+    }
+   ],
+   "vram": {
+    "points": [
+     {
+      "value": "0",
+      "mb": 0
+     },
+     {
+      "value": "2",
+      "mb": 250
+     },
+     {
+      "value": "4",
+      "mb": 500
+     },
+     {
+      "value": "8",
+      "mb": 1000
+     }
+    ],
+    "confidence": "guess"
+   }
+  },
+  {
+   "path": "graphics/MSAAFragments",
+   "group": "aa",
+   "type": "int",
+   "label": {
+    "en": "MSAA fragments",
+    "ar": "أجزاء MSAA"
+   },
+   "description": {
+    "en": "Internal MSAA setting (coverage samples). Written by the game.",
+    "ar": "إعداد داخلي لـ MSAA، تكتبه اللعبة."
+   },
+   "impact": "low",
+   "confidence": "guess",
+   "min": 0,
+   "max": 16,
+   "step": 1,
+   "default": "0",
+   "readonly": true
+  },
+  {
+   "path": "graphics/MSAAQuality",
+   "group": "aa",
+   "type": "int",
+   "label": {
+    "en": "MSAA quality",
+    "ar": "جودة MSAA"
+   },
+   "description": {
+    "en": "Internal MSAA quality level. Written by the game.",
+    "ar": "مستوى جودة MSAA الداخلي، تكتبه اللعبة."
+   },
+   "impact": "low",
+   "confidence": "guess",
+   "min": 0,
+   "max": 16,
+   "step": 1,
+   "default": "0",
+   "readonly": true
+  },
+  {
+   "path": "graphics/TXAA_Enabled",
+   "group": "aa",
+   "type": "bool",
+   "label": {
+    "en": "NVIDIA TXAA",
+    "ar": "NVIDIA TXAA"
+   },
+   "description": {
+    "en": "Temporal AA, NVIDIA only, needs MSAA.",
+    "ar": "تنعيم زمني لكروت NVIDIA بس، يحتاج MSAA."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "default": "false"
+  },
+  {
+   "path": "graphics/Shader_SSA",
+   "group": "aa",
+   "type": "bool",
+   "label": {
+    "en": "Shader SSA",
+    "ar": "Shader SSA"
+   },
+   "description": {
+    "en": "Sub-sample alpha anti-aliasing for foliage and fences.",
+    "ar": "تنعيم حواف الأوراق والأسوار."
+   },
+   "impact": "low",
+   "confidence": "guess",
+   "default": "true"
+  },
+  {
+   "path": "graphics/SamplingMode",
+   "group": "aa",
+   "type": "enum",
+   "label": {
+    "en": "Frame scaling",
+    "ar": "تحجيم الإطار"
+   },
+   "description": {
+    "en": "Render resolution relative to the screen. Below 1× = faster and blurrier, above = sharper and much heavier.",
+    "ar": "دقة الرسم مقارنة بالشاشة. أقل من 1× أسرع وأغبش، وأعلى أوضح وأثقل بكثير."
+   },
+   "impact": "very_high",
+   "confidence": "guess",
+   "min": 0,
+   "max": 9,
+   "step": 1,
+   "default": "0",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Off (1×)",
+      "ar": "مطفي (1×)"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "1/2",
+      "ar": "1/2"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "2/3",
+      "ar": "2/3"
+     }
+    },
+    {
+     "value": "3",
+     "label": {
+      "en": "3/4",
+      "ar": "3/4"
+     }
+    },
+    {
+     "value": "4",
+     "label": {
+      "en": "5/6",
+      "ar": "5/6"
+     }
+    },
+    {
+     "value": "5",
+     "label": {
+      "en": "5/4",
+      "ar": "5/4"
+     }
+    },
+    {
+     "value": "6",
+     "label": {
+      "en": "3/2",
+      "ar": "3/2"
+     }
+    },
+    {
+     "value": "7",
+     "label": {
+      "en": "7/4",
+      "ar": "7/4"
+     }
+    },
+    {
+     "value": "8",
+     "label": {
+      "en": "2/1",
+      "ar": "2/1"
+     }
+    },
+    {
+     "value": "9",
+     "label": {
+      "en": "5/2",
+      "ar": "5/2"
+     }
+    }
+   ]
+  },
+  {
+   "path": "graphics/Shadow_SoftShadows",
+   "group": "shadows",
+   "type": "enum",
+   "label": {
+    "en": "Soft shadows",
+    "ar": "نعومة الظلال"
+   },
+   "description": {
+    "en": "Shadow edge filtering. NVIDIA PCSS / AMD CHS are the heaviest.",
+    "ar": "نعومة حواف الظلال. NVIDIA PCSS و AMD CHS الأثقل."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0,
+   "max": 5,
+   "step": 1,
+   "default": "1",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Sharp",
+      "ar": "حادة"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "Soft",
+      "ar": "ناعمة"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Softer",
+      "ar": "أنعم"
+     }
+    },
+    {
+     "value": "3",
+     "label": {
+      "en": "Softest",
+      "ar": "الأنعم"
+     }
+    },
+    {
+     "value": "4",
+     "label": {
+      "en": "AMD CHS",
+      "ar": "AMD CHS"
+     }
+    },
+    {
+     "value": "5",
+     "label": {
+      "en": "NVIDIA PCSS",
+      "ar": "NVIDIA PCSS"
+     }
+    }
+   ]
+  },
+  {
+   "path": "graphics/UltraShadows_Enabled",
+   "group": "shadows",
+   "type": "bool",
+   "label": {
+    "en": "High resolution shadows",
+    "ar": "ظلال عالية الدقة"
+   },
+   "description": {
+    "en": "Doubles shadow map resolution. Heavy.",
+    "ar": "يضاعف دقة الظلال. ثقيل."
+   },
+   "impact": "high",
+   "confidence": "documented",
+   "default": "false",
+   "vram": {
+    "points": [
+     {
+      "value": "false",
+      "mb": 0
+     },
+     {
+      "value": "true",
+      "mb": 250
+     }
+    ],
+    "confidence": "guess"
+   }
+  },
+  {
+   "path": "graphics/Shadow_ParticleShadows",
+   "group": "shadows",
+   "type": "bool",
+   "label": {
+    "en": "Particle shadows",
+    "ar": "ظلال الجزيئات"
+   },
+   "description": {
+    "en": "Smoke and particles cast shadows.",
+    "ar": "الدخان والجزيئات تسوي ظلال."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "default": "true"
+  },
+  {
+   "path": "graphics/Shadow_LongShadows",
+   "group": "shadows",
+   "type": "bool",
+   "label": {
+    "en": "Long shadows",
+    "ar": "الظلال الطويلة"
+   },
+   "description": {
+    "en": "Longer shadows at sunrise and sunset.",
+    "ar": "ظلال أطول وقت الشروق والغروب."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "default": "false"
+  },
+  {
+   "path": "graphics/Shadow_Distance",
+   "group": "shadows",
+   "type": "float",
+   "label": {
+    "en": "Extended shadow distance",
+    "ar": "مدى الظلال الممتد"
+   },
+   "description": {
+    "en": "How far shadows are drawn. Higher = more CPU and GPU.",
+    "ar": "لأي مسافة تنرسم الظلال. أعلى = حمل أكثر على المعالج والكرت."
+   },
+   "impact": "medium",
+   "confidence": "guess",
+   "min": 1.0,
+   "max": 2.0,
+   "step": 0.1,
+   "default": "1.000000"
+  },
+  {
+   "path": "graphics/Shadow_SplitZStart",
+   "group": "shadows",
+   "type": "float",
+   "label": {
+    "en": "Shadow cascade start",
+    "ar": "بداية طبقات الظل"
+   },
+   "description": {
+    "en": "Internal cascade split. Leave unless you know it.",
+    "ar": "تقسيم داخلي لطبقات الظل. خله إلا إذا تعرفه."
+   },
+   "impact": "low",
+   "confidence": "guess",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.01,
+   "default": "0.930000"
+  },
+  {
+   "path": "graphics/Shadow_SplitZEnd",
+   "group": "shadows",
+   "type": "float",
+   "label": {
+    "en": "Shadow cascade end",
+    "ar": "نهاية طبقات الظل"
+   },
+   "description": {
+    "en": "Internal cascade split. Leave unless you know it.",
+    "ar": "تقسيم داخلي لطبقات الظل. خله إلا إذا تعرفه."
+   },
+   "impact": "low",
+   "confidence": "guess",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.01,
+   "default": "0.890000"
+  },
+  {
+   "path": "graphics/Shadow_aircraftExpWeight",
+   "group": "shadows",
+   "type": "float",
+   "label": {
+    "en": "Aircraft shadow weight",
+    "ar": "وزن ظل الطيارات"
+   },
+   "description": {
+    "en": "Internal shadow weighting while flying.",
+    "ar": "وزن داخلي للظل أثناء الطيران."
+   },
+   "impact": "low",
+   "confidence": "guess",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.01,
+   "default": "0.990000"
+  },
+  {
+   "path": "graphics/Shadow_DisableScreenSizeCheck",
+   "group": "shadows",
+   "type": "bool",
+   "label": {
+    "en": "Disable shadow size check",
+    "ar": "تعطيل فحص حجم الظل"
+   },
+   "description": {
+    "en": "Draw shadows of very small objects too. Costs CPU.",
+    "ar": "يرسم ظلال الأشياء الصغيرة جداً. يكلف المعالج."
+   },
+   "impact": "low",
+   "confidence": "guess",
+   "default": "false"
+  },
+  {
+   "path": "graphics/Reflection_MipBlur",
+   "group": "shadows",
+   "type": "bool",
+   "label": {
+    "en": "Reflection mip blur",
+    "ar": "تنعيم الانعكاسات"
+   },
+   "description": {
+    "en": "Blurs distant reflections.",
+    "ar": "يغبش الانعكاسات البعيدة."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "default": "true"
+  },
+  {
+   "path": "graphics/Lighting_FogVolumes",
+   "group": "shadows",
+   "type": "bool",
+   "label": {
+    "en": "Fog volumes",
+    "ar": "أحجام الضباب"
+   },
+   "description": {
+    "en": "Volumetric light in fog.",
+    "ar": "ضوء حجمي داخل الضباب."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "default": "true"
+  },
+  {
+   "path": "graphics/LodScale",
+   "group": "distance",
+   "type": "float",
+   "label": {
+    "en": "Distance scaling",
+    "ar": "مدى الرسم"
+   },
+   "description": {
+    "en": "How far detailed objects are drawn. CPU heavy in busy servers.",
+    "ar": "لأي مسافة تنرسم الأشياء بالتفاصيل. ثقيل على المعالج في السيرفرات الزحمة."
+   },
+   "impact": "high",
+   "confidence": "documented",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "1.000000"
+  },
+  {
+   "path": "graphics/MaxLodScale",
+   "group": "distance",
+   "type": "float",
+   "label": {
+    "en": "Extended distance scaling",
+    "ar": "مدى الرسم الممتد"
+   },
+   "description": {
+    "en": "Extra draw distance beyond the normal slider. Very heavy.",
+    "ar": "مدى رسم إضافي فوق الطبيعي. ثقيل جداً."
+   },
+   "impact": "very_high",
+   "confidence": "documented",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "0.000000"
+  },
+  {
+   "path": "graphics/PedLodBias",
+   "group": "distance",
+   "type": "float",
+   "label": {
+    "en": "Ped detail distance",
+    "ar": "مدى تفاصيل الشخصيات"
+   },
+   "description": {
+    "en": "Detail of distant characters (not in the game menu).",
+    "ar": "تفاصيل الشخصيات البعيدة (مو موجود في قائمة اللعبة)."
+   },
+   "impact": "medium",
+   "confidence": "guess",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "0.200000"
+  },
+  {
+   "path": "graphics/VehicleLodBias",
+   "group": "distance",
+   "type": "float",
+   "label": {
+    "en": "Vehicle detail distance",
+    "ar": "مدى تفاصيل السيارات"
+   },
+   "description": {
+    "en": "Detail of distant vehicles (not in the game menu).",
+    "ar": "تفاصيل السيارات البعيدة (مو موجود في قائمة اللعبة)."
+   },
+   "impact": "medium",
+   "confidence": "guess",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "0.000000"
+  },
+  {
+   "path": "graphics/HdStreamingInFlight",
+   "group": "distance",
+   "type": "bool",
+   "label": {
+    "en": "HD streaming while flying",
+    "ar": "تحميل عالي الدقة أثناء الطيران"
+   },
+   "description": {
+    "en": "Loads high detail while flying fast. Causes stutter on slow disks.",
+    "ar": "يحمل التفاصيل العالية وأنت تطير بسرعة. يسبب تقطيع مع الأقراص البطيئة."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "default": "false"
+  },
+  {
+   "path": "graphics/CityDensity",
+   "group": "distance",
+   "type": "float",
+   "label": {
+    "en": "Population density",
+    "ar": "كثافة السكان"
+   },
+   "description": {
+    "en": "Number of NPCs and cars. FiveM servers usually control it themselves.",
+    "ar": "عدد الناس والسيارات. سيرفرات FiveM غالباً تتحكم فيه."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "1.000000"
+  },
+  {
+   "path": "graphics/PedVarietyMultiplier",
+   "group": "distance",
+   "type": "float",
+   "label": {
+    "en": "Population variety",
+    "ar": "تنوع الشخصيات"
+   },
+   "description": {
+    "en": "Different ped models loaded at once. Uses VRAM.",
+    "ar": "عدد موديلات الشخصيات المحملة. يستهلك ذاكرة الكرت."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "1.000000"
+  },
+  {
+   "path": "graphics/VehicleVarietyMultiplier",
+   "group": "distance",
+   "type": "float",
+   "label": {
+    "en": "Vehicle variety",
+    "ar": "تنوع السيارات"
+   },
+   "description": {
+    "en": "Different vehicle models loaded at once. Uses VRAM.",
+    "ar": "عدد موديلات السيارات المحملة. يستهلك ذاكرة الكرت."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "1.000000"
+  },
+  {
+   "path": "graphics/DoF",
+   "group": "camera",
+   "type": "bool",
+   "label": {
+    "en": "Depth of field",
+    "ar": "عمق المجال"
+   },
+   "description": {
+    "en": "Background blur in cutscenes and aiming.",
+    "ar": "تغبيش الخلفية في المشاهد والتصويب."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "default": "false"
+  },
+  {
+   "path": "graphics/MotionBlurStrength",
+   "group": "camera",
+   "type": "float",
+   "label": {
+    "en": "Motion blur",
+    "ar": "ضبابية الحركة"
+   },
+   "description": {
+    "en": "Blur while moving fast.",
+    "ar": "ضبابية أثناء الحركة السريعة."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "0.000000"
+  },
+  {
+   "path": "video/ScreenWidth",
+   "group": "display",
+   "type": "int",
+   "label": {
+    "en": "Width",
+    "ar": "العرض"
+   },
+   "description": {
+    "en": "Render width in pixels.",
+    "ar": "عرض الشاشة بالبكسل."
+   },
+   "impact": "very_high",
+   "confidence": "observed",
+   "min": 640,
+   "max": 7680,
+   "step": 1,
+   "default": "1920"
+  },
+  {
+   "path": "video/ScreenHeight",
+   "group": "display",
+   "type": "int",
+   "label": {
+    "en": "Height",
+    "ar": "الارتفاع"
+   },
+   "description": {
+    "en": "Render height in pixels.",
+    "ar": "ارتفاع الشاشة بالبكسل."
+   },
+   "impact": "very_high",
+   "confidence": "observed",
+   "min": 480,
+   "max": 4320,
+   "step": 1,
+   "default": "1080"
+  },
+  {
+   "path": "video/RefreshRate",
+   "group": "display",
+   "type": "int",
+   "label": {
+    "en": "Refresh rate",
+    "ar": "معدل التحديث"
+   },
+   "description": {
+    "en": "Monitor refresh rate in Hz.",
+    "ar": "معدل تحديث الشاشة بالهرتز."
+   },
+   "impact": "none",
+   "confidence": "observed",
+   "min": 24,
+   "max": 500,
+   "step": 1,
+   "default": "60"
+  },
+  {
+   "path": "video/Windowed",
+   "group": "display",
+   "type": "enum",
+   "label": {
+    "en": "Screen mode",
+    "ar": "وضع الشاشة"
+   },
+   "description": {
+    "en": "Borderless is the most stable with FiveM overlays.",
+    "ar": "بدون حدود هو الأكثر ثباتاً مع واجهات FiveM."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": "0",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Fullscreen",
+      "ar": "ملء الشاشة"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "Windowed",
+      "ar": "نافذة"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Borderless",
+      "ar": "بدون حدود"
+     }
+    }
+   ]
+  },
+  {
+   "path": "video/VSync",
+   "group": "display",
+   "type": "enum",
+   "label": {
+    "en": "VSync",
+    "ar": "المزامنة العمودية"
+   },
+   "description": {
+    "en": "Locks FPS to the monitor. Adds input delay.",
+    "ar": "يقفل الإطارات على معدل الشاشة. يزيد التأخير."
+   },
+   "impact": "medium",
+   "confidence": "documented",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": "0",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Off",
+      "ar": "مطفي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "On",
+      "ar": "شغال"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "Half",
+      "ar": "نص"
+     }
+    }
+   ]
+  },
+  {
+   "path": "video/AspectRatio",
+   "group": "display",
+   "type": "enum",
+   "label": {
+    "en": "Aspect ratio",
+    "ar": "نسبة العرض"
+   },
+   "description": {
+    "en": "Auto matches the screen.",
+    "ar": "التلقائي يطابق الشاشة."
+   },
+   "impact": "none",
+   "confidence": "guess",
+   "min": 0,
+   "max": 5,
+   "step": 1,
+   "default": "0",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Auto",
+      "ar": "تلقائي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "3:2",
+      "ar": "3:2"
+     }
+    },
+    {
+     "value": "2",
+     "label": {
+      "en": "4:3",
+      "ar": "4:3"
+     }
+    },
+    {
+     "value": "3",
+     "label": {
+      "en": "5:3",
+      "ar": "5:3"
+     }
+    },
+    {
+     "value": "4",
+     "label": {
+      "en": "5:4",
+      "ar": "5:4"
+     }
+    },
+    {
+     "value": "5",
+     "label": {
+      "en": "16:9",
+      "ar": "16:9"
+     }
+    }
+   ]
+  },
+  {
+   "path": "video/PauseOnFocusLoss",
+   "group": "display",
+   "type": "enum",
+   "label": {
+    "en": "Pause on focus loss",
+    "ar": "إيقاف عند فقد التركيز"
+   },
+   "description": {
+    "en": "Pause the game when you Alt+Tab.",
+    "ar": "يوقف اللعبة لما تسوي Alt+Tab."
+   },
+   "impact": "none",
+   "confidence": "documented",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": "1",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "No",
+      "ar": "لا"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "Yes",
+      "ar": "نعم"
+     }
+    }
+   ]
+  },
+  {
+   "path": "video/AdapterIndex",
+   "group": "display",
+   "type": "int",
+   "label": {
+    "en": "Graphics adapter",
+    "ar": "كرت الرسم"
+   },
+   "description": {
+    "en": "Which GPU renders the game (0 = first).",
+    "ar": "أي كرت يرسم اللعبة (0 = الأول)."
+   },
+   "impact": "none",
+   "confidence": "documented",
+   "min": 0,
+   "max": 8,
+   "step": 1,
+   "default": "0"
+  },
+  {
+   "path": "video/OutputIndex",
+   "group": "display",
+   "type": "int",
+   "label": {
+    "en": "Monitor",
+    "ar": "الشاشة"
+   },
+   "description": {
+    "en": "Which monitor shows the game (0 = first).",
+    "ar": "أي شاشة تعرض اللعبة (0 = الأولى)."
+   },
+   "impact": "none",
+   "confidence": "documented",
+   "min": 0,
+   "max": 8,
+   "step": 1,
+   "default": "0"
+  },
+  {
+   "path": "video/Stereo",
+   "group": "display",
+   "type": "enum",
+   "label": {
+    "en": "Stereo 3D",
+    "ar": "ثلاثي الأبعاد"
+   },
+   "description": {
+    "en": "NVIDIA 3D Vision. Leave off.",
+    "ar": "NVIDIA 3D Vision. خله مطفي."
+   },
+   "impact": "none",
+   "confidence": "documented",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": "0",
+   "options": [
+    {
+     "value": "0",
+     "label": {
+      "en": "Off",
+      "ar": "مطفي"
+     }
+    },
+    {
+     "value": "1",
+     "label": {
+      "en": "On",
+      "ar": "شغال"
+     }
+    }
+   ]
+  },
+  {
+   "path": "video/Convergence",
+   "group": "display",
+   "type": "float",
+   "label": {
+    "en": "Stereo convergence",
+    "ar": "تقارب الـ 3D"
+   },
+   "description": {
+    "en": "Only used with Stereo 3D.",
+    "ar": "يستخدم مع الـ 3D بس."
+   },
+   "impact": "none",
+   "confidence": "documented",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "0.100000"
+  },
+  {
+   "path": "video/Separation",
+   "group": "display",
+   "type": "float",
+   "label": {
+    "en": "Stereo separation",
+    "ar": "فصل الـ 3D"
+   },
+   "description": {
+    "en": "Only used with Stereo 3D.",
+    "ar": "يستخدم مع الـ 3D بس."
+   },
+   "impact": "none",
+   "confidence": "documented",
+   "min": 0.0,
+   "max": 1.0,
+   "step": 0.05,
+   "default": "1.000000"
+  },
+  {
+   "path": "audio/Audio3d",
+   "group": "audio",
+   "type": "bool",
+   "label": {
+    "en": "3D audio",
+    "ar": "صوت ثلاثي الأبعاد"
+   },
+   "description": {
+    "en": "Positional audio for headphones.",
+    "ar": "صوت محيطي للسماعات."
+   },
+   "impact": "low",
+   "confidence": "documented",
+   "default": "false"
+  },
+  {
+   "path": "system/numBytesPerReplayBlock",
+   "group": "system",
+   "type": "int",
+   "label": {
+    "en": "Replay block size",
+    "ar": "حجم كتلة الإعادة"
+   },
+   "description": {
+    "en": "Rockstar Editor buffer. Bigger = more RAM.",
+    "ar": "ذاكرة محرر روكستار. أكبر = رام أكثر."
+   },
+   "impact": "low",
+   "confidence": "observed",
+   "min": 1000000,
+   "max": 50000000,
+   "step": 1000000,
+   "default": "9000000"
+  },
+  {
+   "path": "system/numReplayBlocks",
+   "group": "system",
+   "type": "int",
+   "label": {
+    "en": "Replay blocks",
+    "ar": "عدد كتل الإعادة"
+   },
+   "description": {
+    "en": "Rockstar Editor buffer count.",
+    "ar": "عدد كتل ذاكرة محرر روكستار."
+   },
+   "impact": "low",
+   "confidence": "observed",
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "default": "30"
+  },
+  {
+   "path": "system/maxSizeOfStreamingReplay",
+   "group": "system",
+   "type": "int",
+   "label": {
+    "en": "Streaming replay size (MB)",
+    "ar": "حجم الإعادة (ميقا)"
+   },
+   "description": {
+    "en": "Rockstar Editor streaming memory.",
+    "ar": "ذاكرة البث لمحرر روكستار."
+   },
+   "impact": "low",
+   "confidence": "observed",
+   "min": 64,
+   "max": 4096,
+   "step": 64,
+   "default": "1024"
+  },
+  {
+   "path": "system/maxFileStoreSize",
+   "group": "system",
+   "type": "int",
+   "label": {
+    "en": "Replay file store (KB)",
+    "ar": "مخزن الإعادة"
+   },
+   "description": {
+    "en": "Rockstar Editor file store.",
+    "ar": "مخزن ملفات محرر روكستار."
+   },
+   "impact": "none",
+   "confidence": "observed",
+   "min": 1024,
+   "max": 1048576,
+   "step": 1024,
+   "default": "65536"
+  }
+ ]
+}

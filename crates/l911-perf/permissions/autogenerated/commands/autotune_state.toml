@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-autotune-state"
+description = "Enables the autotune_state command without any pre-configured scope."
+commands.allow = ["autotune_state"]
+
+[[permission]]
+identifier = "deny-autotune-state"
+description = "Denies the autotune_state command without any pre-configured scope."
+commands.deny = ["autotune_state"]

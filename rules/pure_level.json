@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "sources": [
+  "docs.fivem.net server-commands (sv_pureLevel): 1 = blocks modified client files except audio and known graphics mods; 2 = blocks all modified client files",
+  "FiveM binaries: rage-device-five.dll 'pure mode' message, net.dll sv_pureLevel (docs/findings/mods.md §3)",
+  "likely: which graphics files count as 'known graphics mods' is FiveM's own list, not public"
+ ],
+ "levels": {
+  "0": { "allowed": ["audio", "graphics", "models", "gameplay_data", "scripts", "plugin"] },
+  "1": { "allowed": ["audio", "graphics"] },
+  "2": { "allowed": [] }
+ },
+ "confidence": { "audio": "confirmed", "graphics": "likely", "models": "confirmed", "gameplay_data": "confirmed", "scripts": "confirmed", "plugin": "confirmed" },
+ "classify": [
+  { "ext": ["asi", "dll"], "category": "plugin" },
+  { "ext": ["lua", "ysc", "js", "net.dll"], "category": "scripts" },
+  { "ext": ["awc", "rel", "oac", "dat151", "dat54", "dat4", "dat10"], "category": "audio" },
+  { "contains": ["/audio/", "audio/sfx/", "x64/audio/"], "category": "audio" },
+  { "name": ["visualsettings.dat", "w_*.xml", "timecycle*.xml", "weather*.xml", "lensflare*.xml", "skydome*.ytd", "cloudkit*.ytd", "graphics*.ytd", "*.fxc"], "category": "graphics" },
+  { "contains": ["/timecycle/", "platform:/textures/", "textures/graphics", "/shaders/"], "category": "graphics" },
+  { "ext": ["ydr", "yft", "ydd", "ytd", "ybn", "ycd", "ypt"], "category": "models" },
+  { "ext": ["meta", "ymt", "ymf", "ytyp", "ymap", "ynd", "ynv", "xml", "dat", "rpf"], "category": "gameplay_data" }
+ ],
+ "default": "gameplay_data"
+}

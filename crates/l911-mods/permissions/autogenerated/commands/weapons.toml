@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-weapons"
+description = "Enables the weapons command without any pre-configured scope."
+commands.allow = ["weapons"]
+
+[[permission]]
+identifier = "deny-weapons"
+description = "Denies the weapons command without any pre-configured scope."
+commands.deny = ["weapons"]

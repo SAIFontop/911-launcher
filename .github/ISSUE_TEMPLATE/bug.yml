@@ -1,0 +1,36 @@
+name: Bug report
+description: Something in 911 Launcher does not work.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got instead. Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Launcher version
+      description: Shown on the About page, e.g. v0.1.2.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Section
+      options: [Play, Servers, Mods, Files, Repair, Crashes, Performance, Stats, Settings, Install / update, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Attach the newest file from %LOCALAPPDATA%\911Launcher\logs if you can.
+      render: text
+  - type: input
+    id: system
+    attributes:
+      label: Windows and GPU
+      placeholder: Windows 11 24H2, RTX 4060

@@ -1,0 +1,261 @@
+{
+  "header": {
+    "description": "Game files, editors and backups.",
+    "baseline": "Baseline",
+    "visualEditors": "Visual editors",
+    "rescan": "Rescan",
+    "rescanned": "Files rescanned",
+    "rescanFailed": "Rescan failed"
+  },
+  "state": {
+    "original": "Original",
+    "modified": "Modified",
+    "missing": "Missing",
+    "foreign": "Foreign",
+    "corrupt": "Corrupt",
+    "managed": "From a mod"
+  },
+  "stateShort": {
+    "original": "O",
+    "modified": "M",
+    "missing": "D",
+    "foreign": "F",
+    "corrupt": "!",
+    "managed": "P"
+  },
+  "stateCount": {
+    "modified_one": "{{count}} modified",
+    "modified_other": "{{count}} modified",
+    "missing_one": "{{count}} missing",
+    "missing_other": "{{count}} missing",
+    "foreign_one": "{{count}} foreign",
+    "foreign_other": "{{count}} foreign",
+    "corrupt_one": "{{count}} corrupt",
+    "corrupt_other": "{{count}} corrupt",
+    "managed_one": "{{count}} from mods",
+    "managed_other": "{{count}} from mods"
+  },
+  "tree": {
+    "label": "Game files",
+    "filter": "Filter files",
+    "readOnly": "Read-only: the launcher never writes here",
+    "changesBelow_one": "{{count}} changed file inside",
+    "changesBelow_other": "{{count}} changed files inside",
+    "more_one": "{{count}} more item",
+    "more_other": "{{count}} more items"
+  },
+  "editor": {
+    "tabs": "Open files",
+    "closeTab": "Close",
+    "emptyTitle": "Pick a file",
+    "emptyLine": "Open a file from the tree. Every save is backed up first.",
+    "readOnly": "Read-only",
+    "visual": "Visual editor",
+    "hash": "BLAKE3 of the file on disk",
+    "binaryTitle": "Binary file",
+    "binaryLine": "{{size}} — not text, so it opens only as a backup or in the RPF browser.",
+    "missingTitle": "File is missing",
+    "missingLine": "It was in the baseline. Restore it from a backup on the right, or let FiveM download it again.",
+    "openFailed": "Can't open this file"
+  },
+  "encoding": {
+    "utf8": "UTF-8",
+    "utf8_bom": "UTF-8 BOM",
+    "utf16_le": "UTF-16 LE",
+    "utf16_be": "UTF-16 BE",
+    "latin1": "Latin-1"
+  },
+  "problems": {
+    "title": "Problems",
+    "toggle": "Show problems",
+    "all": "All problems",
+    "at": "{{line}}:{{column}}"
+  },
+  "save": {
+    "save": "Save",
+    "saving": "Saving…",
+    "hint": "Backup first, then an atomic write",
+    "saved": "Saved",
+    "backedUp": "The previous version is in Backups.",
+    "unchanged": "Nothing changed on disk",
+    "failed": "Not saved",
+    "invalidTitle_one": "{{count}} error in this file",
+    "invalidTitle_other": "{{count}} errors in this file",
+    "invalidLine": "The game may refuse to load it. Fix it first, or save anyway — a backup is taken either way.",
+    "fixFirst": "Fix first",
+    "saveAnyway": "Save anyway",
+    "conflictTitle": "Changed on disk",
+    "conflictLine": "Something else wrote this file after you opened it.",
+    "reload": "Reload from disk",
+    "overwrite": "Overwrite"
+  },
+  "diff": {
+    "title": "Backup from {{when}}",
+    "before": "Backup",
+    "after": "Now",
+    "close": "Close compare",
+    "failed": "Can't compare",
+    "binary": "Binary file — no text compare"
+  },
+  "restore": {
+    "action": "Restore",
+    "confirmTitle": "Restore this backup?",
+    "confirmLine": "{{name}} goes back to the backup's version. The current version is backed up first.",
+    "done": "Restored",
+    "undoable": "The version you replaced is in Backups.",
+    "failed": "Not restored"
+  },
+  "side": {
+    "backups": "Backups",
+    "activity": "Activity",
+    "forFile": "{{name}}",
+    "allBackups": "All backups",
+    "noBackups": "No backups yet",
+    "noBackupsLine": "The first save makes one.",
+    "filesCount_one": "{{count}} file",
+    "filesCount_other": "{{count}} files",
+    "pinned": "kept by a mod",
+    "watching": "Watching for changes",
+    "notWatching": "Not watching",
+    "noActivity": "No changes seen",
+    "unknownProcess": "Unknown process"
+  },
+  "source": {
+    "files": "Editor",
+    "mods": "Mods",
+    "repair": "Repair",
+    "profiles": "Profile",
+    "launch": "Launch"
+  },
+  "rpf": {
+    "entries_one": "{{count}} entry",
+    "entries_other": "{{count}} entries",
+    "filter": "Filter entries",
+    "col": {
+      "path": "Entry",
+      "size": "Size",
+      "stored": "Stored"
+    },
+    "extract": "Extract to the cache",
+    "extracted": "Extracted",
+    "extractFailed": "Not extracted",
+    "failed": "Can't read this archive",
+    "clearFilter": "Clear filter",
+    "unavailable": {
+      "excluded": {
+        "title": "Not included in this build",
+        "line": "Opening GTA archives needs CodeWalker, which this build of 911 Launcher can't ship. Everything else in Files works."
+      },
+      "missing": {
+        "title": "gtaformats is missing",
+        "line": "The archive reader isn't next to the launcher any more. Reinstall 911 Launcher to bring it back."
+      }
+    }
+  },
+  "visual": {
+    "back": "Back to files",
+    "kind": {
+      "gta5_settings": "Graphics settings",
+      "visualsettings": "Visual settings",
+      "fivem_cfg": "Keys and convars",
+      "citizenfx_ini": "FiveM settings"
+    },
+    "search": "Search settings",
+    "changedOnly": "Changed only",
+    "asText": "Open as text",
+    "sections": "Sections",
+    "other": "Other",
+    "convars": "Convars",
+    "binds": "Key binds",
+    "bindsReadOnly": "Binds are read-only here — FiveM's key settings write them",
+    "bind": {
+      "key": "Key",
+      "device": "Device",
+      "action": "Action",
+      "resource": "Resource",
+      "line": "Line"
+    },
+    "pending_one": "{{count}} unsaved change",
+    "pending_other": "{{count}} unsaved changes",
+    "noChanges": "No changes",
+    "inPlace": "Only the values change — comments and order stay as they are.",
+    "discard": "Discard",
+    "save": "Save changes",
+    "saved_one": "{{count}} value saved",
+    "saved_other": "{{count}} values saved",
+    "reset": "Undo this change",
+    "resetShipped": "Back to the game's value",
+    "guess": "Estimate",
+    "guessHint": "Described from the key name and the game's value, not from documentation",
+    "vram": "≈ {{mb}} MB",
+    "vramGuess": "Estimated video memory at this value",
+    "vramObserved": "Measured video memory at this value",
+    "shipped": "Game value {{value}}",
+    "outsideSafe": "Outside the safe range {{min}} – {{max}}",
+    "unknownKey": "Not in the schema",
+    "noMatch": "Nothing matches",
+    "loadFailed": "Can't open this file",
+    "missingTitle": "Not created yet",
+    "missingLine": "This file does not exist yet.",
+    "createLine": "FiveM uses the game's built-in copy. Create an editable copy from it — nothing in the GTA folder is touched.",
+    "create": "Create from the game's copy",
+    "creating": "Creating…",
+    "created": "Created",
+    "createFailed": "Not created",
+    "createNeedsSidecar": {
+      "excluded": "FiveM uses the game's built-in copy. Copying it out needs CodeWalker, which isn't included in this build.",
+      "missing": "FiveM uses the game's built-in copy. Copying it out needs gtaformats, which is missing — reinstall 911 Launcher."
+    }
+  },
+  "impact": {
+    "none": "No cost",
+    "low": "Low cost",
+    "medium": "Medium cost",
+    "high": "High cost",
+    "very_high": "Very high cost"
+  },
+  "baseline": {
+    "title": "Is FiveM clean right now?",
+    "line": "If you haven't added mods or graphics files, save it as the baseline. Changes are measured against it.",
+    "detail": "Asked once. After every FiveM update the baseline refreshes by itself.",
+    "yes": "Yes, it's clean",
+    "notNow": "Not now",
+    "saving": "Saving…",
+    "saved": "Baseline saved",
+    "savedLine_one": "{{count}} file · {{size}}",
+    "savedLine_other": "{{count}} files · {{size}}",
+    "failed": "Baseline not saved"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel"
+  },
+  "errors": {
+    "files_invalid": "The file has errors.",
+    "files_conflict": "The file changed on disk.",
+    "files_read_only": "This folder is read-only for the launcher.",
+    "files_outside_roots": "Outside the game folders.",
+    "files_not_found": "File not found.",
+    "files_too_large": "Too large to edit (over 20 MB).",
+    "files_binary": "Not a text file.",
+    "files_encoding": "The text can't be written in the file's encoding.",
+    "files_no_baseline": "No baseline yet.",
+    "files_not_in_backup": "This file is not in that backup.",
+    "files_visual": "{{detail}}",
+    "files_unknown_visual": "No visual editor for this file.",
+    "files_schema": "A schema file is broken: {{detail}}",
+    "files_sidecar_missing": "gtaformats is not installed, so archives can't be opened.",
+    "files_sidecar_protocol": "gtaformats is a different version than the launcher.",
+    "files_sidecar_exited": "gtaformats stopped unexpectedly.",
+    "files_sidecar_timeout": "gtaformats took too long.",
+    "files_io": "Windows refused the file: {{detail}}",
+    "core_game_running": "Close FiveM first — files can't change while the game runs.",
+    "core_fivem_not_found": "FiveM was not found.",
+    "core_backup_not_found": "That backup no longer exists.",
+    "core_backup_corrupt": "That backup is damaged.",
+    "core_hash_mismatch": "The written file didn't match; the old one was put back.",
+    "core_io": "Windows refused the file: {{detail}}",
+    "sidecar_generic": "gtaformats: {{detail}}",
+    "unknown": "Something went wrong: {{detail}}"
+  }
+}

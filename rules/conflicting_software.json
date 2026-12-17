@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "_doc": "Software known to cause trouble with FiveM (SYSTEM.md 2.4 sys.conflicting_software). Matched by running process image name (case-insensitive). 'confidence' is 'community' = widely reported by players and server owners, not verified on this machine. 'severity' is warning or info only: the launcher never closes these programs itself.",
+  "entries": [
+    {
+      "id": "rtss",
+      "processes": ["RTSS.exe", "RTSSHooksLoader64.exe"],
+      "name": "RivaTuner Statistics Server",
+      "kind": "overlay",
+      "severity": "warning",
+      "fix_id": "sys.disable_overlays",
+      "confidence": "community",
+      "text": {
+        "en": { "reason": "Injects its on-screen display into every game; a frequent cause of FiveM crashes on start and broken in-game menus." },
+        "ar": { "reason": "يحقن عرضه داخل كل لعبة؛ من أشهر أسباب كراش FiveM عند التشغيل وتعطل القوائم داخل اللعبة." }
+      }
+    },
+    {
+      "id": "overwolf",
+      "processes": ["Overwolf.exe", "OverwolfBrowser.exe"],
+      "name": "Overwolf",
+      "kind": "overlay",
+      "severity": "warning",
+      "fix_id": "sys.disable_overlays",
+      "confidence": "community",
+      "text": {
+        "en": { "reason": "In-game overlay that hooks the game's rendering." },
+        "ar": { "reason": "طبقة فوق اللعبة تتدخل في رسم اللعبة." }
+      }
+    },
+    {
+      "id": "medal",
+      "processes": ["Medal.exe"],
+      "name": "Medal.tv",
+      "kind": "overlay",
+      "severity": "warning",
+      "fix_id": "sys.disable_overlays",
+      "confidence": "community",
+      "text": {
+        "en": { "reason": "Clip recorder with an in-game overlay that hooks the game's rendering." },
+        "ar": { "reason": "مسجل مقاطع بطبقة فوق اللعبة تتدخل في الرسم." }
+      }
+    },
+    {
+      "id": "razer_cortex",
+      "processes": ["RazerCortex.exe"],
+      "name": "Razer Cortex",
+      "kind": "booster",
+      "severity": "warning",
+      "fix_id": "sys.disable_overlays",
+      "confidence": "community",
+      "text": {
+        "en": { "reason": "Game booster with an overlay; can stop services FiveM relies on." },
+        "ar": { "reason": "مسرّع ألعاب بطبقة فوق اللعبة؛ ممكن يوقف خدمات يحتاجها FiveM." }
+      }
+    },
+    {
+      "id": "nahimic",
+      "processes": ["NahimicSvc64.exe", "NahimicSvc32.exe", "Nahimic3.exe"],
+      "name": "Nahimic audio",
+      "kind": "injector",
+      "severity": "warning",
+      "fix_id": "sys.disable_overlays",
+      "confidence": "community",
+      "text": {
+        "en": { "reason": "Audio software that loads itself into games; reported to crash GTA V and FiveM." },
+        "ar": { "reason": "برنامج صوت يحمّل نفسه داخل الألعاب؛ مبلّغ إنه يسبب كراش GTA V وFiveM." }
+      }
+    },
+    {
+      "id": "msi_afterburner",
+      "processes": ["MSIAfterburner.exe"],
+      "name": "MSI Afterburner",
+      "kind": "tuning",
+      "severity": "info",
+      "fix_id": "sys.cpu_stability",
+      "confidence": "community",
+      "text": {
+        "en": { "reason": "GPU overclocks and undervolts made here can make the game unstable." },
+        "ar": { "reason": "رفع أو خفض تردد كرت الشاشة من هنا ممكن يخلي اللعبة غير مستقرة." }
+      }
+    },
+    {
+      "id": "wallpaper_engine",
+      "processes": ["wallpaper64.exe", "wallpaper32.exe"],
+      "name": "Wallpaper Engine",
+      "kind": "background_load",
+      "severity": "info",
+      "fix_id": "perf.close_apps",
+      "confidence": "community",
+      "text": {
+        "en": { "reason": "Uses the GPU in the background and takes video memory from the game." },
+        "ar": { "reason": "يستخدم كرت الشاشة بالخلفية وياخذ من ذاكرته على حساب اللعبة." }
+      }
+    },
+    {
+      "id": "avast",
+      "processes": ["AvastUI.exe", "AVGUI.exe"],
+      "name": "Avast / AVG",
+      "kind": "antivirus",
+      "severity": "info",
+      "fix_id": "sys.disable_overlays",
+      "confidence": "community",
+      "text": {
+        "en": { "reason": "Often quarantines FiveM files or blocks its subprocesses; add FiveM to its exceptions if the game will not start." },
+        "ar": { "reason": "كثير يعزل ملفات FiveM أو يمنع عملياته؛ أضف FiveM للاستثناءات إذا اللعبة ما اشتغلت." }
+      }
+    }
+  ]
+}

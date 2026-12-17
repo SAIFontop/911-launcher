@@ -1,0 +1,21 @@
+full scan finished in 46.3 s
+info    cache.corrupt              20 unfinished downloads (32 MB)
+info    fivem.integrity            Files OK, 1 added by mods or editors
+info    net.loss                   Join a server first
+ok      mods.conflicts             Checked in Mods
+ok      cache.size                 21.0 GB in all caches
+ok      config.fivem_cfg           Valid
+ok      config.gta5_settings       Valid
+ok      fivem.ini                  Points to the game folder
+ok      fivem.installed            Installed
+ok      gta.builds                 17 builds, latest 3889
+ok      gta.path                   Valid
+ok      mods.broken                No mods installed
+ok      net.cfx                    Reachable in 3119 ms
+ok      net.dns                    All 4 FiveM hosts resolve
+ok      sys.conflicting_software   No known conflicts
+ok      sys.disk                   43.8 GB free on C:
+ok      sys.dotnet10               Installed (10.0.10)
+ok      sys.gpu_driver             NVIDIA GeForce RTX 4060 Laptop GPU, 2026-11-28
+ok      sys.ram                    15.6 GB RAM, page file 28.0 GB
+ok      sys.vcredist               Installed (v14.52.37025.00)

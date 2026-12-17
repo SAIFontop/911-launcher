@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-resources"
+description = "Enables the resources command without any pre-configured scope."
+commands.allow = ["resources"]
+
+[[permission]]
+identifier = "deny-resources"
+description = "Denies the resources command without any pre-configured scope."
+commands.deny = ["resources"]

@@ -1,0 +1,32 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = "Everything the 911 Launcher UI needs from this section."
+permissions = [
+    "allow-ping",
+    "allow-list",
+    "allow-facets",
+    "allow-get",
+    "allow-summaries",
+    "allow-live",
+    "allow-players",
+    "allow-resources",
+    "allow-history",
+    "allow-changes",
+    "allow-favorites",
+    "allow-favorite-add",
+    "allow-favorite-remove",
+    "allow-favorite-reorder",
+    "allow-favorite-set-profile",
+    "allow-queue-start",
+    "allow-queue-cancel",
+    "allow-queue-status",
+    "allow-join",
+    "allow-join-target",
+    "allow-compare",
+    "allow-refresh-all",
+    "allow-status",
+    "allow-connection",
+    "allow-connections",
+    "allow-latency",
+]

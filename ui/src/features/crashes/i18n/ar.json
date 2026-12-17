@@ -1,0 +1,214 @@
+{
+  "range": {
+    "label": "المدة",
+    "day": "آخر 24 ساعة",
+    "week": "آخر 7 أيام",
+    "month": "آخر 30 يوم",
+    "quarter": "آخر 90 يوم",
+    "all": "الكل"
+  },
+  "status": {
+    "watching": "يراقب الكراشات",
+    "scanning": "يقرأ الكراشات السابقة…",
+    "notFound": "مجلد كراشات FiveM غير موجود",
+    "kbError": "تعذر تحميل قواعد الكراش — نستخدم القواعد المدمجة"
+  },
+  "confidence": {
+    "confirmed": "مؤكد",
+    "likely": "محتمل",
+    "unknown": "غير معروف"
+  },
+  "timeline": {
+    "title": "الخط الزمني",
+    "count_zero": "لا كراشات",
+    "count_one": "كراش واحد",
+    "count_two": "كراشين",
+    "count_few": "{{count}} كراشات",
+    "count_many": "{{count}} كراش",
+    "count_other": "{{count}} كراش",
+    "same_zero": "×{{count}} نفسه",
+    "same_one": "×{{count}} نفسه",
+    "same_two": "×{{count}} نفسه",
+    "same_few": "×{{count}} نفسه",
+    "same_many": "×{{count}} نفسه",
+    "same_other": "×{{count}} نفسه",
+    "noServer": "السيرفر غير مسجل",
+    "today": "اليوم",
+    "yesterday": "أمس",
+    "rawTitle": "{{exception}} في {{module}}"
+  },
+  "empty": {
+    "title": "ما فيه كراشات",
+    "line": "ما صار أي كراش في هذي المدة.",
+    "wider": "عرض الكل",
+    "noFolderTitle": "ما لقينا FiveM بعد",
+    "noFolderLine": "الكراشات تطلع هنا أول ما يكتب FiveM مجلد الكراشات."
+  },
+  "side": {
+    "overview": "نظرة عامة",
+    "patterns": "أنماط",
+    "noPatterns": "ما فيه نمط بعد. الأنماط تحتاج 3 كراشات على الأقل وجلسات للمقارنة.",
+    "byConfidence": "حسب الثقة"
+  },
+  "pattern": {
+    "line": "{{rateWith}} كراش لكل جلسة مع {{what}} مقابل {{rateWithout}} بدونه",
+    "factor": {
+      "mod": "مود",
+      "server": "سيرفر",
+      "profile": "بروفايل",
+      "build": "إصدار اللعبة"
+    }
+  },
+  "report": {
+    "close": "إغلاق",
+    "tabs": {
+      "cause": "السبب",
+      "details": "التفاصيل",
+      "log": "السجل"
+    },
+    "cause": "السبب",
+    "evidence": "الدليل",
+    "fixes": "الحل",
+    "noFix": "ما فيه إصلاح تلقائي لهذا السبب.",
+    "unknownTitle": "السبب غير معروف",
+    "unknownLine": "ما طابقت أي قاعدة. التفاصيل الخام تحت هي كل المتوفر؛ صدّر التقرير لمشاركته.",
+    "also": "طابق أيضاً",
+    "patternNote": "نمط",
+    "context": "وقت الكراش",
+    "contextHistory": "لقاه الفحص عند التشغيل — السيرفر والبروفايل والمودات ما انسجلت.",
+    "server": "السيرفر",
+    "profile": "البروفايل",
+    "mods": "المودات المفعلة",
+    "modChange": "آخر تعديل مودات",
+    "modChangeValue": "قبل {{minutes}} دقيقة",
+    "vram": "VRAM المستخدمة",
+    "none": "—",
+    "crash": "الكراش",
+    "exception": "الاستثناء",
+    "access": "الوصول",
+    "accessValue": "{{kind}} عند {{address}}",
+    "accessKind": {
+      "read": "قراءة",
+      "write": "كتابة",
+      "execute": "تنفيذ"
+    },
+    "faulting": "الوحدة المسببة",
+    "uptime": "مدة تشغيل اللعبة",
+    "uptimeValue": "{{minutes}} د {{seconds}} ث",
+    "build": "إصدار اللعبة",
+    "gameState": "حالة اللعبة",
+    "fivem": "FiveM",
+    "fivemSignature": "توقيع FiveM",
+    "fivemName": "اسم الكراش (محسوب)",
+    "fivemKnown": "ملاحظة FiveM",
+    "gpu": "كرت الشاشة",
+    "packs": "الحزم",
+    "memory": "الذاكرة",
+    "ramLoad": "حمل الرام",
+    "commit": "الذاكرة الملتزمة",
+    "pagefile": "ملف الصفحات المتاح",
+    "processPrivate": "ذاكرة اللعبة الخاصة",
+    "streamingOom": "نفدت ذاكرة التحميل في اللعبة",
+    "yes": "نعم",
+    "no": "لا",
+    "mb": "{{value}} MB",
+    "pct": "{{value}}%",
+    "of": "{{used}} / {{total}}",
+    "flagged": "وحدات مشبوهة",
+    "noFlagged": "ما كان فيه أوفرلاي أو حاقن أو وحدات غير معروفة.",
+    "stack": "خيط الكراش",
+    "stackHint": "الإطارات بعد الأول من المسح؛ اعتبرها تلميحات.",
+    "noStack": "الدمب ما فيه ستاك صالح.",
+    "modulesCount_zero": "ما فيه وحدات",
+    "modulesCount_one": "وحدة واحدة محملة",
+    "modulesCount_two": "وحدتين محملة",
+    "modulesCount_few": "{{count}} وحدات محملة",
+    "modulesCount_many": "{{count}} وحدة محملة",
+    "modulesCount_other": "{{count}} وحدة محملة",
+    "events": "أحداث ويندوز",
+    "noEvents": "ما فيه أحداث ويندوز مرتبطة خلال دقيقتين.",
+    "logTail": "السجل قبل الكراش",
+    "noLog": "ما فيه سجل FiveM يغطي هذا الكراش. FiveM يحتفظ بالسجلات الحديثة بس.",
+    "dumpGone": "FiveM حذف هذا الدمب. التقرير باقي.",
+    "dumpError": "تعذرت قراءة الدمب.",
+    "signature": "التوقيع",
+    "export": "تصدير",
+    "reanalyze": "حلل مرة ثانية",
+    "reanalyzed": "تحدث التقرير",
+    "copy": "نسخ التوقيع",
+    "copied": "تم نسخ التوقيع"
+  },
+  "category": {
+    "game": "اللعبة",
+    "fivem": "FiveM",
+    "system": "ويندوز",
+    "gpu_driver": "تعريف كرت الشاشة",
+    "overlay": "أوفرلاي",
+    "injector": "حاقن",
+    "third_party": "طرف ثالث"
+  },
+  "evidence": {
+    "module": "الوحدة",
+    "module_category": "نوع الوحدة",
+    "exception_code": "الاستثناء",
+    "access_address": "العنوان",
+    "null_pointer": "مؤشر فارغ",
+    "log": "السجل",
+    "fivem_name": "اسم FiveM",
+    "fivem_known": "ملاحظة FiveM",
+    "loaded_module": "وحدة محملة",
+    "loaded_category": "وحدة محملة",
+    "event": "حدث ويندوز",
+    "memory": "الذاكرة",
+    "gamelog": "سجل اللعبة",
+    "packs": "الحزم",
+    "mod_change": "تعديل مودات"
+  },
+  "fix": {
+    "sys": {
+      "update_gpu_driver": "حدّث تعريف كرت الشاشة",
+      "pagefile": "افحص ملف الصفحات",
+      "disable_overlays": "طفّ الأوفرلاي",
+      "cpu_stability": "افحص ثبات المعالج"
+    },
+    "perf": {
+      "lower_settings": "خفف الرسومات",
+      "lower_textures": "خفف التكستشر",
+      "vram_guard": "شغّل حارس VRAM",
+      "close_apps": "سكّر البرامج الثقيلة"
+    },
+    "repair": {
+      "cache_clean_light": "نظف الكاش",
+      "cache_clean_full": "تنظيف كاش كامل"
+    },
+    "mods": {
+      "review": "راجع المودات الأخيرة"
+    }
+  },
+  "exportDialog": {
+    "title": "تصدير تقرير الكراش",
+    "line": "ملف zip فيه التقرير وآخر السجل وملخص الدمب. أسماء المستخدم تنشال من المسارات.",
+    "includeDump": "أضف ملف الدمب",
+    "dumpWarning": "الدمب فيه نسخة من ذاكرة اللعبة. ممكن يحتوي محادثات وعناوين سيرفرات وبيانات حساب. شاركه بس مع ناس تثق فيهم.",
+    "noDump": "ملف الدمب ما عاد موجود.",
+    "confirm": "تصدير",
+    "cancel": "إلغاء",
+    "done": "تم تصدير التقرير",
+    "show": "اعرضه في المجلد",
+    "failed": "فشل التصدير"
+  },
+  "error": {
+    "load": "تعذر تحميل الكراشات"
+  },
+  "exception": {
+    "access_violation": "وصول غير مسموح للذاكرة",
+    "stack_overflow": "امتلاء الستاك",
+    "heap_corruption": "تلف الذاكرة (heap)",
+    "illegal_instruction": "تعليمة غير صالحة",
+    "privileged_instruction": "تعليمة محمية",
+    "stack_buffer_overrun": "تجاوز حدود الستاك",
+    "integer_division": "قسمة على صفر",
+    "breakpoint": "نقطة توقف",
+    "cpp_exception": "استثناء C++ غير معالج"
+  }
+}
