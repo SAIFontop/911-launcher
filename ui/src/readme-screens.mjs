@@ -18,7 +18,7 @@ const PAGES = [
 mkdirSync(OUT, { recursive: true });
 const browser = await chromium.launch({ channel: "msedge" });
 const errors = [];
-for (const lang of ["en", "ar"]) {
+for (const lang of ["en"]) {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
   await ctx.addInitScript((lang) => {
     localStorage.setItem("l911.prefs", JSON.stringify({ state: { language: lang, accent: "siren", selectedServerKey: null, profileByServer: {} }, version: 1 }));
@@ -26,7 +26,6 @@ for (const lang of ["en", "ar"]) {
   const page = await ctx.newPage();
   page.on("pageerror", (e) => errors.push(`${lang}: ${e}`));
   for (const [name, hash] of PAGES) {
-    if (lang === "ar" && name !== "play") continue;
     await page.goto(`${BASE}/#${hash}`);
     await page.waitForTimeout(2200);
     await page.screenshot({ path: resolve(OUT, `${name}-${lang}.png`) });

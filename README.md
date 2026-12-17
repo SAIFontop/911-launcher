@@ -13,8 +13,6 @@ Find a server, check your game, fix what is broken and play. One window, one but
 ![Rust](https://img.shields.io/badge/Rust-1.96-000000?logo=rust&logoColor=white)
 ![React 19](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
 
-English · [العربية](#العربية)
-
 <img src="docs/screens/readme/play-en.png" alt="911 Launcher: the Play screen" width="900">
 
 </div>
@@ -101,26 +99,3 @@ rules/, schemas/      crash rules and data schemas
 ## Community
 
 Questions, bugs and ideas: **[discord.gg/c91](https://discord.gg/c91)** or [open an issue](../../issues/new/choose).
-
----
-
-<div dir="rtl">
-
-## العربية
-
-**911 Launcher** لانشر FiveM فاخر من **911 فاميلي**: تلقى السيرفر، تفحص لعبتك، تصلح اللي خربان وتلعب. نافذة وحدة وزر واحد.
-
-- **اللعب:** زر PLAY واحد، وقبل كل دخول يفحص البلد والمودات والكاش والـ VRAM والكراشات الأخيرة.
-- **السيرفرات:** كل سيرفرات FiveM مع البنق والفلاتر والمفضلة وتنبيه التغييرات وطابور تلقائي يدخلك أول ما يفضى مكان. الـ IP ينقرا من سجل FiveM.
-- **المودات:** تركيب وتشغيل وإيقاف وبروفايلات، كشف التعارضات واحترام `sv_pureLevel`، ومحررات للأسلحة والجرافيكس من ملفات اللعبة نفسها.
-- **الملفات:** تصفح وتعديل ملفات FiveM و CitizenFX مع نسخة احتياطية قبل كل تعديل.
-- **الإصلاح:** فحص واحد، وإصلاح بضغطة مع تراجع لكل إصلاح، وتنظيف الكاش بدون ما تنلمس ملفات لعبتك.
-- **الكراش:** يقرا الكراش ويقولك شو صار وليش وكيف تصلحه.
-- **الأداء والإحصائيات:** قياس الفريمات، ووقت اللعب والجلسات لكل سيرفر.
-- عربي وإنجليزي كامل، تحديثات موقعة، تشغيل جنب الساعة، أصوات، وبحث سريع بـ Ctrl+K.
-
-التحميل من **[Releases](../../releases/latest)**، والدعم في **[discord.gg/c91](https://discord.gg/c91)**.
-
-<img src="docs/screens/readme/play-ar.png" alt="911 Launcher بالعربي" width="900">
-
-</div>
